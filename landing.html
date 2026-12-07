@@ -33,7 +33,7 @@ footer{max-width:1160px;margin:40px auto 20px;padding:20px;border-top:1px solid 
 <div class="hero">
   <span class="badge">ECOSISTEMA IPTV MODULARE • ZERO ABBONAMENTI</span>
   <h1>Non il solito Player IPTV.<br>Un'intera piattaforma potenziata dagli Addon.</h1>
-  <p class="sub">Motore video ultra-leggero e veloce sul tuo Android TV Box, gestibile dal telefono con <b>Total Web App</b> ed espandibile con decine di plugin gratuiti dal <b>Total Free Store</b>.</p>
+  <p class="sub">Motore video ultra-leggero e veloce sul tuo Android TV Box, gestibile da smartphone, tablet o PC con <b>Total Web App</b> ed espandibile con decine di plugin gratuiti dal <b>Total Free Store</b>.</p>
   <div class="cta">
     <a href="store.html" class="btn bp">🛒 Esplora il Total Free Store</a>
     <a href="index.html" class="btn bs">🎛️ Apri Total Web App</a>
@@ -41,13 +41,48 @@ footer{max-width:1160px;margin:40px auto 20px;padding:20px;border-top:1px solid 
   </div>
 </div>
 <div class="sec">
-  <div class="grid">
-    <div class="card"><div class="ic">⚡</div><h3>Core Snello &amp; Fulmineo</h3><p>L'app resta leggera, reattiva e priva di funzioni inutili: installi solo i plugin che ti servono davvero.</p></div>
-    <div class="card"><div class="ic">🧩</div><h3>Total Free Store (.ttp)</h3><p>Decine di addon ufficiali e della community: Verifica MAC/M3U, Editor Liste, Media Center USB, Webcam, Radio e Cineteca.</p></div>
-    <div class="card"><div class="ic">📱</div><h3>Total Web App Remota</h3><p>Incolla liste, gestisci categorie, modifica colori e invia plugin al TV Box direttamente dal browser dello smartphone o del PC.</p></div>
-    <div class="card"><div class="ic">🎬</div><h3>Doppio Motore Video</h3><p>Supporto nativo a ExoPlayer Hardware e FFmpeg/MDK per riprodurre qualsiasi flusso M3U, Xtream, Stalker MAC e Wiseplay.</p></div>
-    <div class="card"><div class="ic">📅</div><h3>Guida TV EPG &amp; Zapping</h3><p>Cambio canale istantaneo con telecomando, barra programmi in onda/successivo e supporto completo alle guide XMLTV.</p></div>
-    <div class="card"><div class="ic">💎</div><h3>Acquisto Singolo, Zero Vincoli</h3><p>Nessun abbonamento mensile nascosto: sblocca tutte le funzionalità Pro una volta sola e usa l'ecosistema per sempre.</p></div>
+      <div class="grid">
+    <div class="card"><div class="ic">🔐</div><h3>Auto-Configurazione Server (SN, ID1, ID2 &amp; User-Agent)</h3><p>Rileva automaticamente i parametri tecnici del server (<b>Serial Number, Device ID1, Device ID2 e User-Agent</b>) e li applica alla lista per una connessione sicura.</p><button type="button" onclick="openEx('srv')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio Reale</button></div>
+    <div class="card"><div class="ic">🎨</div><h3>Skin Studio: Micro-Blocchi &amp; EPG Trasformabile</h3><p>Modella il player a tuo piacimento spostando e ridimensionando tramite <b>Drag &amp; Drop</b> i 4 micro-blocchi: <b>Mini-Monitor Live (PiP)</b>, <b>Guida TV EPG</b>, <b>Barra Azioni</b> e <b>Barra Info Zapping (OSD)</b>, cambiando anche veste grafica all'EPG.</p><button type="button" onclick="openEx('skin')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio &amp; Anteprima Skin</button></div>
+    <div class="card"><div class="ic">⚡</div><h3>Core Snello &amp; Zero Rallentamenti</h3><p>Integra solo motore video ed EPG per restare fulmineo nello zapping anche su TV Box con poca RAM. Installi solo i moduli che ti servono davvero.</p></div>
+    <div class="card"><div class="ic">🧩</div><h3>Total Free Store (.ttp) — Espandibile</h3><p>Aggiungi con 1 click plugin indipendenti (Verifica MAC/M3U, Editor Liste, USB/NAS, DNS Guard) isolati dalle tue liste TV principali.</p><button type="button" onclick="openEx('store')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio Plugin</button></div>
+    <div class="card"><div class="ic">📱</div><h3>Total Web App (Smartphone, Tablet, PC)</h3><p>Incolli liste, modifichi categorie, gestisci EPG e trascini sfondi o plugin direttamente dal browser del telefono, del tablet o del PC.</p><button type="button" onclick="openEx('web')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio Controllo</button></div>
+    <div class="card"><div class="ic">🎬</div><h3>Doppio Motore + Wiseplay &amp; AceStream</h3><p>L'unico player Android TV moderno che legge nativamente liste <b>Wiseplay (.w3u / .wise)</b> e <b>ID AceStream</b>, oltre a M3U, Xtream e Stalker MAC.</p><button type="button" onclick="openEx('wp')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio Formati</button></div>
+    <div class="card"><div class="ic">📅</div><h3>Guida TV EPG Fulminea &amp; Zapping</h3><p>Navighi tra migliaia di canali vedendo programma in onda, orari e avanzamento con guide XMLTV multiple e ritorno esatto al canale attivo.</p><button type="button" onclick="openEx('epg')" style="margin-top:10px;background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 12px;border-radius:8px;font-weight:700;font-size:12px;cursor:pointer">👁️ Vedi Esempio Guida TV</button></div>
+    <div class="card"><div class="ic">💎</div><h3>Acquisto Unico a Vita, Zero Abbonamenti</h3><p>Nessun rinnovo mensile né abbonamento nascosto: sblocchi la versione Pro una volta sola e ottieni accesso illimitato per sempre.</p></div>
+  </div>
+</div>
+</div>
+</div>
+<div class="sec">
+  <div style="text-align:center;margin-bottom:20px">
+    <span class="badge">TRASPARENZA TOTALE • NESSUN ABBONAMENTO</span>
+    <h2 style="margin:10px 0 6px;font-size:clamp(22px,3.5vw,34px);color:#F8FAFC">Confronto Versione Free vs Versione Pro</h2>
+    <p style="margin:0;color:#94A3B8;font-size:14px">Provalo gratis con il player base oppure sblocca l'intero ecosistema modulare con un singolo acquisto a vita.</p>
+  </div>
+  <div style="overflow-x:auto;background:#091124;border:1.5px solid #1E293B;border-radius:18px;padding:6px">
+    <table style="width:100%;border-collapse:collapse;font-size:13.5px;text-align:left">
+      <thead>
+        <tr style="border-bottom:1.5px solid #1E293B">
+          <th style="padding:14px 16px;color:#94A3B8;font-size:13px">FUNZIONALITÀ</th>
+          <th style="padding:14px 16px;text-align:center;color:#E2E8F0;font-size:15px">🆓 VERSIONE FREE<br><span style="font-size:11px;font-weight:normal;color:#64748B">Player Base</span></th>
+          <th style="padding:14px 16px;text-align:center;background:linear-gradient(180deg,rgba(34,211,238,.16),rgba(16,185,129,.1));color:#67E8F9;font-size:15px;border-radius:12px 12px 0 0">💎 VERSIONE PRO<br><span style="font-size:11px;font-weight:800;color:#34D399">Acquisto Unico a Vita</span></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px">Riproduzione liste M3U, Xtream Codes &amp; Stalker MAC</td><td style="text-align:center;color:#34D399;font-weight:bold">✅ Incluso (1 Lista)</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Liste Illimitate</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px">Doppio Motore Video (ExoPlayer Hardware + FFmpeg/MDK)</td><td style="text-align:center;color:#34D399">✅ Incluso</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Incluso</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px">Guida TV EPG XMLTV &amp; Zapping Rapido</td><td style="text-align:center;color:#34D399">✅ Incluso</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Incluso + Multi-EPG</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>⚡ Liste Wiseplay (.w3u / .wise) &amp; ID AceStream</b></td><td style="text-align:center;color:#F87171">❌ Non disponibile</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Sbloccato (Plugin Ufficiale)</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>🧩 Accesso Completo al Total Free Store (.ttp)</b></td><td style="text-align:center;color:#FBBF24">⚠️ Solo Addon Base</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Tutti i Plugin Illimitati</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>🎨 Skin Studio Drag &amp; Drop (PiP, EPG, Barra Azioni &amp; OSD)</b></td><td style="text-align:center;color:#FBBF24">⚠️ Solo Tema Base</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Skin Illimitate + Sfondi Custom</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>🔐 Estrazione &amp; Applicazione Auto SN, ID1, ID2 &amp; User-Agent</b></td><td style="text-align:center;color:#F87171">❌ Manuale</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Rilevamento &amp; Applicazione 1-Click</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>🔎 Verifica MAC, Xtream &amp; Scanner Liste M3U</b></td><td style="text-align:center;color:#F87171">❌ Non disponibile</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Incluso</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>🎛️ Editor Liste, Liste Miste &amp; Estrattore .M3U</b></td><td style="text-align:center;color:#F87171">❌ Non disponibile</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Incluso con Terminale</td></tr>
+        <tr style="border-bottom:1px solid #1E293B"><td style="padding:12px 16px"><b>📱 Total Web App Remota (LAN &amp; Cloud Sync)</b></td><td style="text-align:center;color:#FBBF24">⚠️ Solo Locale Base</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Controllo Completo + Cloud</td></tr>
+        <tr><td style="padding:12px 16px"><b>💾 Media Center USB/NAS, DNS/VPN Guard &amp; Temi</b></td><td style="text-align:center;color:#F87171">❌ Non disponibile</td><td style="text-align:center;background:rgba(34,211,238,.06);color:#34D399;font-weight:bold">✅ Tutto Sbloccato</td></tr>
+      </tbody>
+    </table>
   </div>
 </div>
 <div class="sec">
@@ -64,4 +99,62 @@ footer{max-width:1160px;margin:40px auto 20px;padding:20px;border-top:1px solid 
 </footer>
 <script>function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'it',layout:google.translate.TranslateElement.InlineLayout.SIMPLE},'google_translate_element');}</script>
 <script src="https://google.com"></script>
-</body></html>
+<div id="exModal" onclick="if(event.target===this)this.style.display='none'" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.88);z-index:9999;align-items:center;justify-content:center;padding:16px"><div style="background:#091124;border:1.5px solid #22D3EE;border-radius:18px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;overflow:hidden"><div style="background:#0F172A;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B"><b id="exTitle" style="color:#67E8F9;font-size:15px"></b><button onclick="document.getElementById('exModal').style.display='none'" style="background:#1E293B;color:#94A3B8;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold">✕</button></div><div id="exBody" style="padding:18px;overflow-y:auto;font-size:13.5px;line-height:1.6;color:#CBD5E1"></div></div></div>
+<script>
+const EX={
+  srv:{t:'🔐 Esempio: Auto-Configurazione Server (SN, ID1, ID2 & User-Agent)',h:'<div style="background:#040812;border:1px solid #1E293B;border-radius:10px;padding:12px;font-family:monospace;font-size:12px;color:#34D399">&gt; Host: http://portale.xyz | MAC: 00:1A:79:XX:XX:XX<br>&gt; Serial Number (SN): A84F92C104E2 ✅ Applicato<br>&gt; Device ID1 / ID2: Rilevati e salvati ✅<br>&gt; User-Agent: MAG254 stbapp ver: 4 ✅ Applicato<br>&gt; Stato: Attivo • Scadenza: 10/09/2027 • Max Connessioni: 2</div>'},
+      skin:{t:'🎨 Esempio Reale: Trasforma la Veste Grafica con un Solo Drag & Drop',h:'<p style="margin-top:0">Con <b>Skin Studio</b> non sei bloccato su una grafica fissa: puoi cambiare l\'aspetto dell\'<b>EPG</b>, del <b>Mini-Monitor PiP</b>, della <b>Barra Azioni</b> e della <b>Barra Info</b> semplicemente trascinandoli con il <b>Drag &amp; Drop</b>. Prova a cliccare i 3 preset o <b>trascina direttamente i blocchi nello schermo TV qui sotto</b>:</p><div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><button onclick="setLay(1)" style="background:#0F172A;border:1px solid #22D3EE;color:#67E8F9;padding:6px 10px;border-radius:7px;cursor:pointer;font-weight:bold">📺 Preset 1: Classic 3 Colonne</button><button onclick="setLay(2)" style="background:#0F172A;border:1px solid #34D399;color:#6EE7B7;padding:6px 10px;border-radius:7px;cursor:pointer;font-weight:bold">🎬 Preset 2: Cinema Wide + EPG</button><button onclick="setLay(3)" style="background:#0F172A;border:1px solid #FBBF24;color:#FDE047;padding:6px 10px;border-radius:7px;cursor:pointer;font-weight:bold">✨ Preset 3: Overlay TV Trasparente</button></div><div id="mTv" style="position:relative;height:250px;background:radial-gradient(circle at center,#13284C,#040814);border:2px solid #22D3EE;border-radius:14px;overflow:hidden;user-select:none"></div><div style="margin-top:8px;font-size:11.5px;color:#34D399;font-weight:bold">✋ Suggerimento: afferra e trascina col mouse o col dito qualsiasi riquadro colorato dentro lo schermo TV!</div>'},
+  store:{t:'🧩 Esempio: Plugin (.ttp) nello Store',h:'<p>Installi con 1 click moduli separati: <b>Verifica MAC/M3U</b>, <b>Editor Liste &amp; Estrattore .M3U</b>, <b>Media Center USB/NAS</b>, <b>Webcam HD</b> e <b>Radio</b> senza appesantire il player base.</p>'},
+  web:{t:'📱 Esempio: Total Web App (Smartphone, Tablet, PC)',h:'<p>Incolli URL M3U/MAC dal telefono, trascini sfondi o file <code>.ttp</code> con <b>Drag &amp; Drop</b> e comandi lo zapping direttamente dal browser.</p>'},
+  wp:{t:'🎬 Esempio: Wiseplay (.w3u / .wise) & AceStream',h:'<div style="background:#040812;border:1px solid #1E293B;border-radius:10px;padding:12px;font-family:monospace;font-size:12px;color:#7DD3FC">• Liste Wiseplay: https://.../lista.w3u o .wise (con selezione radici)<br>• Link brevi: bit.ly / pastebin / rentry<br>• Flussi P2P: acestream://94c2fd8fb9bc8f2fc71...</div>'},
+  epg:{t:'📅 Esempio: Guida TV EPG XMLTV',h:'<p>Supporto a più fonti <code>.xml / .xml.gz</code>, barra programma attuale/successivo e ritorno istantaneo sulla categoria e canale corrente alla chiusura della guida.</p>'}
+};
+function openEx(k){const d=EX[k];if(!d)return;document.getElementById('exTitle').textContent=d.t;document.getElementById('exBody').innerHTML=d.h;document.getElementById('exModal').style.display='flex';}
+function mk(bg,ac,l){const t=document.getElementById('mTv');if(t){t.style.background=bg;t.style.borderColor=ac;document.getElementById('mLbl').textContent='TEMA: '+l.toUpperCase();document.getElementById('mLbl').style.color=ac;document.getElementById('mBar').style.background=ac;}}
+</script><script>function makeDrag(el,box){
+  let ox=0,oy=0,drag=false;
+  el.onpointerdown=e=>{drag=true;el.setPointerCapture(e.pointerId);ox=e.clientX-el.offsetLeft;oy=e.clientY-el.offsetTop;el.style.zIndex=20;};
+  el.onpointermove=e=>{if(!drag)return;const x=Math.max(4,Math.min(box.clientWidth-el.offsetWidth-4,e.clientX-ox));const y=Math.max(4,Math.min(box.clientHeight-el.offsetHeight-4,e.clientY-oy));el.style.left=x+'px';el.style.top=y+'px';};
+  el.onpointerup=()=>{drag=false;el.style.zIndex=5;};
+}
+function setLay(n){
+  const t=document.getElementById('mTv');if(!t)return;
+  const presets={
+    1:[
+      {id:'nav',txt:'🧭 BARRA AZIONI (Film • Serie • Addon)',x:10,y:10,w:610,h:28,bg:'rgba(15,23,42,.92)',bd:'#38BDF8',c:'#7DD3FC'},
+      {id:'pip',txt:'📺 MINI-MONITOR LIVE\n(Trascinami!)',x:450,y:46,w:170,h:92,bg:'rgba(2,6,23,.95)',bd:'#22D3EE',c:'#67E8F9'},
+      {id:'epg',txt:'📅 GUIDA EPG 3 COLONNE\n(Categorie | Canali | Programmi)',x:10,y:46,w:430,h:148,bg:'rgba(15,23,42,.88)',bd:'#10B981',c:'#6EE7B7'},
+      {id:'osd',txt:'ℹ️ BARRA INFO ZAPPING (Ora: Tg1 • Poi: Affari Tuoi)',x:10,y:204,w:610,h:32,bg:'rgba(15,23,42,.92)',bd:'#A78BFA',c:'#DDD6FE'}
+    ],
+    2:[
+      {id:'nav',txt:'🧭 BARRA AZIONI COMPATTA',x:10,y:206,w:350,h:30,bg:'rgba(15,23,42,.92)',bd:'#38BDF8',c:'#7DD3FC'},
+      {id:'pip',txt:'🎬 MINI-MONITOR CINEMA WIDE\n(16:9 Grande • Trascinami!)',x:10,y:12,w:350,h:184,bg:'rgba(2,6,23,.95)',bd:'#34D399',c:'#6EE7B7'},
+      {id:'epg',txt:'📅 EPG SKY STYLE\n• 20:30 Tg1 Sera\n• 21:25 Film Prima TV\n• 23:40 Porta a Porta',x:370,y:12,w:250,h:184,bg:'rgba(15,23,42,.9)',bd:'#FBBF24',c:'#FDE047'},
+      {id:'osd',txt:'ℹ️ OSD FLUTTUANTE 4K',x:370,y:206,w:250,h:30,bg:'rgba(15,23,42,.92)',bd:'#A78BFA',c:'#DDD6FE'}
+    ],
+    3:[
+      {id:'pip',txt:'📺 SFONDO VIDEO FULLSCREEN ATTIVO',x:10,y:10,w:610,h:96,bg:'rgba(34,211,238,.08)',bd:'#22D3EE',c:'#67E8F9'},
+      {id:'epg',txt:'✨ EPG OVERLAY SEMITRASPARENTE SUL VIDEO (Trascinami!)',x:10,y:116,w:440,h:120,bg:'rgba(6,11,25,.76)',bd:'#F472B6',c:'#F9A8D4'},
+      {id:'nav',txt:'🧭 DOCK RAPIDO\n• Live TV\n• Total Addon\n• Wiseplay',x:460,y:116,w:160,h:120,bg:'rgba(15,23,42,.88)',bd:'#38BDF8',c:'#7DD3FC'}
+    ]
+  };
+  t.innerHTML='';
+  (presets[n]||presets[1]).forEach(b=>{
+    const d=document.createElement('div');
+    d.style.cssText='position:absolute;left:'+b.x+'px;top:'+b.y+'px;width:'+b.w+'px;height:'+b.h+'px;background:'+b.bg+';border:1.5px dashed '+b.bd+';color:'+b.c+';border-radius:8px;padding:6px 9px;font-size:11px;font-weight:bold;cursor:grab;white-space:pre-line;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.45)';
+    d.textContent=b.txt;t.appendChild(d);makeDrag(d,t);
+  });
+}
+const _origOpen=openEx;openEx=function(k){_origOpen(k);if(k==='skin')setLay(1);};</script></body></html>
+
+
+
+
+
+
+
+
+
+
+
+

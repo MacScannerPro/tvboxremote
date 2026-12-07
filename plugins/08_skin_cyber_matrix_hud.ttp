@@ -1,0 +1,33 @@
+﻿{
+    "palette":  {
+                    "accentFg":  "#04121E",
+                    "accent":  "#34D399",
+                    "border":  "#34D399",
+                    "panel":  "#0A1120",
+                    "text":  "#F8FAFC",
+                    "subtext":  "#CBD5E1",
+                    "hover":  "#0A1120",
+                    "card":  "#0A1120",
+                    "cursorColor":  "#FFD60A",
+                    "bg":  "#030712"
+                },
+    "id":  "08_skin_cyber_matrix_hud",
+    "type":  "skin",
+    "ttp":  2,
+    "author":  "TvBox Design Studio",
+    "layout":  {
+                   "shellType":  "estuary",
+                   "osdStyle":  "cyberHud",
+                   "navStyle":  "topDock",
+                   "cursorStyle":  "glow_border",
+                   "pipMode":  "topRight",
+                   "epgStyle":  "cyberGrid"
+               },
+    "name":  "Skin Cyber Neon Matrix HUD",
+    "geometry":  {
+                     "panelOpacity":  0.88,
+                     "focusBorderWidth":  2.6,
+                     "borderRadius":  14
+                 },
+    "description":  "Griglia EPG diagnostica ad alto contrasto con numeri canale luminosi e barra info stile HUD."
+}

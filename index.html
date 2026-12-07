@@ -48,7 +48,7 @@ input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--bd)
 <aside class="sb">
   <div class="brand"><div class="logo">TV</div><div><b style="font-size:14px">TvBox Control</b><span style="font-size:11px;color:var(--ac);display:block">Global Play Store Console</span></div></div>
   <button class="nb act" onclick="tab('dash',this)"><span>📺 Dashboard & Live</span></button>
-  <button class="nb" onclick="tab('lists',this)"><span>📋 Liste, MAC & Categorie</span></button><button class="nb" onclick="tab('wiseplay',this)"><span>⚡ Wiseplay &amp; AceStream</span></button><button id="navAddonsMain" class="nb" onclick="tab('addons',this)"><span>🧩 Addon &amp; Moduli</span></button><a href="https://github.io" onclick="return openTotalStore(this)" target="_blank" class="nb" style="text-decoration:none;color:#67E8F9;font-weight:bold"><span>🛒 Total Free Store</span></a>
+  <button class="nb" onclick="tab('lists',this)"><span>📋 Liste, MAC & Categorie</span></button><button id="nb-wiseplay" class="nb" style="display:none" onclick="tab('wiseplay',this)"><span>⚡ Wiseplay &amp; AceStream</span></button><button id="navAddonsMain" class="nb" onclick="tab('addons',this)"><span>🧩 Addon &amp; Moduli</span></button><a href="https://github.io" onclick="return openTotalStore(this)" target="_blank" class="nb" style="text-decoration:none;color:#67E8F9;font-weight:bold"><span>🛒 Total Free Store</span></a>
   <button class="nb" onclick="tab('devs',this)"><span>📡 Dispositivi & Coda</span><span id="qBadge" class="bg" style="display:none">0</span></button>
   <button id="nb-skinstudio" class="nb" style="display:none;border-color:#22D3EE;color:#67E8F9" onclick="tab('skinstudio',this);if(typeof loadWebSkins==='function')loadWebSkins()"><span>🎭 Skin Studio &amp; Creator</span></button>
   <button class="nb" onclick="tab('themes',this)"><span>🎨 Temi & Sfondo TV</span></button>
@@ -353,7 +353,7 @@ function renderWebSkinPreview(){
 }
 function buildWebSkinJson(){
   const g=id=>SK_BOXES.find(b=>b.id===id),bg=document.getElementById('skColBg').value,pn=document.getElementById('skColPanel').value,ac=document.getElementById('skColAcc').value,cu=document.getElementById('skColCur').value,sh=document.getElementById('skShell').value,cs=document.getElementById('skCursorStyle').value;
-  return {ttp:2,type:'skin',id:'skin.web.'+Date.now(),name:document.getElementById('skName').value||'Web Skin',author:'Total Skin Studio Web',description:'Carrozzeria '+sh+' • Cursore '+cs,palette:{bg,panel:pn,card:pn,border:ac,accent:ac,accentFg:'#061629',cursorColor:cu,text:'#F8FAFC',subtext:'#CBD5E1',hover:pn},geometry:{borderRadius:Number(document.getElementById('skRad').value)||12,focusBorderWidth:3.0,panelOpacity:0.85},layout:{pipMode:document.getElementById('skPipMode').value,epgStyle:'threeColumns',osdStyle:'kodiBottomBar',navStyle:'topDock',shellType:sh,cursorStyle:cs,pipRect:g('pip'),navRect:g('nav'),epgRect:g('epg'),osdRect:g('osd')}};
+  return {ttp:2,type:'skin',id:'skin.web.'+Date.now(),name:document.getElementById('skName').value||'Web Skin',author:'Total Skin Studio Web',description:'Carrozzeria '+sh+' • Cursore '+cs,palette:{bg,panel:pn,card:pn,border:ac,accent:ac,accentFg:'#061629',cursorColor:cu,text:'#F8FAFC',subtext:'#CBD5E1',hover:pn},geometry:{borderRadius:Number(document.getElementById('skRad').value)||12,focusBorderWidth:3.0,panelOpacity:0.85},layout:{pipMode:document.getElementById('skPipMode').value,epgStyle:(document.getElementById('skEpgStyle')?.value||'threeColumns'),osdStyle:(document.getElementById('skOsdStyle')?.value||'kodiBottomBar'),navStyle:'topDock',shellType:sh,cursorStyle:cs,pipRect:g('pip'),navRect:g('nav'),epgRect:g('epg'),osdRect:g('osd')}};
 }
 async function pushWebSkinToBox(){const sk=buildWebSkinJson();await dispatchAction('/api/apply_skin','apply_skin',sk,'🎨 Skin "'+sk.name+'" inviata al TV Box!');setTimeout(loadWebSkins,500);}
 function downloadWebSkinTtp(){const sk=buildWebSkinJson(),bl=new Blob([JSON.stringify(sk,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='Skin_'+sk.name.replace(/[^a-zA-Z0-9_-]/g,'_')+'.ttp';a.click();}
@@ -945,6 +945,7 @@ window.edDownloadM3u = async function(){
 </script>
 <script>
 const WEB_PLUGINS_DEF = [
+  {id:'wiseplay', title:'⚡ Wiseplay & AceStream Hub', desc:'Supporto nativo liste Wiseplay (.w3u / .wise), radici JSON e ID AceStream.'},
   {id:'editor', title:'🎛️ Editor Liste & Estrattore .M3U', desc:'Modifica categorie, crea Liste Miste multi-sorgente ed estrai flussi .M3U.'},
   {id:'macinfo', title:'🔎 Verifica Info M3U / MAC', desc:'Analisi profonda portali Stalker/Xtream, scadenza, connessioni e geo-block.'},
   {id:'skinstudio', title:'🎭 Skin Studio & Creator', desc:'Personalizza layout del player, colori, stili e crea nuove skin.'},

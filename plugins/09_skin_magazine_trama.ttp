@@ -1,0 +1,33 @@
+﻿{
+    "palette":  {
+                    "accentFg":  "#04121E",
+                    "accent":  "#FBBF24",
+                    "border":  "#FBBF24",
+                    "panel":  "#131C31",
+                    "text":  "#F8FAFC",
+                    "subtext":  "#CBD5E1",
+                    "hover":  "#131C31",
+                    "card":  "#131C31",
+                    "cursorColor":  "#FFD60A",
+                    "bg":  "#0B1120"
+                },
+    "id":  "09_skin_magazine_trama",
+    "type":  "skin",
+    "ttp":  2,
+    "author":  "TvBox Design Studio",
+    "layout":  {
+                   "shellType":  "estuary",
+                   "osdStyle":  "skyQBanner",
+                   "navStyle":  "topDock",
+                   "cursorStyle":  "glow_border",
+                   "pipMode":  "topRight",
+                   "epgStyle":  "magazine"
+               },
+    "name":  "Skin TV Magazine \u0026 Trama Estesa",
+    "geometry":  {
+                     "panelOpacity":  0.88,
+                     "focusBorderWidth":  2.6,
+                     "borderRadius":  14
+                 },
+    "description":  "Divide l\u0027EPG in elenco canali a sinistra e scheda editoriale con trama completa del programma a destra."
+}

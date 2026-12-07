@@ -1,0 +1,33 @@
+﻿{
+    "palette":  {
+                    "accentFg":  "#04121E",
+                    "accent":  "#F43F5E",
+                    "border":  "#F43F5E",
+                    "panel":  "#18181B",
+                    "text":  "#F8FAFC",
+                    "subtext":  "#CBD5E1",
+                    "hover":  "#18181B",
+                    "card":  "#18181B",
+                    "cursorColor":  "#FFD60A",
+                    "bg":  "#09090B"
+                },
+    "id":  "07_skin_netflix_cinema",
+    "type":  "skin",
+    "ttp":  2,
+    "author":  "TvBox Design Studio",
+    "layout":  {
+                   "shellType":  "estuary",
+                   "osdStyle":  "netflixCard",
+                   "navStyle":  "topDock",
+                   "cursorStyle":  "glow_border",
+                   "pipMode":  "topRight",
+                   "epgStyle":  "netflix"
+               },
+    "name":  "Skin Netflix Cinema Poster",
+    "geometry":  {
+                     "panelOpacity":  0.88,
+                     "focusBorderWidth":  2.6,
+                     "borderRadius":  14
+                 },
+    "description":  "Layout cinematografico scuro con card EPG grandi a 3 colonne e barra info zapping stile cinema."
+}

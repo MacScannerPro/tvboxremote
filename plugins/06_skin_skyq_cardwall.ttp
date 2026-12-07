@@ -1,0 +1,33 @@
+﻿{
+    "palette":  {
+                    "accentFg":  "#04121E",
+                    "accent":  "#22D3EE",
+                    "border":  "#22D3EE",
+                    "panel":  "#0F172A",
+                    "text":  "#F8FAFC",
+                    "subtext":  "#CBD5E1",
+                    "hover":  "#0F172A",
+                    "card":  "#0F172A",
+                    "cursorColor":  "#FFD60A",
+                    "bg":  "#060B19"
+                },
+    "id":  "06_skin_skyq_cardwall",
+    "type":  "skin",
+    "ttp":  2,
+    "author":  "TvBox Design Studio",
+    "layout":  {
+                   "shellType":  "estuary",
+                   "osdStyle":  "floatingPill",
+                   "navStyle":  "topDock",
+                   "cursorStyle":  "glow_border",
+                   "pipMode":  "topRight",
+                   "epgStyle":  "logoWall"
+               },
+    "name":  "Skin Sky Q Card Wall + Pillola Neon",
+    "geometry":  {
+                     "panelOpacity":  0.88,
+                     "focusBorderWidth":  2.6,
+                     "borderRadius":  14
+                 },
+    "description":  "Trasforma l\u0027EPG in una griglia HD a 4 colonne stile Sky Q e la barra zapping in una pillola fluttuante neon."
+}
