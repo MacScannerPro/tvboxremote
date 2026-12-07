@@ -6,8 +6,8 @@
                         "id":  "01_canali_italia_dtt",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Canali Italia DTT",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nCanali nazionali e regionali italiani in chiaro\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027Canali Italia DTT\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -16,8 +16,8 @@
                         "id":  "02_cineteca_classici_pubblico_dominio",
                         "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca Classici Pubblico Dominio",
-                        "description":  "Catalogo film, classici del cinema e contenuti on-demand.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una videoteca on-demand dentro Total Addon con film e rassegne.\n\n💡 UTILITÀ PRATICA:\nPuoi mettere in pausa, mandare avanti e indietro liberamente.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon -\u003e Cinema.\n3. Premi OK sul titolo desiderato.",
+                        "description":  "Videoteca on-demand con film, classici del cinema e rassegne tematiche pronte da avviare.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una vera videoteca on-demand dentro Total Addon con film e classici sempre disponibili.\n\nCatalogo ufficiale pubblico dominio JSON in chiaro\n📋 Esempi contenuti inclusi: Sex Madness, Charlie Chaplin Festival, The Fast And The Furious, His Girl Friday, Voyage to the Planet of Prehistoric Women, House on Haunted Hill...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Cineteca Classici Pubblico Dominio\u0027 e premi OK sul film.",
                         "icon":  "🎬"
                     },
                     {
@@ -27,7 +27,7 @@
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Radio Jukebox Italia",
                         "description":  "Emittenti radiofoniche nazionali/internazionali e canali musicali HD.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nTrasforma il TV Box in una radio digitale e jukebox musicale.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Apri Total Addon -\u003e Radio \u0026 Musica.\n3. Seleziona l\u0027emittente.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nTrasforma il TV Box in una radio digitale e jukebox musicale con le principali emittenti italiane e internazionali.\n\nStazioni radio nazionali e web radio musicali\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Radio Jukebox Italia\u0027 e scegli la radio.",
                         "icon":  "📻"
                     },
                     {
@@ -37,7 +37,7 @@
                         "category":  "🌍 Documentari",
                         "name":  "Documentari Spazio Natura Archivio",
                         "description":  "Documentari su natura, scienza, spazio, tecnologia e storia.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nCanali tematici dedicati a spazio, natura, scienza e documentari storici.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon -\u003e Documentari.\n3. Scegli il canale.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nCanali tematici 24/7 dedicati a spazio, natura, scienza e storia.\n\nCatalogo ufficiale pubblico dominio JSON in chiaro\n📋 Esempi contenuti inclusi: Video- Demonstration of Laminar Flow in a Liquid Onboard the International Space Station (ISS), NASA SCI Files - The Scientific Method, APOLLO 11 16MM ONBOARD FILM, NASA SCI Files - Reproduction, Migration and Basic Needs, NASA KSNN - Space Flight Physical Changes, NASA SCI Files - Body Systems...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Documentari Spazio Natura Archivio\u0027 e avvia il canale.",
                         "icon":  "🌍"
                     },
                     {
@@ -46,8 +46,8 @@
                         "id":  "03_news_meteo_24h",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "News Meteo 24H",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nTelegiornali, canali all-news e aggiornamenti meteo 24/7\n📋 Esempi contenuti inclusi: Rai News 24, TGCOM24, Sky TG24...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027News Meteo 24H\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -56,8 +56,8 @@
                         "id":  "04_cineteca_tmdb_cinema",
                         "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca TMDB Cinema",
-                        "description":  "Catalogo film, classici del cinema e contenuti on-demand.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una videoteca on-demand dentro Total Addon con film e rassegne.\n\n💡 UTILITÀ PRATICA:\nPuoi mettere in pausa, mandare avanti e indietro liberamente.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon -\u003e Cinema.\n3. Premi OK sul titolo desiderato.",
+                        "description":  "Videoteca on-demand con film, classici del cinema e rassegne tematiche pronte da avviare.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una vera videoteca on-demand dentro Total Addon con film e classici sempre disponibili.\n\nCatalogo Film e Serie TMDB con ricerca automatica nelle tue liste\n📋 Esempi contenuti inclusi: Apri Cineteca TMDB...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Cineteca TMDB Cinema\u0027 e premi OK sul film.",
                         "icon":  "🎬"
                     },
                     {
@@ -66,9 +66,9 @@
                         "id":  "05_total_downloader",
                         "category":  "🛠️ Utility \u0026 Tool",
                         "name":  "Total Downloader",
-                        "description":  "Strumento tecnico avanzato per estrarre flussi video, scaricare file o potenziare il TV Box.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nModulo tecnico ufficiale per analizzare flussi video web, inviare file via codice o gestire funzioni avanzate del TV Box.\n\n💡 UTILITÀ PRATICA:\nSostituisce app esterne mantenendo il player core leggero e veloce.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Apri Total Addon sulla TV oppure attiva il modulo nella Web App -\u003e Addon \u0026 Moduli.\n3. Segui le opzioni a schermo per estrarre o inviare contenuti.",
-                        "icon":  "🛠️"
+                        "description":  "Invia file, liste, EPG e plugin al TV Box digitando un semplice codice numerico breve.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nÈ l\u0027equivalente di Downloader per Fire TV, ma integrato dentro TvBox Total Player: invece di scrivere lunghi indirizzi internet col telecomando, digiti un codice numerico breve (es. 1001) e scarichi subito liste o plugin.\n\n💡 A COSA TI SERVE DAVVERO:\n• Per installare liste .M3U, file Wiseplay .W3U, guide EPG o nuovi plugin .TTP in 3 secondi senza tastiera.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Total Downloader sulla TV (oppure dalla Web App).\n3. Inserisci il codice numerico o il link breve e premi Scarica.",
+                        "icon":  "📥"
                     },
                     {
                         "version":  "1.0.0",
@@ -76,8 +76,8 @@
                         "id":  "06_eventi_sportivi_live",
                         "category":  "⚽ Sport \u0026 Motori",
                         "name":  "Eventi Sportivi Live",
-                        "description":  "Canali e dirette dedicate a eventi sportivi, calcio e motori.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nRaccoglie flussi sportivi, motori e dirette live in un menu dedicato.\n\n💡 UTILITÀ PRATICA:\nEvita di appesantire la lista TV principale mantenendo gli eventi separati.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon sul TV Box.\n3. Scegli l\u0027evento o il canale sportivo.",
+                        "description":  "Canali e dirette dedicate a eventi sportivi, calcio, Formula 1 e MotoGP separati dalla lista principale.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nRaccoglie canali sportivi, motori e dirette live in una sezione separata dalla tua lista TV principale.\n\nPalinsesto partite ed eventi sportivi con canali dalle tue liste\n📋 Esempi contenuti inclusi: Apri Eventi Sportivi Live...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sulla TV -\u003e \u0027Eventi Sportivi Live\u0027.\n3. Seleziona l\u0027evento o il canale sportivo.",
                         "icon":  "⚽"
                     },
                     {
@@ -86,9 +86,9 @@
                         "id":  "07_tvbox_total_control",
                         "category":  "🛠️ Utility \u0026 Tool",
                         "name":  "TvBox Total Control",
-                        "description":  "Strumento tecnico avanzato per estrarre flussi video, scaricare file o potenziare il TV Box.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nModulo tecnico ufficiale per analizzare flussi video web, inviare file via codice o gestire funzioni avanzate del TV Box.\n\n💡 UTILITÀ PRATICA:\nSostituisce app esterne mantenendo il player core leggero e veloce.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Apri Total Addon sulla TV oppure attiva il modulo nella Web App -\u003e Addon \u0026 Moduli.\n3. Segui le opzioni a schermo per estrarre o inviare contenuti.",
-                        "icon":  "🛠️"
+                        "description":  "Pannello di controllo remoto, diagnostica memoria, pulizia cache e gestione avanzata del TV Box.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nÈ la cabina di regia tecnica del tuo TV Box: ti permette di controllare stato della memoria, svuotare la cache bloccata, riavviare il player e inviare comandi diretti dal telefono o PC.\n\n💡 A COSA TI SERVE DAVVERO:\n• Quando il TV Box rallenta o vuoi liberare cache con un solo clic senza alzarti dal divano.\n• Per gestire il dispositivo da remoto come un vero telecomando smart.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e TvBox Total Control (oppure attivalo nella Web App -\u003e Addon \u0026 Moduli).",
+                        "icon":  "🎛️"
                     },
                     {
                         "version":  "1.0.0",
@@ -96,8 +96,8 @@
                         "id":  "08_mediacenter_locale_usb_nas",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "MediaCenter Locale USB NAS",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nEsplora file locali, USB, schede SD e server di rete HTTP/NAS universali\n📋 Esempi contenuti inclusi: Apri Media Center Universale...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027MediaCenter Locale USB NAS\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -106,8 +106,8 @@
                         "id":  "09_dns_sicuri_e_vpn_guard",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "DNS Sicuri e VPN Guard",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nScegli DNS legali veloci (1.1.1.1, Google, Quad9, AdGuard), inserisci i tuoi DNS privati e controlla la VPN\n📋 Esempi contenuti inclusi: Apri DNS Sicuri \u0026 VPN Guard...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027DNS Sicuri e VPN Guard\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -117,7 +117,7 @@
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Podcast Audiolibri RadioTalk",
                         "description":  "Emittenti radiofoniche nazionali/internazionali e canali musicali HD.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nTrasforma il TV Box in una radio digitale e jukebox musicale.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Apri Total Addon -\u003e Radio \u0026 Musica.\n3. Seleziona l\u0027emittente.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nTrasforma il TV Box in una radio digitale e jukebox musicale con le principali emittenti italiane e internazionali.\n\nRadio talk nazionali, podcast culturali e audiolibri gratuiti per TV, Box, Mobile e PC\n📋 Esempi contenuti inclusi: Radio 24 - Il Sole 24 Ore, Rai Radio 1, Rai Radio 3 Cultura, Radio Radicale, RaiPlay Sound - Podcast, Liber Liber - Audiolibri Gratuiti...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Podcast Audiolibri RadioTalk\u0027 e scegli la radio.",
                         "icon":  "📻"
                     },
                     {
@@ -126,8 +126,8 @@
                         "id":  "11_webcam_live_italia_mondo",
                         "category":  "📹 Webcam \u0026 Viaggi",
                         "name":  "Webcam Live Italia Mondo",
-                        "description":  "Webcam live in tempo reale da piazze, spiagge, montagne e città.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nMostra centinaia di telecamere panoramiche live 24/7 in Italia e nel mondo.\n\n💡 UTILITÀ PRATICA:\nIdeale per controllare traffico, meteo dal vivo o rilassarsi in TV.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sul TV Box -\u003e Webcam.\n3. Scegli la località e premi OK.",
+                        "description":  "Centinaia di telecamere live 24/7 da piazze, spiagge, montagne e città d\u0027Italia e del mondo.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nTrasforma la tua TV in una finestra sul mondo con centinaia di webcam panoramiche in diretta 24 ore su 24.\n\nWebcam in diretta da citta italiane, mare, montagne, stazioni sciistiche e spazio per TV e Mobile\n📋 Esempi contenuti inclusi: NASA Live - Stazione Spaziale ISS (HD), Roma - Piazza di Spagna \u0026 Centro, Venezia - Canal Grande \u0026 Rialto, Napoli - Golfo e Vesuvio, Costiera Amalfitana - Positano, Dolomiti - Cortina d Ampezzo...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sulla TV -\u003e \u0027Webcam Live Italia Mondo\u0027.\n3. Scegli la città, spiaggia o località di montagna e premi OK.",
                         "icon":  "📹"
                     },
                     {
@@ -136,8 +136,8 @@
                         "id":  "12_giochi_arcade_e_utility_tv",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Giochi Arcade e Utility TV",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nGiochi leggeri per telecomando, gamepad, touch e PC + test calibrazione colori/audio TV\n📋 Esempi contenuti inclusi: 2048 Puzzle (Frecce D-Pad / Touch), Hextris Arcade (Frecce Destra/Sinistra), Scacchi vs Computer (Lichess), Solitario Classico, Test Calibrazione Colori \u0026 Pixel TV, Test Frequenze Audio Stereo \u0026 Surround...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027Giochi Arcade e Utility TV\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -146,8 +146,8 @@
                         "id":  "13_relax_ambient_camino_4k",
                         "category":  "📹 Webcam \u0026 Viaggi",
                         "name":  "Relax Ambient Camino 4K",
-                        "description":  "Webcam live in tempo reale da piazze, spiagge, montagne e città.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nMostra centinaia di telecamere panoramiche live 24/7 in Italia e nel mondo.\n\n💡 UTILITÀ PRATICA:\nIdeale per controllare traffico, meteo dal vivo o rilassarsi in TV.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sul TV Box -\u003e Webcam.\n3. Scegli la località e premi OK.",
+                        "description":  "Centinaia di telecamere live 24/7 da piazze, spiagge, montagne e città d\u0027Italia e del mondo.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nTrasforma la tua TV in una finestra sul mondo con centinaia di webcam panoramiche in diretta 24 ore su 24.\n\nCamini 4K, pioggia rilassante, acquari, panorami naturali e radio Lo-Fi per il salotto\n📋 Esempi contenuti inclusi: Camino Scoppiettante 4K (3 Ore), Pioggia nella Foresta \u0026 Tuoni Lontani, Acquario Corallino 4K Rilassante, Lofi Girl - Beats to Relax/Study 24/7, Radio Swiss Jazz - Streaming Diretto, Radio Swiss Classic - Streaming Diretto...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sulla TV -\u003e \u0027Relax Ambient Camino 4K\u0027.\n3. Scegli la città, spiaggia o località di montagna e premi OK.",
                         "icon":  "📹"
                     },
                     {
@@ -156,8 +156,8 @@
                         "id":  "14_fitness_yoga_casa_tv",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Fitness Yoga Casa TV",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nAllenamenti a corpo libero, yoga e stretching davanti alla TV senza attrezzi\n📋 Esempi contenuti inclusi: Total Body 20 Minuti - Senza Attrezzi, Stretching Schiena e Collo (15 Minuti), Yoga Mattutino Dolce per Principianti, Camminata in Casa 30 Minuti Brucia Grassi...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027Fitness Yoga Casa TV\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -166,8 +166,8 @@
                         "id":  "15_cucina_ricette_chef_tv",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Cucina Ricette Chef TV",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nRicette della tradizione italiana, primi piatti, pizza fatta in casa e pasticceria\n📋 Esempi contenuti inclusi: GialloZafferano - Videoricette Italiane, Pizza Napoletana Fatta in Casa - Guida, Pasticceria \u0026 Dolci Classici Italiani, Cucina Veloce in 15 Minuti...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027Cucina Ricette Chef TV\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     },
                     {
@@ -176,8 +176,8 @@
                         "id":  "16_bambini_cartoni_educativi",
                         "category":  "🧸 Kids \u0026 Famiglia",
                         "name":  "Bambini Cartoni Educativi",
-                        "description":  "Canali per bambini, cartoni animati e programmi educativi.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nSpazio sicuro per i più piccoli con cartoni e programmi didattici.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Apri Total Addon -\u003e Kids.\n3. Avvia il canale.",
+                        "description":  "Canali sicuri per bambini, cartoni animati e programmi educativi.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nArea protetta dedicata ai più piccoli con cartoni animati e programmi didattici.\n\nCartoni animati sicuri, canzoncine, fiabe e programmi educativi per bambini\n📋 Esempi contenuti inclusi: Rai Yoyo - Programmi \u0026 Cartoni, Rai Gulp - Ragazzi \u0026 Serie, Canzoncine \u0026 Filastrocche Animate, Fiabe della Buonanotte in Italiano...\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Bambini Cartoni Educativi\u0027.",
                         "icon":  "🧸"
                     },
                     {
@@ -186,8 +186,8 @@
                         "id":  "17_cartoni_animati_classici_tv",
                         "category":  "🧸 Kids \u0026 Famiglia",
                         "name":  "Cartoni Animati Classici TV",
-                        "description":  "Canali per bambini, cartoni animati e programmi educativi.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nSpazio sicuro per i più piccoli con cartoni e programmi didattici.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Apri Total Addon -\u003e Kids.\n3. Avvia il canale.",
+                        "description":  "Canali sicuri per bambini, cartoni animati e programmi educativi.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nArea protetta dedicata ai più piccoli con cartoni animati e programmi didattici.\n\nCollezione di cartoni animati classici: Popeye, Superman, Betty Boop, Looney Tunes e fiabe\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Cartoni Animati Classici TV\u0027.",
                         "icon":  "🧸"
                     },
                     {
@@ -197,7 +197,7 @@
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Concerti Live e Musica Archivio",
                         "description":  "Emittenti radiofoniche nazionali/internazionali e canali musicali HD.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nTrasforma il TV Box in una radio digitale e jukebox musicale.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Apri Total Addon -\u003e Radio \u0026 Musica.\n3. Seleziona l\u0027emittente.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nTrasforma il TV Box in una radio digitale e jukebox musicale con le principali emittenti italiane e internazionali.\n\nEsibizioni musicali dal vivo, jazz, swing, musica classica e radio streaming\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Concerti Live e Musica Archivio\u0027 e scegli la radio.",
                         "icon":  "📻"
                     },
                     {
@@ -207,7 +207,7 @@
                         "category":  "🌍 Documentari",
                         "name":  "Scienza Natura e Storia Doc",
                         "description":  "Documentari su natura, scienza, spazio, tecnologia e storia.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nCanali tematici dedicati a spazio, natura, scienza e documentari storici.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon -\u003e Documentari.\n3. Scegli il canale.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nCanali tematici 24/7 dedicati a spazio, natura, scienza e storia.\n\nDocumentari su natura, animali, scoperte scientifiche, storia e tecnologia\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e \u0027Scienza Natura e Storia Doc\u0027 e avvia il canale.",
                         "icon":  "🌍"
                     },
                     {
@@ -216,8 +216,8 @@
                         "id":  "20_sport_storici_e_motori_epoca",
                         "category":  "⚽ Sport \u0026 Motori",
                         "name":  "Sport Storici e Motori Epoca",
-                        "description":  "Canali e dirette dedicate a eventi sportivi, calcio e motori.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nRaccoglie flussi sportivi, motori e dirette live in un menu dedicato.\n\n💡 UTILITÀ PRATICA:\nEvita di appesantire la lista TV principale mantenendo gli eventi separati.\n\n📖 COME SI USA:\n1. Installa su TV.\n2. Entra in Total Addon sul TV Box.\n3. Scegli l\u0027evento o il canale sportivo.",
+                        "description":  "Canali e dirette dedicate a eventi sportivi, calcio, Formula 1 e MotoGP separati dalla lista principale.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nRaccoglie canali sportivi, motori e dirette live in una sezione separata dalla tua lista TV principale.\n\nCorse automobilistiche storiche, Formula 1 d epoca, aviazione e grandi eventi sportivi\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon sulla TV -\u003e \u0027Sport Storici e Motori Epoca\u0027.\n3. Seleziona l\u0027evento o il canale sportivo.",
                         "icon":  "⚽"
                     },
                     {
@@ -226,9 +226,9 @@
                         "id":  "21_web_channel_video_extractor",
                         "category":  "🛠️ Utility \u0026 Tool",
                         "name":  "Web Channel Video Extractor",
-                        "description":  "Strumento tecnico avanzato per estrarre flussi video, scaricare file o potenziare il TV Box.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nModulo tecnico ufficiale per analizzare flussi video web, inviare file via codice o gestire funzioni avanzate del TV Box.\n\n💡 UTILITÀ PRATICA:\nSostituisce app esterne mantenendo il player core leggero e veloce.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Apri Total Addon sulla TV oppure attiva il modulo nella Web App -\u003e Addon \u0026 Moduli.\n3. Segui le opzioni a schermo per estrarre o inviare contenuti.",
-                        "icon":  "🛠️"
+                        "description":  "Cattura e avvia sul TV Box flussi video diretti da pagine web e portali streaming pubblici.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nÈ uno strumento cattura-video per il tuo TV Box: ti permette di prendere il flusso video diretto da una pagina web pubblica o da un link streaming e guardarlo a schermo intero sulla TV senza pubblicità del browser.\n\n💡 A COSA TI SERVE DAVVERO:\n• Per aprire sulla TV dirette web, webcam o flussi pubblici che normalmente richiedono un browser PC.\n• Per testare se un link streaming funziona direttamente sul motore video del TV Box.\n\n📖 COME SI USA PASSO-PASSO:\n1. Premi \u0027🚀 Installa su TV\u0027 qui sotto.\n2. Sul TV Box apri TvBox Total Player -\u003e Total Addon -\u003e Web Channel Video Extractor.\n3. Incolla o seleziona l\u0027indirizzo della pagina/flusso da estrarre e premi OK.",
+                        "icon":  "🧲"
                     },
                     {
                         "version":  "1.0.0",
@@ -236,8 +236,8 @@
                         "id":  "template_sviluppatore_addon",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Template Sviluppatore Addon",
-                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
-                        "readme":  "🎯 COS\u0027È E A COSA SERVE:\nAggiunge una raccolta tematica dedicata direttamente dentro Total Addon senza toccare le tue liste IPTV principali.\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon e premi OK sul telecomando.",
+                        "description":  "Raccolta tematica pronta all\u0027uso per TvBox Total Player.",
+                        "readme":  "🎯 COS\u0027È IN PAROLE SEMPLICI:\nAggiunge una sezione pronta con flussi verificati dentro Total Addon, senza modificare né sporcare le tue liste IPTV personali.\n\nDescrizione breve di cosa offre questo addon sulla TV\n📋 Esempi contenuti inclusi: Titolo Canale o Contenuto 1...\n\n📖 COME SI USA PASSO-PASSO:\n1. Inserisci in alto l\u0027IP del TV Box e premi \u0027🚀 Installa su TV\u0027.\n2. Sul televisore apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona \u0027Template Sviluppatore Addon\u0027 e premi OK sul telecomando.",
                         "icon":  "📺"
                     }
                 ],
