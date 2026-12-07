@@ -1,6 +1,17 @@
 ﻿{
     "plugins":  [
                     {
+                        "id":  "02_editor_liste_estrattore_m3u",
+                        "icon":  "🎛️",
+                        "name":  "Editor Liste \u0026 Estrattore .M3U",
+                        "file":  "plugins/02_Editor_Liste_Estrattore_M3U.ttp",
+                        "version":  "1.0.0",
+                        "category":  "⭐ Essenziali IPTV",
+                        "webModule":  "editor",
+                        "description":  "Crea Liste Miste unendo più portali (Stalker MAC + Xtream + M3U), modifica categorie ed estrai flussi .M3U.",
+                        "readme":  "📌 COS\u0027È DAVVERO:\nUn vero studio di montaggio per le tue liste IPTV, dotato di Terminale Estrattore in tempo reale.\n\n✅ INSTALLALO SE:\n• Hai più liste (es. 2 portali MAC + 1 lista M3U) e vuoi unire i tuoi canali preferiti in un\u0027unica Lista Mista.\n• Vuoi rinominare o eliminare intere categorie scomode ed esportare flussi reali in formato .M3U.\n\n⛔ NON SERVE SE:\n• Usi una sola lista già ordinata e non vuoi mai modificarla.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri \u0027🎛️ Editor Liste \u0026 Canali\u0027, seleziona una lista e spunta i canali.\n3. Clicca \u0027Salva in Lista Mista\u0027 oppure \u0027Esporta .M3U\u0027."
+                    },
+                    {
                         "version":  "1.0.0",
                         "file":  "plugins/01_Canali_Italia_DTT.ttp",
                         "id":  "01_canali_italia_dtt",
@@ -64,7 +75,7 @@
                         "version":  "1.0.0",
                         "file":  "plugins/05_Total_Downloader.ttp",
                         "id":  "05_total_downloader",
-                        "category":  "🛠️ Strumenti \u0026 Utility",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "Total Downloader",
                         "description":  "Scarica liste M3U, Wiseplay W3U, guide EPG e plugin sul TV Box digitando un codice numerico breve al posto di lunghi URL.",
                         "readme":  "📌 COS\u0027È DAVVERO:\nUn gestore di download pensato per chi usa solo il telecomando del TV Box: inserisci un codice numerico breve (es. 1001) oppure un link corto (bit.ly, pastebin) e invii subito il contenuto al player.\n\n✅ INSTALLALO SE:\n• Non vuoi impazzire a scrivere indirizzi internet lunghissimi con la tastiera a schermo del telecomando.\n• Vuoi installare rapidamente liste o plugin condivisi tramite codice breve.\n\n⛔ NON SERVE SE:\n• Gestisci già tutto comodamente dal telefono/PC tramite la Web App.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Total Downloader, digita il codice numerico e premi Scarica.",
@@ -104,7 +115,7 @@
                         "version":  "1.0.0",
                         "file":  "plugins/09_DNS_Sicuri_e_VPN_Guard.ttp",
                         "id":  "09_dns_sicuri_e_vpn_guard",
-                        "category":  "🛠️ Strumenti \u0026 Utility",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "DNS Sicuri e VPN Guard",
                         "description":  "Verifica se la VPN è attiva, testa la velocità DNS (Cloudflare 1.1.1.1 / Google 8.8.8.8) e diagnostica eventuali geo-blocchi.",
                         "readme":  "📌 COS\u0027È DAVVERO:\nUno scudo diagnostico di rete che controlla il tuo IP pubblico, verifica se il tunnel VPN è realmente attivo e rileva se il tuo operatore internet sta bloccando un server.\n\n✅ INSTALLALO SE:\n• Alcune liste o portali ti danno schermata nera o errore di connessione e vuoi capire subito se dipende dal DNS del provider o dalla VPN spenta.\n• Vuoi verificare con certezza che la VPN protegga il traffico prima di aprire un flusso.\n\n⛔ NON SERVE SE:\n• La tua rete non ha blocchi DNS e non usi mai VPN.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri DNS Sicuri \u0026 VPN Guard per avviare il test di rete.",
@@ -224,7 +235,7 @@
                         "version":  "1.0.0",
                         "file":  "plugins/21_Web_Channel_Video_Extractor.ttp",
                         "id":  "21_web_channel_video_extractor",
-                        "category":  "🛠️ Strumenti \u0026 Utility",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "Web Channel Video Extractor",
                         "description":  "Estrae il flusso video diretto (.m3u8 / .mp4) da pagine web pubbliche per riprodurlo a schermo intero sul TV Box senza browser.",
                         "readme":  "📌 COS\u0027È DAVVERO:\nUn estrattore di flussi video web: gli dai l\u0027indirizzo di una pagina web pubblica che contiene un player video e lui cattura il flusso diretto per farlo girare fluido sul motore video del TV Box.\n\n✅ INSTALLALO SE:\n• Guardi spesso dirette streaming da siti web pubblici e vuoi aprirle comodamente sul TV Box senza usare un browser lento o pieno di banner.\n\n⛔ NON SERVE SE:\n• Usi solo liste M3U, Xtream o Stalker già pronte.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Estrattore Canali Web, incolla l\u0027URL della pagina e avvia la scansione.",
