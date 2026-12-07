@@ -1,172 +1,244 @@
-{
+﻿{
     "plugins":  [
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Canali Italia DTT",
+                        "file":  "plugins/01_Canali_Italia_DTT.ttp",
                         "id":  "01_canali_italia_dtt",
-                        "file":  "plugins/01_Canali_Italia_DTT.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Canali Italia DTT",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Cineteca Classici Pubblico Dominio",
+                        "file":  "plugins/02_Cineteca_Classici_Pubblico_Dominio.ttp",
                         "id":  "02_cineteca_classici_pubblico_dominio",
-                        "file":  "plugins/02_Cineteca_Classici_Pubblico_Dominio.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Cineteca Classici Pubblico Dominio",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Radio Jukebox Italia",
+                        "file":  "plugins/02_Radio_Jukebox_Italia.ttp",
                         "id":  "02_radio_jukebox_italia",
-                        "file":  "plugins/02_Radio_Jukebox_Italia.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📻 Radio \u0026 Musica",
+                        "name":  "Radio Jukebox Italia",
+                        "description":  "Emittenti radiofoniche e canali musicali HD.",
+                        "icon":  "📻"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Documentari Spazio Natura Archivio",
+                        "file":  "plugins/03_Documentari_Spazio_Natura_Archivio.ttp",
                         "id":  "03_documentari_spazio_natura_archivio",
-                        "file":  "plugins/03_Documentari_Spazio_Natura_Archivio.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🌍 Documentari",
+                        "name":  "Documentari Spazio Natura Archivio",
+                        "description":  "Documentari su natura, scienza, tecnologia e storia.",
+                        "icon":  "🌍"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "News Meteo 24H",
+                        "file":  "plugins/03_News_Meteo_24H.ttp",
                         "id":  "03_news_meteo_24h",
-                        "file":  "plugins/03_News_Meteo_24H.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "News Meteo 24H",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Cineteca TMDB Cinema",
+                        "file":  "plugins/04_Cineteca_TMDB_Cinema.ttp",
                         "id":  "04_cineteca_tmdb_cinema",
-                        "file":  "plugins/04_Cineteca_TMDB_Cinema.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🎬 Cinema \u0026 VOD",
+                        "name":  "Cineteca TMDB Cinema",
+                        "description":  "Catalogo film, classici del cinema e contenuti on-demand.",
+                        "icon":  "🎬"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Total Downloader",
+                        "file":  "plugins/05_Total_Downloader.ttp",
                         "id":  "05_total_downloader",
-                        "file":  "plugins/05_Total_Downloader.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Total Downloader",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Eventi Sportivi Live",
+                        "file":  "plugins/06_Eventi_Sportivi_Live.ttp",
                         "id":  "06_eventi_sportivi_live",
-                        "file":  "plugins/06_Eventi_Sportivi_Live.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "⚽ Sport \u0026 Motori",
+                        "name":  "Eventi Sportivi Live",
+                        "description":  "Canali e dirette dedicate a sport, calcio e motori.",
+                        "icon":  "⚽"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "TvBox Total Control",
+                        "file":  "plugins/07_TvBox_Total_Control.ttp",
                         "id":  "07_tvbox_total_control",
-                        "file":  "plugins/07_TvBox_Total_Control.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "TvBox Total Control",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "MediaCenter Locale USB NAS",
+                        "file":  "plugins/08_MediaCenter_Locale_USB_NAS.ttp",
                         "id":  "08_mediacenter_locale_usb_nas",
-                        "file":  "plugins/08_MediaCenter_Locale_USB_NAS.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "MediaCenter Locale USB NAS",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "DNS Sicuri e VPN Guard",
+                        "file":  "plugins/09_DNS_Sicuri_e_VPN_Guard.ttp",
                         "id":  "09_dns_sicuri_e_vpn_guard",
-                        "file":  "plugins/09_DNS_Sicuri_e_VPN_Guard.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "DNS Sicuri e VPN Guard",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Podcast Audiolibri RadioTalk",
+                        "file":  "plugins/10_Podcast_Audiolibri_RadioTalk.ttp",
                         "id":  "10_podcast_audiolibri_radiotalk",
-                        "file":  "plugins/10_Podcast_Audiolibri_RadioTalk.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📻 Radio \u0026 Musica",
+                        "name":  "Podcast Audiolibri RadioTalk",
+                        "description":  "Emittenti radiofoniche e canali musicali HD.",
+                        "icon":  "📻"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Webcam Live Italia Mondo",
+                        "file":  "plugins/11_Webcam_Live_Italia_Mondo.ttp",
                         "id":  "11_webcam_live_italia_mondo",
-                        "file":  "plugins/11_Webcam_Live_Italia_Mondo.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📹 Webcam \u0026 Viaggi",
+                        "name":  "Webcam Live Italia Mondo",
+                        "description":  "Webcam live in tempo reale da piazze, spiagge e città.",
+                        "icon":  "📹"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Giochi Arcade e Utility TV",
+                        "file":  "plugins/12_Giochi_Arcade_e_Utility_TV.ttp",
                         "id":  "12_giochi_arcade_e_utility_tv",
-                        "file":  "plugins/12_Giochi_Arcade_e_Utility_TV.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Giochi Arcade e Utility TV",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Relax Ambient Camino 4K",
+                        "file":  "plugins/13_Relax_Ambient_Camino_4K.ttp",
                         "id":  "13_relax_ambient_camino_4k",
-                        "file":  "plugins/13_Relax_Ambient_Camino_4K.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📹 Webcam \u0026 Viaggi",
+                        "name":  "Relax Ambient Camino 4K",
+                        "description":  "Webcam live in tempo reale da piazze, spiagge e città.",
+                        "icon":  "📹"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Fitness Yoga Casa TV",
+                        "file":  "plugins/14_Fitness_Yoga_Casa_TV.ttp",
                         "id":  "14_fitness_yoga_casa_tv",
-                        "file":  "plugins/14_Fitness_Yoga_Casa_TV.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Fitness Yoga Casa TV",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Cucina Ricette Chef TV",
+                        "file":  "plugins/15_Cucina_Ricette_Chef_TV.ttp",
                         "id":  "15_cucina_ricette_chef_tv",
-                        "file":  "plugins/15_Cucina_Ricette_Chef_TV.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Cucina Ricette Chef TV",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Bambini Cartoni Educativi",
+                        "file":  "plugins/16_Bambini_Cartoni_Educativi.ttp",
                         "id":  "16_bambini_cartoni_educativi",
-                        "file":  "plugins/16_Bambini_Cartoni_Educativi.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🧸 Kids \u0026 Famiglia",
+                        "name":  "Bambini Cartoni Educativi",
+                        "description":  "Canali per bambini, cartoni animati e programmi educativi.",
+                        "icon":  "🧸"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Cartoni Animati Classici TV",
+                        "file":  "plugins/17_Cartoni_Animati_Classici_TV.ttp",
                         "id":  "17_cartoni_animati_classici_tv",
-                        "file":  "plugins/17_Cartoni_Animati_Classici_TV.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🧸 Kids \u0026 Famiglia",
+                        "name":  "Cartoni Animati Classici TV",
+                        "description":  "Canali per bambini, cartoni animati e programmi educativi.",
+                        "icon":  "🧸"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Concerti Live e Musica Archivio",
+                        "file":  "plugins/18_Concerti_Live_e_Musica_Archivio.ttp",
                         "id":  "18_concerti_live_e_musica_archivio",
-                        "file":  "plugins/18_Concerti_Live_e_Musica_Archivio.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📻 Radio \u0026 Musica",
+                        "name":  "Concerti Live e Musica Archivio",
+                        "description":  "Emittenti radiofoniche e canali musicali HD.",
+                        "icon":  "📻"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Scienza Natura e Storia Doc",
+                        "file":  "plugins/19_Scienza_Natura_e_Storia_Doc.ttp",
                         "id":  "19_scienza_natura_e_storia_doc",
-                        "file":  "plugins/19_Scienza_Natura_e_Storia_Doc.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🌍 Documentari",
+                        "name":  "Scienza Natura e Storia Doc",
+                        "description":  "Documentari su natura, scienza, tecnologia e storia.",
+                        "icon":  "🌍"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Sport Storici e Motori Epoca",
+                        "file":  "plugins/20_Sport_Storici_e_Motori_Epoca.ttp",
                         "id":  "20_sport_storici_e_motori_epoca",
-                        "file":  "plugins/20_Sport_Storici_e_Motori_Epoca.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "⚽ Sport \u0026 Motori",
+                        "name":  "Sport Storici e Motori Epoca",
+                        "description":  "Canali e dirette dedicate a sport, calcio e motori.",
+                        "icon":  "⚽"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Web Channel Video Extractor",
+                        "file":  "plugins/21_Web_Channel_Video_Extractor.ttp",
                         "id":  "21_web_channel_video_extractor",
-                        "file":  "plugins/21_Web_Channel_Video_Extractor.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "🛠️ Utility \u0026 Tool",
+                        "name":  "Web Channel Video Extractor",
+                        "description":  "Strumento avanzato per estrarre flussi video e potenziare il TV Box.",
+                        "icon":  "🛠️"
                     },
                     {
                         "version":  "1.0.0",
-                        "category":  "Addon Ufficiale",
-                        "name":  "Template Sviluppatore Addon",
+                        "file":  "plugins/Template_Sviluppatore_Addon.ttp",
                         "id":  "template_sviluppatore_addon",
-                        "file":  "plugins/Template_Sviluppatore_Addon.ttp"
+                        "howToUse":  "1. Scrivi in alto l\u0027IP del TV Box (es. 192.168.1.86:8898) e premi Installa su TV.\n2. Sulla TV apri TvBox Total Player -\u003e Total Addon.\n3. Seleziona l\u0027addon per avviarlo.",
+                        "category":  "📺 TV Live \u0026 News",
+                        "name":  "Template Sviluppatore Addon",
+                        "description":  "Pacchetto ufficiale (.ttp) pronto all\u0027uso dentro Total Addon.",
+                        "icon":  "📺"
                     }
                 ],
     "store":  "TvBox Total Free Store",
