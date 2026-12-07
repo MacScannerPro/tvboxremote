@@ -6,38 +6,44 @@
 <div class="dev" style="padding:20px">
   <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1px solid #1E293B;padding-bottom:12px">
     <div>
-      <span style="font-size:11px;background:#312E81;color:#C4B5FD;padding:3px 9px;border-radius:99px;font-weight:bold">OPEN PLUGIN SDK v1.0</span>
-      <h2 style="margin:6px 0 2px;color:#DDD6FE;font-size:19px">👨‍💻 Area Sviluppatori &amp; Creator — Crea il tuo Plugin (.ttp)</h2>
-      <div style="font-size:12.5px;color:#94A3B8">Non serve saper programmare: compila i campi qui sotto, scarica il file <code>.ttp</code> e invialo per pubblicarlo nello Store!</div>
+      <span style="font-size:11px;background:#312E81;color:#C4B5FD;padding:3px 9px;border-radius:99px;font-weight:bold">OPEN PLUGIN SDK &amp; NO-CODE STUDIO</span>
+      <h2 style="margin:6px 0 2px;color:#DDD6FE;font-size:19px">👨‍💻 Area Sviluppatori &amp; Visual Creator (.ttp)</h2>
+      <div style="font-size:12.5px;color:#94A3B8">Scegli se creare un plugin in modo guidato (con loghi e test live su TV) oppure scaricare il Template SDK completo.</div>
     </div>
     <div style="display:flex;gap:8px;flex-wrap:wrap">
-      <a href="https://t.me" target="_blank" class="btn bp" style="text-decoration:none">✈️ Invia Plugin su Telegram</a>
-      <a href="mailto:=Nuovo%20Plugin%20TTP" class="btn bc" style="text-decoration:none">✉️ Invia via Email</a>
+      <button type="button" id="tabWizBtn" class="btn bp" onclick="switchDevTab('wiz')">🎨 Visual Creator Guidato</button>
+      <button type="button" id="tabSdkBtn" class="btn bc" onclick="switchDevTab('sdk')">💻 Template Sviluppatori</button>
+      <a href="https://t.me" target="_blank" class="btn bc" style="text-decoration:none;border-color:#38BDF8;color:#7DD3FC">✈️ Invia su Telegram</a>
     </div>
   </div>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:14px">
+  <div id="devWizPane" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin-top:14px">
     <div style="display:flex;flex-direction:column;gap:8px">
-      <b style="color:#67E8F9;font-size:13px">1️⃣ Compila i dati del Plugin:</b>
-      <input id="dvName" placeholder="Nome Plugin (es. Radio Rock Italia)" oninput="updDev()">
-      <input id="dvAuth" placeholder="Tuo Nome / Nickname Autore" oninput="updDev()">
-      <select id="dvCat" onchange="updDev()" style="background:#060B19;border:1px solid #334155;color:#F8FAFC;padding:8px 11px;border-radius:8px">
-        <option>⭐ Essenziali IPTV</option><option>📺 TV Live &amp; News</option><option>⚽ Sport &amp; Motori</option><option>🎬 Cinema &amp; VOD</option><option>📻 Radio &amp; Musica</option><option>📹 Webcam &amp; Viaggi</option><option>🌍 Documentari &amp; Kids</option><option>🛠️ Strumenti &amp; Utility</option>
-      </select>
-      <input id="dvDesc" placeholder="Descrizione breve (cosa fa in 1 riga)" oninput="updDev()">
-      <textarea id="dvItems" rows="4" placeholder="Inserisci 1 flusso per riga nel formato:&#10;Nome Canale | https://link-stream.m3u8 | Gruppo" oninput="updDev()" style="background:#060B19;border:1px solid #334155;color:#F8FAFC;padding:8px 11px;border-radius:8px;font-family:monospace;font-size:11.5px"></textarea>
-      <div style="display:flex;gap:8px">
-        <button type="button" class="btn bp" style="flex:1.4" onclick="dlDevTtp()">⬇️ Scarica File .ttp Pronto</button>
-        <button type="button" class="btn bc" style="flex:0.8" onclick="navigator.clipboard.writeText(document.getElementById('dvPre').textContent);alert('✅ Codice JSON copiato!')">📋 Copia JSON</button>
+      <b style="color:#67E8F9;font-size:13px">1️⃣ Dati Generali del Plugin:</b>
+      <input id="dvName" placeholder="Nome Plugin (es. Webcam Dolomiti HD)" oninput="updDev()">
+      <div style="display:flex;gap:8px"><input id="dvAuth" placeholder="Tuo Nome / Autore" style="flex:1" oninput="updDev()"><select id="dvCat" onchange="updDev()" style="flex:1;background:#060B19;border:1px solid #334155;color:#F8FAFC;padding:8px;border-radius:8px"><option>⭐ Essenziali IPTV</option><option>📺 TV Live &amp; News</option><option>⚽ Sport &amp; Motori</option><option>🎬 Cinema &amp; VOD</option><option>📻 Radio &amp; Musica</option><option>📹 Webcam &amp; Viaggi</option><option>🌍 Documentari &amp; Kids</option><option>🛠️ Strumenti &amp; Utility</option></select></div>
+      <input id="dvDesc" placeholder="Spiegazione chiara: a cosa serve questo plugin?" oninput="updDev()">
+      <b style="color:#FDE047;font-size:13px;margin-top:4px">2️⃣ Aggiungi Contenuti (Link + Immagine Logo):</b>
+      <div style="display:flex;gap:6px"><input id="itTitle" placeholder="Titolo (es. Cortina Live)" style="flex:1"><input id="itGrp" placeholder="Gruppo (es. Montagna)" style="flex:0.8"></div>
+      <input id="itUrl" placeholder="Link flusso video (https://...m3u8 / .mp4)">
+      <div style="display:flex;gap:6px;align-items:center"><input id="itLogo" placeholder="URL Immagine / Logo (opzionale https://...png)" style="flex:1" oninput="document.getElementById('logoPrev').src=this.value.trim()||''"><img id="logoPrev" style="width:34px;height:34px;border-radius:6px;background:#060B19;border:1px solid #334155;object-fit:contain"><button type="button" class="btn bp" onclick="addWizItem()">➕ Aggiungi</button></div>
+      <div id="wizList" style="max-height:150px;overflow-y:auto;display:flex;flex-direction:column;gap:5px"></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <b style="color:#A7F3D0;font-size:13px">3️⃣ Esporta o Testa Subito sul tuo TV Box:</b>
+      <pre id="dvPre" style="margin:0;white-space:pre-wrap;word-break:break-word;max-height:245px;overflow-y:auto;border:1px solid #312E81"></pre>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="btn bp" style="flex:1" onclick="testDevOnTv()">🚀 Prova Live su TV Box</button>
+        <button type="button" class="btn bc" style="flex:1" onclick="dlDevTtp()">⬇️ Scarica .ttp</button>
+        <a href="mailto:=Nuovo%20Plugin%20TTP" class="btn bc" style="text-decoration:none">✉️ Invia</a>
       </div>
     </div>
-    <div style="display:flex;flex-direction:column;gap:8px">
-      <b style="color:#A7F3D0;font-size:13px">2️⃣ Anteprima Struttura .TTP (Leggibile &amp; Validata):</b>
-      <pre id="dvPre" style="margin:0;white-space:pre-wrap;word-break:break-word;max-height:275px;overflow-y:auto;border:1px solid #312E81"></pre>
-      <div style="font-size:11.5px;color:#94A3B8;line-height:1.45">📌 <b>Regole Store:</b> sono accettati solo flussi pubblici/legali, webcam, radio, podcast e strumenti tecnici. Ogni addon approvato riporta il nome dell'autore nello Store.</div>
-    </div>
   </div>
-</div>
-<div style="margin-top:20px;padding:14px;text-align:center;font-size:12.5px;color:#94A3B8;border-top:1px solid #1E293B">
+  <div id="devSdkPane" style="display:none;margin-top:14px">
+    <div style="font-size:12.5px;color:#CBD5E1;line-height:1.55;margin-bottom:10px"><b>Specifiche tecniche SDK (.ttp):</b> il file è un JSON UTF-8 con supporto a <code>manifestUrl</code> (aggiornamento remoto automatico senza ricaricare il file), <code>resolveRedirect</code> (risoluzione automatica flussi web) e <code>headers</code> personalizzati (User-Agent/Referer).</div>
+    <pre id="sdkTpl" style="margin:0;white-space:pre-wrap;word-break:break-word;border:1px solid #312E81"></pre>
+    <div style="display:flex;gap:8px;margin-top:10px"><button type="button" class="btn bp" onclick="dlSdkTemplate()">⬇️ Scarica Template Sviluppatore Completo (.ttp)</button><button type="button" class="btn bc" onclick="navigator.clipboard.writeText(document.getElementById('sdkTpl').textContent);alert('✅ Template copiato!')">📋 Copia Template</button></div>
+  </div>
+</div><div style="margin-top:20px;padding:14px;text-align:center;font-size:12.5px;color:#94A3B8;border-top:1px solid #1E293B">
   💎 <b>TvBox Total Player — Official Free Store &amp; Community</b> • <a href="https://t.me" target="_blank" style="color:#38BDF8;font-weight:bold;text-decoration:none">✈️ Canale Telegram</a> • <a href="mailto:tua_email@gmail.com" style="color:#22D3EE;font-weight:bold;text-decoration:none">✉️ tua_email@gmail.com</a>
 </div></div>
 <div id="termModal" onclick="if(event.target===this)this.style.display='none'"><div class="tBox"><div style="background:#0F172A;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B"><b id="tTitle" style="font-family:monospace;color:#22D3EE;font-size:13px"></b><button onclick="document.getElementById('termModal').style.display='none'" style="background:#1E293B;color:#94A3B8;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold">✕</button></div><div id="tLog" class="tLog"></div><div style="padding:10px 14px;background:#09111E;border-top:1px solid #1E293B;display:flex;gap:8px"><button id="tInstBtn" class="btn bp" style="flex:1.5">🚀 INSTALLA SUBITO SUL TV BOX</button><a id="tDlBtn" class="btn bc" style="flex:0.8" download>⬇️ Scarica .ttp</a></div></div></div>
@@ -76,23 +82,47 @@ async function openTerm(idx){
 async function inst(f,n){const ip=box.value.trim(),u=new URL(f,location.href).href;if(!ip)return alert('Inserisci prima l\'IP del TV Box in alto!');const m=document.getElementById('msg');m.textContent='⏳ Invio '+n+'...';try{const r=await fetch('http://'+ip+'/api/add_playlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:n,url:u,type:'ttp'})});m.textContent=r.ok?'✅ '+n+' installato! Apri Total Addon sulla TV.':'❌ Errore TV Box';}catch(e){m.textContent='❌ Chiamata LAN bloccata da HTTPS: usa "⬇️ .ttp" e caricalo dalla Web App!';}}
 function drawCats(){const cnt={};ALL.forEach(p=>cnt[p.category]=(cnt[p.category]||0)+1);document.getElementById('cats').innerHTML='<button class="pill '+(CAT==='ALL'?'act':'')+'" onclick="CAT=\'ALL\';drawCats();draw()">🌟 Tutti ('+ALL.length+')</button>'+Object.keys(cnt).sort((a,b)=>a.includes('Essenziali')?-1:b.includes('Essenziali')?1:a.localeCompare(b)).map(c=>'<button class="pill '+(CAT===c?'act':'')+'" onclick="CAT=\''+c.replace(/'/g,"\\'")+'\';drawCats();draw()">'+c+' ('+cnt[c]+')</button>').join('');}
 function draw(){const s=(document.getElementById('q').value||'').toLowerCase(),L=ALL.map((p,i)=>({...p,_i:i})).sort((a,b)=>(a.category||'').includes('Essenziali')?-1:(b.category||'').includes('Essenziali')?1:0).filter(p=>(CAT==='ALL'||p.category===CAT)&&(!s||p.name.toLowerCase().includes(s)||(p.description||'').toLowerCase().includes(s)||(p.readme||'').toLowerCase().includes(s)));document.getElementById('grid').innerHTML=L.map(p=>`<div class="card"><div style="display:flex;flex-direction:column;gap:8px"><div style="display:flex;justify-content:space-between"><span style="font-size:10.5px;background:#1E293B;color:#38BDF8;padding:3px 8px;border-radius:99px;font-weight:bold">${p.category}</span><span>${p.icon||'🧩'}</span></div><h3 style="margin:0;font-size:16px">${p.name}</h3><div class="b1">${p.description}</div></div><div style="display:flex;gap:6px"><button class="btn br" style="flex:1.25" onclick="openTerm(${p._i})">&gt;_ Info &amp; Uso</button><button class="btn bp" style="flex:1.15" onclick="inst('${p.file}','${p.name.replace(/'/g,"\\'")}')">🚀 Installa</button><a class="btn bc" style="flex:0.5" href="${p.file}" download>⬇️</a></div></div>`).join('');}
+let WIZ_ITEMS=[{name:'Canale Demo HD',url:'https://mux.dev:''}];
+function switchDevTab(t){
+  document.getElementById('devWizPane').style.display=t==='wiz'?'grid':'none';
+  document.getElementById('devSdkPane').style.display=t==='sdk'?'block':'none';
+  document.getElementById('tabWizBtn').className=t==='wiz'?'btn bp':'btn bc';
+  document.getElementById('tabSdkBtn').className=t==='sdk'?'btn bp':'btn bc';
+}
+function renderWizList(){
+  const el=document.getElementById('wizList');if(!el)return;
+  el.innerHTML=WIZ_ITEMS.map((it,i)=>`<div style="display:flex;justify-content:space-between;align-items:center;background:#060B19;padding:6px 9px;border-radius:7px;border:1px solid #1E293B;font-size:12px"><span><b>${it.name}</b> <span style="color:#94A3B8">(${it.group})</span></span><button type="button" onclick="WIZ_ITEMS.splice(${i},1);renderWizList();updDev()" style="background:#7F1D1D;color:#FECACA;border:none;border-radius:5px;padding:2px 7px;cursor:pointer">✕</button></div>`).join('');
+}
+function addWizItem(){
+  const n=document.getElementById('itTitle').value.trim(),u=document.getElementById('itUrl').value.trim(),g=document.getElementById('itGrp').value.trim()||'Generale',l=document.getElementById('itLogo').value.trim();
+  if(!n||!u)return alert('Inserisci almeno Titolo e Link video!');
+  WIZ_ITEMS.push({name:n,url:u,group:g,logo:l});
+  document.getElementById('itTitle').value='';document.getElementById('itUrl').value='';document.getElementById('itLogo').value='';
+  renderWizList();updDev();
+}
 function updDev(){
-  const nm=(document.getElementById('dvName')?.value||'Mio Plugin Demo').trim();
-  const au=(document.getElementById('dvAuth')?.value||'Community Dev').trim();
+  const nm=(document.getElementById('dvName')?.value||'Mio Plugin Custom').trim();
+  const au=(document.getElementById('dvAuth')?.value||'Creator').trim();
   const ct=document.getElementById('dvCat')?.value||'📺 TV Live & News';
-  const ds=(document.getElementById('dvDesc')?.value||'Descrizione chiara di cosa fa il plugin.').trim();
-  const rows=(document.getElementById('dvItems')?.value||'Canale Demo | https://example.com | Dirette').split(/\r?\n/).filter(Boolean);
-  const items=rows.map(r=>{const p=r.split('|').map(x=>x.trim());return{name:p[0]||'Stream',url:p[1]||'',group:p[2]||'Generale',logo:''};}).filter(x=>x.url);
-  const obj={ttp:1,id:'dev.'+nm.toLowerCase().replace(/[^a-z0-9]/g,'_'),name:nm,author:au,version:'1.0.0',category:ct,description:ds,items};
+  const ds=(document.getElementById('dvDesc')?.value||'Spiegazione chiara di cosa fa il plugin.').trim();
+  const obj={ttp:1,id:'creator.'+nm.toLowerCase().replace(/[^a-z0-9]/g,'_'),name:nm,author:au,version:'1.0.0',category:ct,description:ds,resolveRedirect:true,items:WIZ_ITEMS};
   const pre=document.getElementById('dvPre');if(pre)pre.textContent=JSON.stringify(obj,null,2);
 }
-function dlDevTtp(){
-  updDev();const txt=document.getElementById('dvPre').textContent;
-  const nm=(document.getElementById('dvName')?.value||'mio_plugin').trim().replace(/[^a-zA-Z0-9_-]/g,'_');
-  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download=nm+'.ttp';a.click();
+async function testDevOnTv(){
+  updDev();const ip=box.value.trim();if(!ip)return alert('Inserisci prima l\'IP del TV Box in alto a destra!');
+  const txt=document.getElementById('dvPre').textContent,nm=(document.getElementById('dvName')?.value||'Test Plugin').trim();
+  const b64='data:application/octet-stream;base64,'+btoa(unescape(encodeURIComponent(txt)));
+  const m=document.getElementById('msg');m.textContent='⏳ Invio plugin di test al TV Box...';
+  try{const r=await fetch('http://'+ip+'/api/add_playlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:nm,url:b64,type:'ttp'})});m.textContent=r.ok?'✅ Plugin di test inviato! Apri Total Addon sulla TV per provarlo.':'❌ Errore TV Box';}catch(_){m.textContent='❌ Se sei in HTTPS usa "Scarica .ttp" e caricalo dalla Web App!';}
 }
-setTimeout(updDev,150);
+function dlSdkTemplate(){
+  const txt=document.getElementById('sdkTpl').textContent;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([txt],{type:'application/json'}));a.download='Template_Sviluppatore_TTP.ttp';a.click();
+}
+setTimeout(()=>{renderWizList();updDev();const s=document.getElementById('sdkTpl');if(s)s.textContent=JSON.stringify({ttp:1,id:'dev.nome.plugin',name:'Nome Plugin Ufficiale',author:'TuoNome',version:'1.0.0',category:'📺 TV Live & News',description:'Spiegazione chiara a prova di utente.',manifestUrl:'https://github.io:{'User-Agent':'Mozilla/5.0'},items:[{name:'Canale HD 1',url:'https://example.com'}]},null,2);},180);
 fetch('catalog.json?v='+Date.now()).then(r=>r.json()).then(d=>{ALL=d.plugins||[];drawCats();draw();});
 </script><script src="https://google.com"></script></body></html>
+
+
 
 
