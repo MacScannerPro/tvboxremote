@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TvBox Total Free Store — Addon &amp; Plugin Ufficiali</title>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#060B19;color:#F8FAFC;padding:20px}
+.wrap{max-width:1050px;margin:0 auto}
+.top{background:linear-gradient(135deg,#0F172A,#1E1B4B);border:1.5px solid #22D3EE;border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;box-shadow:0 0 30px rgba(34,211,238,.18)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin-top:18px}
+.card{background:#0F172A;border:1px solid #1E293B;border-radius:12px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}
+.card:hover{border-color:#22D3EE}
+.btn{border:none;border-radius:8px;padding:8px 12px;font-weight:800;font-size:12px;cursor:pointer;text-decoration:none;text-align:center}
+.bp{background:linear-gradient(90deg,#22D3EE,#10B981);color:#042F2E}
+.bc{background:#1E293B;color:#E2E8F0;border:1px solid #334155}
+input{background:#060B19;border:1px solid #334155;color:#F8FAFC;padding:8px 10px;border-radius:8px;font-size:12.5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <div style="font-size:11px;color:#22D3EE;font-weight:800;letter-spacing:1px">ECOSISTEMA MODULARE TVBOX TOTAL PLAYER</div>
+      <h1 style="margin:4px 0;font-size:22px">🛒 Total Free Store — Addon &amp; Plugin (.ttp)</h1>
+      <div style="font-size:12.5px;color:#94A3B8">Installazione istantanea 1-Click sul tuo TV Box oppure download diretto del pacchetto .ttp</div>
+    </div>
+    <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+      <input id="boxIp" placeholder="IP TV Box (es. 192.168.1.86:8898)" style="width:225px">
+      <a href="index.html" class="btn bc">🎛️ Torna alla Web App</a>
+    </div>
+  </div>
+  <div id="stMsg" style="margin-top:12px;font-size:13px;color:#34D399;font-weight:bold"></div>
+  <div id="grid" class="grid">Caricamento catalogo ufficiale...</div>
+</div>
+<script>
+const qp = new URLSearchParams(location.search);
+const boxInp = document.getElementById('boxIp');
+boxInp.value = qp.get('box') || localStorage.getItem('tvbox_store_ip') || '';
+boxInp.onchange = () => localStorage.setItem('tvbox_store_ip', boxInp.value.trim());
+async function installPlugin(file, name) {
+  const ip = boxInp.value.trim();
+  const absUrl = new URL(file, location.href).href;
+  if (!ip) { alert('Inserisci in alto l\'IP del tuo TV Box (es. 192.168.1.86:8898) oppure usa "Scarica .ttp"!'); return; }
+  const msg = document.getElementById('stMsg');
+  msg.textContent = '⏳ Invio addon "' + name + '" al TV Box (' + ip + ')...';
+  try {
+    const r = await fetch('http://' + ip + '/api/add_playlist', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({name, url: absUrl, type: 'ttp'})});
+    msg.textContent = r.ok ? ('✅ Addon "' + name + '" installato sul TV Box! Apri la sezione Addon sulla TV.') : '❌ Errore risposta TV Box';
+  } catch (e) { msg.textContent = '❌ Impossibile contattare il TV Box in LAN (' + ip + '). Verifica che sia acceso o scarica il .ttp.'; }
+}
+fetch('catalog.json?v=' + Date.now()).then(r => r.json()).then(d => {
+  const list = d.plugins || [];
+  document.getElementById('grid').innerHTML = list.map(p => `
+    <div class="card">
+      <div>
+        <span style="font-size:10px;background:#1E293B;color:#38BDF8;padding:3px 7px;border-radius:99px;font-weight:bold">${p.category || 'Addon Ufficiale'} • v${p.version || '1.0'}</span>
+        <h3 style="margin:8px 0 4px;font-size:15px">${p.name}</h3>
+        <div style="font-size:11px;color:#94A3B8;font-family:monospace">${p.file}</div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn bp" style="flex:1.4" onclick="installPlugin('${p.file}','${p.name.replace(/'/g,"\\'")}')">🚀 Installa su TV</button>
+        <a class="btn bc" style="flex:1" href="${p.file}" download>⬇️ .ttp</a>
+      </div>
+    </div>`).join('');
+});
+</script>
+</body></html>

@@ -1,0 +1,174 @@
+{
+    "plugins":  [
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Canali Italia DTT",
+                        "id":  "01_canali_italia_dtt",
+                        "file":  "plugins/01_Canali_Italia_DTT.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Cineteca Classici Pubblico Dominio",
+                        "id":  "02_cineteca_classici_pubblico_dominio",
+                        "file":  "plugins/02_Cineteca_Classici_Pubblico_Dominio.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Radio Jukebox Italia",
+                        "id":  "02_radio_jukebox_italia",
+                        "file":  "plugins/02_Radio_Jukebox_Italia.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Documentari Spazio Natura Archivio",
+                        "id":  "03_documentari_spazio_natura_archivio",
+                        "file":  "plugins/03_Documentari_Spazio_Natura_Archivio.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "News Meteo 24H",
+                        "id":  "03_news_meteo_24h",
+                        "file":  "plugins/03_News_Meteo_24H.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Cineteca TMDB Cinema",
+                        "id":  "04_cineteca_tmdb_cinema",
+                        "file":  "plugins/04_Cineteca_TMDB_Cinema.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Total Downloader",
+                        "id":  "05_total_downloader",
+                        "file":  "plugins/05_Total_Downloader.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Eventi Sportivi Live",
+                        "id":  "06_eventi_sportivi_live",
+                        "file":  "plugins/06_Eventi_Sportivi_Live.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "TvBox Total Control",
+                        "id":  "07_tvbox_total_control",
+                        "file":  "plugins/07_TvBox_Total_Control.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "MediaCenter Locale USB NAS",
+                        "id":  "08_mediacenter_locale_usb_nas",
+                        "file":  "plugins/08_MediaCenter_Locale_USB_NAS.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "DNS Sicuri e VPN Guard",
+                        "id":  "09_dns_sicuri_e_vpn_guard",
+                        "file":  "plugins/09_DNS_Sicuri_e_VPN_Guard.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Podcast Audiolibri RadioTalk",
+                        "id":  "10_podcast_audiolibri_radiotalk",
+                        "file":  "plugins/10_Podcast_Audiolibri_RadioTalk.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Webcam Live Italia Mondo",
+                        "id":  "11_webcam_live_italia_mondo",
+                        "file":  "plugins/11_Webcam_Live_Italia_Mondo.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Giochi Arcade e Utility TV",
+                        "id":  "12_giochi_arcade_e_utility_tv",
+                        "file":  "plugins/12_Giochi_Arcade_e_Utility_TV.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Relax Ambient Camino 4K",
+                        "id":  "13_relax_ambient_camino_4k",
+                        "file":  "plugins/13_Relax_Ambient_Camino_4K.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Fitness Yoga Casa TV",
+                        "id":  "14_fitness_yoga_casa_tv",
+                        "file":  "plugins/14_Fitness_Yoga_Casa_TV.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Cucina Ricette Chef TV",
+                        "id":  "15_cucina_ricette_chef_tv",
+                        "file":  "plugins/15_Cucina_Ricette_Chef_TV.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Bambini Cartoni Educativi",
+                        "id":  "16_bambini_cartoni_educativi",
+                        "file":  "plugins/16_Bambini_Cartoni_Educativi.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Cartoni Animati Classici TV",
+                        "id":  "17_cartoni_animati_classici_tv",
+                        "file":  "plugins/17_Cartoni_Animati_Classici_TV.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Concerti Live e Musica Archivio",
+                        "id":  "18_concerti_live_e_musica_archivio",
+                        "file":  "plugins/18_Concerti_Live_e_Musica_Archivio.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Scienza Natura e Storia Doc",
+                        "id":  "19_scienza_natura_e_storia_doc",
+                        "file":  "plugins/19_Scienza_Natura_e_Storia_Doc.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Sport Storici e Motori Epoca",
+                        "id":  "20_sport_storici_e_motori_epoca",
+                        "file":  "plugins/20_Sport_Storici_e_Motori_Epoca.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Web Channel Video Extractor",
+                        "id":  "21_web_channel_video_extractor",
+                        "file":  "plugins/21_Web_Channel_Video_Extractor.ttp"
+                    },
+                    {
+                        "version":  "1.0.0",
+                        "category":  "Addon Ufficiale",
+                        "name":  "Template Sviluppatore Addon",
+                        "id":  "template_sviluppatore_addon",
+                        "file":  "plugins/Template_Sviluppatore_Addon.ttp"
+                    }
+                ],
+    "store":  "TvBox Total Free Store",
+    "updated":  "2026-12-07"
+}

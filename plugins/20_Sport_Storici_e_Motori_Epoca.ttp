@@ -1,0 +1,14 @@
+{
+    "id":  "official.sports.motors",
+    "color":  "#F59E0B",
+    "version":  "1.0.0",
+    "ttp":  1,
+    "author":  "TvBox Official",
+    "items":  [
+
+              ],
+    "name":  "[SPORT] Motori d\u0027Epoca \u0026 Sport Storici",
+    "badge":  "MOTORI \u0026 SPORT",
+    "description":  "Corse automobilistiche storiche, Formula 1 d epoca, aviazione e grandi eventi sportivi",
+    "icon":  "sports"
+}

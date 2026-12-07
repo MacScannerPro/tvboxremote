@@ -1,0 +1,1 @@
+{"ttp":1,"id":"official.cineteca.tmdb","name":"[IT] Cineteca TMDB & Cinema","author":"TvBox Official","version":"1.1.0","badge":"CINEMA & SERIE","color":"#E11D48","icon":"cinema","description":"Catalogo Film e Serie TMDB con ricerca automatica nelle tue liste","items":[{"name":"Apri Cineteca TMDB","group":"Cinema","logo":"","url":"cineteca://dashboard"}]}

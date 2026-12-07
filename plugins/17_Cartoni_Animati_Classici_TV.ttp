@@ -1,0 +1,14 @@
+{
+    "id":  "official.cartoons.classics",
+    "color":  "#3B82F6",
+    "version":  "1.0.0",
+    "ttp":  1,
+    "author":  "TvBox Official",
+    "items":  [
+
+              ],
+    "name":  "[KIDS] Cartoni Animati Classici (HD)",
+    "badge":  "CARTONI TV",
+    "description":  "Collezione di cartoni animati classici: Popeye, Superman, Betty Boop, Looney Tunes e fiabe",
+    "icon":  "tv"
+}

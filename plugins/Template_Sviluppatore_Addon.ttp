@@ -1,0 +1,26 @@
+{
+  "ttp": 1,
+  "id": "community.nome.addon",
+  "name": "Nome del Tuo Addon",
+  "author": "Il Tuo Nome",
+  "version": "1.0.0",
+  "badge": "CATEGORIA",
+  "color": "#10B981",
+  "icon": "https://esempio.com",
+  "description": "Descrizione breve di cosa offre questo addon sulla TV",
+  "manifestUrl": "",
+  "searchUrlTemplate": "",
+  "extractRegex": "",
+  "resolveRedirect": false,
+  "headers": {
+    "User-Agent": "Mozilla/5.0 (Linux; Android 13; SHIELD Android TV)"
+  },
+  "items": [
+    {
+      "name": "Titolo Canale o Contenuto 1",
+      "group": "Categoria 1",
+      "logo": "https://esempio.com",
+      "url": "https://esempio.com"
+    }
+  ]
+}

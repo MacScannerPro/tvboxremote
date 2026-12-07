@@ -1,0 +1,15 @@
+==========================================================
+GUIDA RAPIDA PUBBLICAZIONE WEB APP & TOTAL FREE STORE
+==========================================================
+1. Apri il tuo repository GitHub Pages (quello che termina con .github.io).
+2. Carica ("Add file -> Upload files") TUTTO il contenuto della cartella:
+   C:\TvBox_Build\DIST_WEB_STORE\
+   ovvero:
+   - index.html
+   - store.html
+   - catalog.json
+   - la cartella plugins\ (con tutti i 24 file .ttp)
+3. Premi "Commit changes".
+4. Dopo 60 secondi avrai online:
+   - La Web App aggiornata su: https://github.io
+   - Il Total Free Store su:  https://github.io

@@ -1,0 +1,1 @@
+{"ttp":1,"id":"official.total.control","name":"[IT] TvBox Total Control","author":"TvBox Official","version":"1.0.0","badge":"SYSTEM CONTROL","color":"#14B8A6","icon":"doc","description":"Telemetria hardware, avvio app e controllo dispositivo dalla Web Console","items":[{"name":"Apri TvBox Total Control","group":"Sistema","logo":"","url":"control://device"}]}

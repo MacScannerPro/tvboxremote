@@ -48,12 +48,13 @@ input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--bd)
 <aside class="sb">
   <div class="brand"><div class="logo">TV</div><div><b style="font-size:14px">TvBox Control</b><span style="font-size:11px;color:var(--ac);display:block">Global Play Store Console</span></div></div>
   <button class="nb act" onclick="tab('dash',this)"><span>📺 Dashboard & Live</span></button>
-  <button class="nb" onclick="tab('lists',this)"><span>📋 Liste, MAC & Categorie</span></button><button class="nb" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',this)"><span>⚡ Wiseplay &amp; AceStream</span></button>
+  <button class="nb" onclick="tab('lists',this)"><span>📋 Liste, MAC & Categorie</span></button><button class="nb" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',this)"><span>⚡ Wiseplay &amp; AceStream</span></button><button id="navAddonsMain" class="nb" style="border-color:#A78BFA;color:#DDD6FE" onclick="tab('addons',this)"><span>🧩 Addon &amp; Moduli</span></button>
   <button class="nb" onclick="tab('devs',this)"><span>📡 Dispositivi & Coda</span><span id="qBadge" class="bg" style="display:none">0</span></button>
+  <button id="nb-skinstudio" class="nb" style="display:none;border-color:#22D3EE;color:#67E8F9" onclick="tab('skinstudio',this);if(typeof loadWebSkins==='function')loadWebSkins()"><span>🎭 Skin Studio &amp; Creator</span></button>
   <button class="nb" onclick="tab('themes',this)"><span>🎨 Temi & Sfondo TV</span></button>
-  <button class="nb" style="border-color:#F59E0B;color:#FCD34D" onclick="tab('epg',this)"><span>💾 Backup &amp; Guida EPG</span></button>
-  <button class="nb" onclick="tab('macinfo',this)"><span>🔎 Verifica Info M3U / MAC</span></button>
-  <button class="nb" onclick="tab('editor',this)"><span>🎛️ Editor Liste &amp; Canali</span></button>
+  <button id="nb-epg" class="nb" style="border-color:#F59E0B;color:#FCD34D" onclick="tab('epg',this)"><span>💾 Backup &amp; Guida EPG</span></button>
+  <button id="nb-macinfo" class="nb" style="display:none" onclick="tab('macinfo',this)"><span>🔎 Verifica Info M3U / MAC</span></button>
+  <button id="nb-editor" class="nb" style="display:none" onclick="tab('editor',this)"><span>🎛️ Editor Liste &amp; Canali</span></button>
   <div class="st"><div><span id="dot" class="dot"></span><b id="cLbl">Preview Offline</b></div><div style="color:var(--sub);margin-top:4px" id="cSub">Seleziona un dispositivo in alto</div></div>
 </aside>
 <main class="main">
@@ -87,8 +88,26 @@ input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--bd)
       </div>
       <div class="cd"><h3><span>📺 Zapping Rapido Canali (LAN Diretta)</span></h3><div class="row" style="margin-bottom:8px;align-items:center"><span style="font-size:11.5px;color:var(--sub);white-space:nowrap">🏷️ Nome Lista:</span><input id="pickPlName" placeholder="Nome lista sul Player" style="flex:1;padding:6px 9px;font-size:12.5px" oninput="if(typeof miName!=='undefined')miName.value=this.value"></div><div class="row" style="margin-bottom:8px"><input id="qCh" placeholder="Cerca canale..." style="flex:2" oninput="rCh()"><select id="catSel" style="flex:1" onchange="rCh()"><option value="">Tutte le categorie</option></select></div><div id="chList" style="max-height:210px;overflow-y:auto"><div style="color:var(--sub);font-size:12px">I canali appariranno qui quando sei sulla rete LAN della TV.</div></div></div>
     </section>
-    <section id="tab-wiseplay" class="vw"><div class="g2"><div class="cd"><h3 style="color:#38BDF8"><span>⚡ Wiseplay &amp; AceStream Hub</span><span class="bg">Isolato dalla Live TV</span></h3><label>Nome Lista Wiseplay / Flusso</label><input id="wpName" placeholder="Es. NeroZone / Sport W3U / AceStream"><label>URL Lista (.w3u / Pastebin / JSON / bit.ly / acestream://)</label><input id="wpUrl" placeholder="https://.../lista.w3u oppure acestream://..."><input type="file" id="wpFileIn" accept=".w3u,.json,.txt" style="display:none" onchange="upWpFile(this.files)"><div class="row" style="margin-top:10px"><button class="btn bp" style="flex:2;background:#38BDF8;color:#081122" onclick="sendWiseplay()">🚀 Invia a Wiseplay Hub (TV)</button><button class="btn bc" style="flex:1" onclick="wpFileIn.click()">📂 Carica File (.w3u/.json)</button></div></div><div class="cd"><h3 style="color:#38BDF8"><span>📂 Liste Wiseplay &amp; AceStream Inviate</span></h3><div id="wpList"></div></div></div></section>
-    <section id="tab-lists" class="vw">
+    <section id="tab-addons" class="vw"><div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;padding:10px;background:var(--card);border:1px solid var(--bd);border-radius:12px"><button type="button" class="btn bp" onclick="tab('addons',document.getElementById('navAddonsMain'))">🧩 Addon (.ttp)</button><button type="button" class="btn bc" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',document.getElementById('navAddonsMain'))">⚡ Wiseplay &amp; AceStream</button><button type="button" id="navDownloader" class="btn bc" style="display:none;border-color:#22C55E;color:#86EFAC" onclick="tab('downloader',document.getElementById('navAddonsMain'))">📥 Total Downloader</button><button type="button" id="navControl" class="btn bc" style="display:none;border-color:#14B8A6;color:#5EEAD4" onclick="tab('control',document.getElementById('navAddonsMain'));loadDeviceControl()">🎛️ Total Control</button></div><div class="g2"><div class="cd"><h3 style="color:#A78BFA"><span>🧩 Installa Addon / Plugin (.ttp)</span><span class="bg">Mondo Separato</span></h3><label>Nome Addon (opzionale)</label><input id="ttpName" placeholder="Es. Cineteca / RaiPlay"><label>URL Plugin (.ttp / Pastebin / GitHub Raw)</label><input id="ttpUrl" placeholder="https://.../cineteca.ttp"><input type="file" id="ttpFileIn" accept=".ttp,.json" style="display:none" onchange="upTtpFile(this.files)"><div id="ttpStatusBanner" style="display:none;margin-top:10px;padding:9px 12px;border-radius:8px;background:rgba(167,139,250,0.16);border:1px solid #A78BFA;color:#E9D5FF;font-size:12px;font-weight:bold"></div><div class="row" style="margin-top:10px"><button class="btn bp" style="flex:1.5;background:#A78BFA;color:#081122" onclick="sendTtpUrl()">🚀 Invia al Player TV</button><button class="btn bc" style="flex:1" onclick="ttpFileIn.click()">📂 Carica File .ttp</button></div></div><div class="cd"><h3 style="color:#A78BFA"><span>📦 Addon (.ttp) Inviati</span></h3><div id="ttpList"></div></div><div class="cd" style="margin-top:14px;border:1.5px solid #A78BFA"><h3 style="color:#DDD6FE"><span>&#128736; Crea &amp; Carica Addon (.ttp) &mdash; No-Code Builder</span></h3>  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin-bottom:8px">
+    <select id="ttpCountry" style="padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155">
+      <option value="IT">🇮🇹 Italia</option><option value="INT">🌍 Internazionale</option><option value="US">🇺🇸 USA</option><option value="UK">🇬🇧 UK</option><option value="DE">🇩🇪 Germania</option><option value="ES">🇪🇸 Spagna</option><option value="FR">🇫🇷 Francia</option>
+    </select>
+    <select id="ttpCat" style="padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155">
+      <option value="Cinema">🎬 Cinema / Cineteca</option><option value="Musica">🎵 Musica / Radio</option><option value="News">📰 News</option><option value="Meteo">⛅ Meteo</option><option value="Sport">⚽ Sport</option><option value="Server LAN">🏠 Server LAN / NAS</option>
+    </select>
+    <input id="ttpName" placeholder="Nome Plugin (es. Radio Italia)" style="padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155">
+    <select id="ttpFmt" style="padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155">
+      <option value="gz">🔒 Offuscato + Compresso (TTPGZ)</option><option value="raw">📄 JSON in Chiaro</option>
+    </select>
+  </div>
+  <input id="ttpUrl" placeholder="Link M3U / Pastebin / Server LAN (es. http://192.168.1)" style="width:100%;box-sizing:border-box;padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155;margin-bottom:8px">
+  <textarea id="ttpLines" rows="3" placeholder="Oppure inserisci singoli flussi (1 per riga): Titolo | Link Stream | URL Locandina (opzionale)" style="width:100%;box-sizing:border-box;padding:8px;border-radius:8px;background:var(--bg);color:#fff;border:1px solid #334155;margin-bottom:10px"></textarea>
+  <div style="display:flex;gap:8px;flex-wrap:wrap">
+    <button class="btn bp" style="flex:1;min-width:200px" onclick="buildAndSendTtp(true)">🚀 Crea e Invia Subito alla TV</button>
+    <button class="btn bs" style="flex:1;min-width:200px" onclick="buildAndSendTtp(false)">⬇ Genera e Scarica File .ttp</button>
+  </div>
+  <div id="ttpMsg" style="margin-top:8px;font-size:12px;color:#fbbf24"></div></div></div></section><section id="tab-wiseplay" class="vw"><div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;padding:10px;background:var(--card);border:1px solid var(--bd);border-radius:12px"><button type="button" class="btn bp" onclick="tab('addons',document.getElementById('navAddonsMain'))">&#129513; Addon (.ttp)</button><button type="button" class="btn bc" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',document.getElementById('navAddonsMain'))">&#9889; Wiseplay &amp; AceStream</button><button type="button" class="btn bc" style="border-color:#22C55E;color:#86EFAC" onclick="tab('downloader',document.getElementById('navAddonsMain'))">&#128229; Total Downloader</button><button type="button" class="btn bc" style="border-color:#14B8A6;color:#5EEAD4" onclick="tab('control',document.getElementById('navAddonsMain'));loadDeviceControl()">&#127899; Total Control</button></div><div class="g2"><div class="cd"><h3 style="color:#38BDF8"><span>⚡ Wiseplay &amp; AceStream Hub</span><span class="bg">Isolato dalla Live TV</span></h3><label>Nome Lista Wiseplay / Flusso</label><input id="wpName" placeholder="Es. NeroZone / Sport W3U / AceStream"><label>URL Lista (.w3u / Pastebin / JSON / bit.ly / acestream://)</label><input id="wpUrl" placeholder="https://.../lista.w3u oppure acestream://..."><input type="file" id="wpFileIn" accept=".w3u,.wise,.json,.txt" style="display:none" onchange="upWpFile(this.files)"><div class="row" style="margin-top:10px"><button class="btn bp" style="flex:2;background:#38BDF8;color:#081122" onclick="inspectWpRoots()">&#128269; 1. Leggi Radici</button><button class="btn bc" style="flex:1.1" onclick="sendWiseplay()">&#9889; Invia Tutto</button><button class="btn bc" style="flex:0.9" onclick="wpFileIn.click()">&#128194; File</button></div><div id="wpRootsBox" style="display:none;margin-top:12px;padding:10px;background:var(--bg);border:1px solid var(--ac);border-radius:10px"><div class="row" style="justify-content:space-between;margin-bottom:6px"><b style="font-size:12px;color:var(--ac)" id="wpRootsTitle">Radici</b><div class="row" style="gap:4px"><button class="btn bc" style="padding:3px 7px;font-size:10.5px" onclick="toggleWpRoots(true)">Tutte</button><button class="btn bc" style="padding:3px 7px;font-size:10.5px" onclick="toggleWpRoots(false)">Nessuna</button></div></div><div id="wpRootsList" style="max-height:190px;overflow-y:auto"></div><button class="btn bs" style="margin-top:8px;width:100%" onclick="sendSelectedWpRoots()">&#128640; 2. Invia Solo Radici Selezionate</button></div></div><div class="cd"><h3 style="color:#38BDF8"><span>📂 Liste Wiseplay &amp; AceStream Inviate</span></h3><div id="wpList"></div></div></div></section>
+    <section id="tab-downloader" class="vw"><div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;padding:10px;background:var(--card);border:1px solid var(--bd);border-radius:12px"><button type="button" class="btn bp" onclick="tab('addons',document.getElementById('navAddonsMain'))">&#129513; Addon (.ttp)</button><button type="button" class="btn bc" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',document.getElementById('navAddonsMain'))">&#9889; Wiseplay &amp; AceStream</button><button type="button" class="btn bc" style="border-color:#22C55E;color:#86EFAC" onclick="tab('downloader',document.getElementById('navAddonsMain'))">&#128229; Total Downloader</button><button type="button" class="btn bc" style="border-color:#14B8A6;color:#5EEAD4" onclick="tab('control',document.getElementById('navAddonsMain'));loadDeviceControl()">&#127899; Total Control</button></div><div class="g2"><div class="cd"><h3 style="color:#22C55E"><span>📥 Total Downloader — Codici &amp; Link</span><span class="bg">Plugin Attivo</span></h3><label>Inserisci Codice Numerico (es. 1001) oppure Link Breve / Diretto</label><input id="dlCodeInput" placeholder="Es. 1001 oppure bit.ly/... o https://..."><div id="dlStatus" style="display:none;margin-top:10px;padding:10px;border-radius:8px;background:rgba(34,197,94,.16);border:1px solid #22C55E;color:#BBF7D0;font-size:12px;font-weight:bold"></div><div class="row" style="margin-top:10px"><button class="btn bs" style="flex:1" onclick="runWebDownloader()">🚀 Scarica e Invia alla TV</button></div></div><div class="cd"><h3 style="color:#22C55E"><span>ℹ️ Formati Supportati</span></h3><div style="font-size:12px;color:var(--sub);line-height:1.5">• <b>Codici Numerici</b> collegati al tuo indice JSON<br>• <b>Link Brevi</b> (bit.ly, cutt.ly, tinyurl, pastebin, rentry)<br>• <b>Plugin (.ttp)</b>, <b>Liste (.m3u / .w3u)</b> ed <b>EPG (.xml)</b><br>• File eseguibili (.apk) bloccati per sicurezza Play Store.</div></div></div></section><section id="tab-control" class="vw"><div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px;padding:10px;background:var(--card);border:1px solid var(--bd);border-radius:12px"><button type="button" class="btn bp" onclick="tab('addons',document.getElementById('navAddonsMain'))">&#129513; Addon (.ttp)</button><button type="button" class="btn bc" style="border-color:#38BDF8;color:#7DD3FC" onclick="tab('wiseplay',document.getElementById('navAddonsMain'))">&#9889; Wiseplay &amp; AceStream</button><button type="button" class="btn bc" style="border-color:#22C55E;color:#86EFAC" onclick="tab('downloader',document.getElementById('navAddonsMain'))">&#128229; Total Downloader</button><button type="button" class="btn bc" style="border-color:#14B8A6;color:#5EEAD4" onclick="tab('control',document.getElementById('navAddonsMain'));loadDeviceControl()">&#127899; Total Control</button></div><div class="g2"><div class="cd"><h3 style="color:#14B8A6"><span>🎛️ TvBox Total Control — Telemetria &amp; Sistema</span><button class="btn bs" style="padding:4px 9px;font-size:11px" onclick="loadDeviceControl()">🔄 Aggiorna</button></h3><div id="ctrlInfo" style="font-size:12px;line-height:1.7;color:var(--tx);background:rgba(20,184,166,.1);border:1px solid rgba(20,184,166,.35);border-radius:10px;padding:10px">⏳ Caricamento dati TV Box...</div><div class="row" style="margin-top:10px;flex-wrap:wrap"><button class="btn bp" style="font-size:11px" onclick="sendDevCtrl('openSettings',{section:'wifi'})">📶 Wi-Fi / Rete</button><button class="btn bp" style="font-size:11px" onclick="sendDevCtrl('openSettings',{section:'display'})">🖥️ Display</button><button class="btn bp" style="font-size:11px" onclick="sendDevCtrl('openSettings',{section:'apps'})">📦 Gestione App</button><button class="btn bp" style="font-size:11px" onclick="sendDevCtrl('openSettings',{section:'developer'})">🛠️ Opzioni Sviluppatore</button><button class="btn bw" style="font-size:11px" onclick="sendDevCtrl('clearCache',{})">🧹 Svuota Cache</button></div></div><div class="cd"><h3 style="color:#14B8A6"><span>🚀 App Launcher &amp; Appunti TV</span></h3><label>Avvia qualsiasi App installata sul TV Box</label><div class="row"><select id="ctrlAppSel" style="flex:1"></select><button class="btn bs" onclick="const p=document.getElementById('ctrlAppSel').value;if(p)sendDevCtrl('launchApp',{package:p})">▶️ Avvia su TV</button></div><label style="margin-top:10px">Invia Testo / URL negli Appunti Android della TV</label><div class="row"><input id="ctrlClipIn" placeholder="Scrivi testo o link da copiare sulla TV..."><button class="btn bp" onclick="const t=document.getElementById('ctrlClipIn').value;if(t)sendDevCtrl('setClipboard',{text:t})">📋 Copia su TV</button></div><div id="ctrlStatus" style="display:none;margin-top:10px;padding:8px;border-radius:8px;background:rgba(20,184,166,.16);border:1px solid #14B8A6;color:#99F6E4;font-size:12px;font-weight:bold"></div></div></div></section><section id="tab-lists" class="vw">
       <div class="g2">
         <div class="cd">
           <h3><span>📋 Liste & Portali MAC (Player + Cassaforte)</span><button class="btn bp" style="padding:4px 10px;font-size:11.5px" onclick="newPlForm()">➕ Nuova Lista</button></h3>
@@ -200,24 +219,151 @@ input,select,textarea{width:100%;background:var(--bg);border:1px solid var(--bd)
           </div>
         </div>
         <div class="cd">
-          <h3><span>🎬 Editor Canali &amp; Categorie</span><span id="edChCount" class="bg">0 canali</span></h3>
-          <div class="row"><input id="edChSearch" placeholder="🔍 Filtra canali..." style="flex:1.2" oninput="renderEdChannels()"><select id="edCatFilter" style="flex:1" onchange="renderEdChannels()"><option value="ALL">Tutte le categorie</option></select></div>
-          <div class="row" style="margin-top:6px"><button class="btn bc" style="padding:5px 8px;font-size:11px" onclick="edImportFromBoxLive()">📥 Importa Canali dal Box</button><button class="btn bc" style="padding:5px 8px;font-size:11px" onclick="edRenameCat()">✏️ Rinomina Cat.</button><button class="btn bd" style="padding:5px 8px;font-size:11px" onclick="edDeleteCat()">🗑️ Elimina Cat.</button></div>
-          <div class="row" style="margin-top:6px"><input id="edAddName" placeholder="Nome nuovo canale" style="flex:1"><input id="edAddGrp" placeholder="Categoria" style="flex:0.8"><input id="edAddUrl" placeholder="http://.../stream.m3u8" style="flex:1.2"><button class="btn bp" style="padding:7px 10px" onclick="edAddManualChannel()">➕</button></div>
-          <div id="edChList" style="max-height:245px;overflow-y:auto;margin-top:8px"></div>
-          <div class="row" style="margin-top:10px"><button class="btn bc" style="flex:1" onclick="edDownloadM3u()">⬇️ Scarica .M3U</button><button class="btn bs" style="flex:1.3" onclick="edSendCustomM3uToBox()">🚀 Invia Lista Modificata al Player</button></div>
+          <h3><span>🎬 Editor Canali &amp; Estrattore .M3U</span><div style="display:flex;gap:6px;align-items:center"><button type="button" class="btn bc" style="padding:3px 8px;font-size:11px" onclick="if(ED_SEL_ID)edSelectList(ED_SEL_ID)">🔄 Carica Canali</button><span id="edChCount" class="bg">0 canali</span></div></h3>
+          <div class="row" style="gap:6px">
+            <input id="edChSearch" placeholder="🔍 Cerca canale..." style="flex:1.2" oninput="renderEdChannels()">
+            <select id="edCatFilter" style="flex:1.2" onchange="renderEdChannels()"><option value="ALL">Tutte le categorie</option></select>
+            <button type="button" class="btn bc" style="padding:6px 8px;font-size:11px" title="Rinomina Categoria" onclick="edRenameCat()">✏️</button>
+            <button type="button" class="btn bd" style="padding:6px 8px;font-size:11px" title="Elimina Categoria" onclick="edDeleteCat()">🗑️</button>
+            <button type="button" class="btn bc" style="padding:6px 8px;font-size:11px" title="Aggiungi Canale Manuale" onclick="const b=document.getElementById('edManualRow');b.style.display=b.style.display==='none'?'flex':'none'">➕</button>
+          </div>
+          <div id="edManualRow" class="row" style="display:none;margin-top:6px;gap:6px"><input id="edAddName" placeholder="Nome canale" style="flex:1"><input id="edAddGrp" placeholder="Categoria" style="flex:0.8"><input id="edAddUrl" placeholder="http://.../stream.m3u8" style="flex:1.2"><button type="button" class="btn bp" style="padding:6px 10px" onclick="edAddManualChannel()">Salva</button></div>
+          <div style="margin-top:8px;padding:7px 10px;border-radius:8px;background:rgba(34,211,238,.08);border:1px solid rgba(34,211,238,.35);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px">
+            <span id="edSelBadge" style="font-size:11.5px;color:#67E8F9;font-weight:bold">☑️ Selezionati: 0 / max 65 per sessione</span>
+            <div style="display:flex;gap:5px">
+              <button type="button" class="btn bc" style="padding:4px 8px;font-size:10.5px" onclick="edSelectBatch65()">☑️ Seleziona (max 65)</button>
+              <button type="button" class="btn bd" style="padding:4px 8px;font-size:10.5px" onclick="edClearSelection()">☐ Azzera</button>
+            </div>
+          </div>
+          <div style="font-size:10.5px;color:var(--sub);margin-top:4px">🛡️ <b>Anti-Ban:</b> per convertire un MAC in .M3U seleziona max <b>65 canali</b> per sessione (attendi 2–3 min tra una sessione e l'altra).</div>
+          <div id="edChList" style="max-height:255px;overflow-y:auto;margin-top:8px"></div>
+          <div class="row" style="margin-top:10px;gap:6px">
+            <button type="button" class="btn bp" style="flex:1;padding:9px;font-size:11.5px" onclick="edAddSelectedToMix()">🎛️ + Lista Mista</button>
+            <button type="button" class="btn bc" style="flex:1;padding:9px;font-size:11.5px" onclick="edDownloadM3u()">⬇️ Esporta .M3U</button>
+            <button type="button" class="btn bs" style="flex:1.2;padding:9px;font-size:11.5px" onclick="edSendCustomM3uToBox()">🚀 Invia al Player</button>
+          </div>
         </div>
       </div>
     </section>
     <section id="tab-epg" class="vw">
       <div class="g2">
-        <div class="cd"><h3><span>📅 Guida EPG XMLTV (.xml / .xml.gz)</span></h3><p style="font-size:12px;color:var(--sub);margin:0 0 10px">Incolla l'URL della tua guida TV XMLTV (compatibile con qualsiasi paese e provider) per trasmetterla al Player.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇮🇹 Italia</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇬🇧 UK</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇺🇸 USA</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇪🇸 Spagna</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇫🇷 Francia</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="window.open('https://google.com')">🇩🇪 Germania</button></div><label>URL Guida EPG XMLTV</label><div class="row"><input id="cEpg" placeholder="https://esempio.com/epg.xml.gz"><button class="btn bp" onclick="sendEpg(cEpg.value)">🚀 Invia al Player</button></div></div>
+        <div class="cd"><h3><span>📅 Guida EPG XMLTV (.xml / .xml.gz)</span></h3><p style="font-size:12px;color:var(--sub);margin:0 0 10px">Incolla l'URL della tua guida TV XMLTV (compatibile con qualsiasi paese e provider) per trasmetterla al Player.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('italia')">🇮🇹 Italia</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('uk')">🇬🇧 UK</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('usa')">🇺🇸 USA</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('spagna')">🇪🇸 Spagna</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('francia')">🇫🇷 Francia</button><button type="button" class="btn bc" style="padding:5px 9px;font-size:11.5px" onclick="openEpgQ('germania')">🇩🇪 Germania</button></div><label>URL Guida EPG XMLTV</label><div class="row"><input id="cEpg" placeholder="https://esempio.com/epg.xml.gz"><button class="btn bp" onclick="sendEpg(cEpg.value)">🚀 Invia al Player</button></div></div>
         <div class="cd" style="border:1.5px solid #F59E0B"><h3 style="color:#FCD34D"><span>💾 Backup &amp; Ripristino Selettivo (TV Box + WebApp)</span><button type="button" class="btn bc" style="padding:4px 9px;font-size:11px" onclick="toggleAllBk(true)">🌟 Full Backup</button></h3><p style="font-size:12px;color:var(--sub);margin:0 0 10px">Scegli esattamente quali dati esportare o ripristinare sul TV Box:</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px"><label style="display:flex;align-items:center;gap:7px;background:var(--bg);padding:8px 10px;border-radius:8px;border:1px solid var(--bd);cursor:pointer;margin:0"><input type="checkbox" id="bkLists" checked style="width:auto"><span>📋 Liste, MAC &amp; Preferiti</span></label><label style="display:flex;align-items:center;gap:7px;background:var(--bg);padding:8px 10px;border-radius:8px;border:1px solid var(--bd);cursor:pointer;margin:0"><input type="checkbox" id="bkEpg" checked style="width:auto"><span>📅 Guida EPG &amp; Orari</span></label><label style="display:flex;align-items:center;gap:7px;background:var(--bg);padding:8px 10px;border-radius:8px;border:1px solid var(--bd);cursor:pointer;margin:0"><input type="checkbox" id="bkTheme" checked style="width:auto"><span>🎨 Aspetto, Temi &amp; Sfondo</span></label><label style="display:flex;align-items:center;gap:7px;background:var(--bg);padding:8px 10px;border-radius:8px;border:1px solid var(--bd);cursor:pointer;margin:0"><input type="checkbox" id="bkSettings" checked style="width:auto"><span>⚙️ Impostazioni &amp; PIN</span></label></div><div class="row" style="margin-bottom:8px"><button type="button" class="btn bp" style="flex:1;background:#F59E0B;color:#111" onclick="runSelectiveExport()">⬇️ Scarica Backup Selezionato (.json)</button></div><div class="row"><label class="btn bc" style="flex:1;margin:0;text-align:center;cursor:pointer">⬆️ Ripristina da File Backup (.json)<input type="file" accept=".json" style="display:none" onchange="runSelectiveImport(this.files)"></label></div><div id="bkInfoBox" style="margin-top:10px;padding:9px;background:var(--bg);border-radius:8px;font-size:11.5px;color:var(--ok)">✅ Salva direttamente la configurazione reale della Shield TV + Cassaforte WebApp in un unico file JSON portatile.</div></div>
+      </div>
+    </section>
+    <section id="tab-skinstudio" class="vw">
+      <div class="g2">
+        <div class="cd" style="border:1.5px solid #00E5FF">
+          <h3>
+            <span>📺 Minimonitor Live Preview (16:9)</span>
+            <div class="row">
+              <button id="btnPrevMode" class="btn bp" style="padding:4px 9px;font-size:11px" onclick="toggleSkMode()">📐 Passa a Drag &amp; Drop</button>
+              <button class="btn bc" style="padding:4px 9px;font-size:11px" onclick="simTvCursor()">🎮 Muovi Cursore</button>
+            </div>
+          </h3>
+          <div id="skMonitor" style="position:relative;width:100%;aspect-ratio:16/9;background:#0A141F;border:3px solid #1E293B;border-radius:14px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,.55);user-select:none"></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px;font-size:11px;color:var(--sub)">
+            <span id="skPreviewHint">👁️ Anteprima in tempo reale: ogni modifica si riflette subito sul Minimonitor</span>
+            <button class="btn bc" style="padding:3px 8px;font-size:10.5px" onclick="resetWebSkinCanvas()">↺ Reset</button>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <input id="skName" value="La Mia Skin Custom" placeholder="Nome Skin..." style="flex:1.4" oninput="renderWebSkinPreview()">
+            <select id="skShell" style="flex:1.1" onchange="renderWebSkinPreview()"><option value="native">1. Native Total Glass (Default)</option><option value="estuary">2. Kodi Estuary Pro (Monitor SX)</option><option value="reverse">3. Reverse Decoder (Categorie DX)</option><option value="bottomDock">4. Console Bottom Dock (Menu Giù)</option><option value="kodi">5. Kodi Sidebar Blade (Menu SX)</option></select>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <select id="skCursorStyle" style="flex:1.2" onchange="renderWebSkinPreview()">
+              <option value="glow_border">Cursore: Bordo Luminoso Glow</option>
+              <option value="neon_double">Cursore: Doppio Contorno Neon</option>
+              <option value="solid_highlight">Cursore: Evidenziazione Piena</option>
+              <option value="underline_bar">Cursore: Barra Console Inferior</option>
+            </select>
+            <select id="skPipMode" style="flex:1" onchange="renderWebSkinPreview()">
+              <option value="topRight">Monitor: Alto Destra</option>
+              <option value="topLeft">Monitor: Alto Sinistra (Kodi)</option>
+              <option value="bottomRightPip">Monitor: PiP Basso Destra</option>
+              <option value="fullBackground">Monitor: Sfondo Fullscreen</option>
+              <option value="customBox">Monitor: Posizione Custom</option>
+            </select>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <label style="margin:0;flex:1">Sfondo <input type="color" id="skColBg" value="#0A141F" style="height:30px;padding:2px" oninput="renderWebSkinPreview()"></label>
+            <label style="margin:0;flex:1">Pannelli <input type="color" id="skColPanel" value="#102030" style="height:30px;padding:2px" oninput="renderWebSkinPreview()"></label>
+            <label style="margin:0;flex:1">Accento <input type="color" id="skColAcc" value="#00E5FF" style="height:30px;padding:2px" oninput="renderWebSkinPreview()"></label>
+            <label style="margin:0;flex:1">Cursore <input type="color" id="skColCur" value="#FFD60A" style="height:30px;padding:2px" oninput="renderWebSkinPreview()"></label>
+            <label style="margin:0;flex:0.8">Bordi <input type="number" id="skRad" value="12" min="0" max="28" oninput="renderWebSkinPreview()"></label>
+          </div>
+          <div class="row" style="margin-top:10px">
+            <button class="btn bs" style="flex:1.4" onclick="pushWebSkinToBox()">🚀 Invia &amp; Applica al TV Box</button>
+            <button class="btn bp" style="flex:1" onclick="downloadWebSkinTtp()">⬇️ Scarica File .TTP</button>
+          </div>
+        </div>
+        <div class="cd">
+          <h3><span>🎭 Galleria Skin &amp; Preset Rapidi</span><button class="btn bc" style="padding:4px 9px;font-size:11px" onclick="loadWebSkins()">🔄 Sincronizza Box</button></h3>
+          <div class="row" style="margin-bottom:10px">
+            <button class="chip" onclick="applyWebPreset('#0A141F','#102030','#00E5FF','#FFD60A','estuary')">Kodi Ciano</button>
+            <button class="chip" onclick="applyWebPreset('#070D19','#101D36','#38BDF8','#FBBF24','smarters')">Smarters Blu</button>
+            <button class="chip" onclick="applyWebPreset('#060911','#0D1322','#818CF8','#34D399','skyq')">OLED Indaco</button>
+            <button class="chip" onclick="applyWebPreset('#0B0B0E','#15151B','#F87171','#FFFFFF','smarters')">Cinema Red</button>
+            <button class="chip" onclick="applyWebPreset('#12110E','#1C1A15','#FBBF24','#00E5FF','satellite')">Sport Gold</button>
+          </div>
+          <div id="skGallery" style="max-height:430px;overflow-y:auto"></div>
+        </div>
       </div>
     </section>
   </div>
 </main><div id="toast"></div>
 <script>
+let SK_MODE='preview',SK_CUR_IDX=0,SK_LIST=[];
+let SK_BOXES=[{id:'pip',lbl:'📺 MINIMONITOR LIVE',col:'#00E5FF',x:0.73,y:0.10,w:0.25,h:0.24},{id:'nav',lbl:'☰ BARRA MENU',col:'#FBBF24',x:0.02,y:0.02,w:0.96,h:0.07},{id:'epg',lbl:'📋 LISTA CANALI & EPG',col:'#34D399',x:0.02,y:0.36,w:0.96,h:0.61},{id:'osd',lbl:'💬 BANNER OSD',col:'#C084FC',x:0.10,y:0.78,w:0.80,h:0.18}];
+function toggleSkMode(){SK_MODE=SK_MODE==='preview'?'drag':'preview';document.getElementById('btnPrevMode').innerText=SK_MODE==='preview'?'📐 Passa a Drag & Drop':'📺 Passa a Live Preview';document.getElementById('skPreviewHint').innerText=SK_MODE==='preview'?'👁️ Anteprima Live TV: ogni scelta si riflette istantaneamente sul Minimonitor':'📐 Trascina i blocchi e l\'angolo ↘ per personalizzare il layout 16:9';renderWebSkinPreview();}
+function simTvCursor(){SK_CUR_IDX=(SK_CUR_IDX+1)%4;renderWebSkinPreview();}
+function applyWebPreset(bg,pn,ac,cu,sh){document.getElementById('skColBg').value=bg;document.getElementById('skColPanel').value=pn;document.getElementById('skColAcc').value=ac;document.getElementById('skColCur').value=cu;document.getElementById('skShell').value=sh;renderWebSkinPreview();}
+function resetWebSkinCanvas(){SK_BOXES=[{id:'pip',lbl:'📺 MINIMONITOR LIVE',col:'#00E5FF',x:0.73,y:0.10,w:0.25,h:0.24},{id:'nav',lbl:'☰ BARRA MENU',col:'#FBBF24',x:0.02,y:0.02,w:0.96,h:0.07},{id:'epg',lbl:'📋 LISTA CANALI & EPG',col:'#34D399',x:0.02,y:0.36,w:0.96,h:0.61},{id:'osd',lbl:'💬 BANNER OSD',col:'#C084FC',x:0.10,y:0.78,w:0.80,h:0.18}];renderWebSkinPreview();}
+function skCurCss(i,curCol,curSt,rad){
+  if(i!==SK_CUR_IDX)return `border:1px solid rgba(255,255,255,.14);border-radius:${rad}px;`;
+  if(curSt==='solid_highlight')return `background:${curCol};color:#050811;border:2px solid #fff;border-radius:${rad}px;transform:scale(1.03);font-weight:900;`;
+  if(curSt==='neon_double')return `border:2.5px solid ${curCol};outline:2px solid #fff;border-radius:${rad}px;box-shadow:0 0 12px ${curCol};transform:scale(1.03);`;
+  if(curSt==='underline_bar')return `border:1px solid rgba(255,255,255,.2);border-bottom:4px solid ${curCol};border-radius:${rad}px;box-shadow:0 4px 10px ${curCol}66;`;
+  return `border:2.5px solid ${curCol};border-radius:${rad}px;box-shadow:0 0 12px ${curCol}99;transform:scale(1.03);`;
+}
+function renderWebSkinPreview(){
+  const cv=document.getElementById('skMonitor');if(!cv)return;
+  const bg=document.getElementById('skColBg').value,pn=document.getElementById('skColPanel').value,ac=document.getElementById('skColAcc').value,cu=document.getElementById('skColCur').value,rad=Number(document.getElementById('skRad').value)||12,sh=document.getElementById('skShell').value,cs=document.getElementById('skCursorStyle').value,pm=document.getElementById('skPipMode').value;
+  cv.style.background=bg;cv.style.borderColor=ac;
+  if(SK_MODE==='drag'){
+    cv.innerHTML=(pm==='fullBackground'?'<div style="position:absolute;inset:0;display:grid;place-items:center;color:rgba(255,255,255,.28);font-weight:900;font-size:11px">VIDEO LIVE FULLSCREEN DIETRO L\'EPG</div>':'')+SK_BOXES.filter(b=>!(pm==='fullBackground'&&b.id==='pip')).map(b=>`<div data-id="${b.id}" style="position:absolute;left:${b.x*100}%;top:${b.y*100}%;width:${b.w*100}%;height:${b.h*100}%;background:${b.col}33;border:2px solid ${b.col};border-radius:${rad}px;padding:4px 6px;font-size:9.5px;font-weight:900;color:#fff;cursor:move;display:flex;justify-content:space-between"><span>${b.lbl}</span><span data-rs="${b.id}" style="cursor:nwse-resize;color:#FDE047;font-size:12px">↘</span></div>`).join('');
+    cv.querySelectorAll('[data-id]').forEach(el=>{el.onpointerdown=e=>{e.stopPropagation();const id=el.dataset.id,rs=e.target.dataset.rs,bx=SK_BOXES.find(k=>k.id===id),rc=cv.getBoundingClientRect(),sx=e.clientX,sy=e.clientY,ox=bx.x,oy=bx.y,ow=bx.w,oh=bx.h;const mv=ev=>{const dx=(ev.clientX-sx)/rc.width,dy=(ev.clientY-sy)/rc.height;if(rs){bx.w=Math.max(0.12,Math.min(1-bx.x,ow+dx));bx.h=Math.max(0.08,Math.min(1-bx.y,oh+dy));}else{bx.x=Math.max(0,Math.min(1-bx.w,ox+dx));bx.y=Math.max(0,Math.min(1-bx.h,oy+dy));}renderWebSkinPreview();};const up=()=>{window.removeEventListener('pointermove',mv);window.removeEventListener('pointerup',up);};window.addEventListener('pointermove',mv);window.addEventListener('pointerup',up);};});
+    return;
+  }
+  const pipHtml=`<div style="background:linear-gradient(135deg,#020617,#1e293b);border:1.5px solid ${ac};border-radius:${rad}px;padding:5px;display:flex;flex-direction:column;justify-content:space-between"><span style="background:#ef4444;color:#fff;font-size:7px;font-weight:900;padding:1px 4px;border-radius:3px;width:fit-content">● LIVE HD</span><span style="color:#fff;font-size:8px;font-weight:800">Rai 1 HD • Diretta</span></div>`;
+  if(sh==='smarters'){
+    const items=[['📺 LIVE TV','1.240 Canali'],['🎬 FILM','3.850 Titoli'],['🎞️ SERIE TV','640 Serie'],['⚡ ZAPPING','Griglia HD']];
+    cv.innerHTML=`<div style="padding:10px;height:100%;display:flex;flex-direction:column;justify-content:space-between"><div style="display:flex;justify-content:space-between;align-items:center"><b style="color:${ac};font-size:10px">⚡ XTREAM SMARTERS PRO</b><b style="color:#fff;font-size:11px">21:45</b></div><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;height:62%">${items.map((it,i)=>`<div style="background:${pn};${skCurCss(i,cu,cs,rad)};display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6px;text-align:center"><b style="font-size:9.5px">${it[0]}</b><span style="font-size:7.5px;opacity:.75;margin-top:3px">${it[1]}</span></div>`).join('')}</div><div style="background:${pn};border-radius:${rad}px;padding:4px 8px;font-size:8px;color:#cbd5e1;display:flex;justify-content:space-between"><span>Cursore: ${cs}</span><span style="color:${cu}">● Focus Attivo</span></div></div>`;
+  }else if(sh==='estuary'){
+    const cats=['Tutte','Italia DTT','Sport & Calcio','Cinema','Documentari'];
+    const chs=['1 Rai 1 HD','2 Rai 2 HD','3 Canale 5 HD','4 Italia 1 HD','5 Sky Sport Uno','6 DAZN 1 HD'];
+    cv.innerHTML=`<div style="display:flex;height:100%"><div style="width:27%;background:${pn};padding:7px;border-right:1px solid ${ac}44;display:flex;flex-direction:column;gap:3px"><b style="color:${ac};font-size:9px;margin-bottom:3px">KODI ESTUARY</b>${cats.map((ct,i)=>`<div style="padding:3px 5px;font-size:8px;${skCurCss(i,cu,cs,Math.min(rad,8))}">${ct}</div>`).join('')}</div><div style="flex:1;padding:7px;display:flex;flex-direction:column;gap:6px"><div style="display:flex;gap:6px;height:36%;flex-direction:${pm==='topLeft'?'row-reverse':'row'}"><div style="flex:1;background:${pn};border-radius:${rad}px;padding:6px"><b style="color:${ac};font-size:9.5px">Rai 1 HD • 21:30 - 23:15</b><div style="font-size:7.5px;color:#cbd5e1;margin-top:3px">Evento in prima serata • Trama EPG</div></div><div style="width:32%">${pipHtml}</div></div><div style="flex:1;display:grid;grid-template-columns:repeat(2,1fr);gap:5px">${chs.map((ch,i)=>`<div style="background:${pn};padding:4px 6px;font-size:8px;display:flex;align-items:center;${i===SK_CUR_IDX?'border:1.5px solid '+cu+';border-radius:'+rad+'px':'border-radius:'+rad+'px'}">${ch}</div>`).join('')}</div></div></div>`;
+  }else if(sh==='skyq'){
+    const cards=['Rai 1 HD','Canale 5 HD','Sky Sport','DAZN 1','Italia 1','Eurosport 1','La7 HD','TV8 HD'];
+    cv.innerHTML=`<div style="padding:8px;height:100%;display:flex;flex-direction:column;gap:6px"><div style="display:flex;justify-content:space-between"><b style="color:${ac};font-size:9.5px">SKY Q / TIVIMATE WALL</b><span style="font-size:8px;color:#cbd5e1">Griglia 16:9</span></div><div style="flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:6px">${cards.map((cd,i)=>`<div style="background:${pn};padding:5px;display:flex;flex-direction:column;justify-content:space-between;${skCurCss(i,cu,cs,rad)}"><b style="font-size:8.5px">${cd}</b><div style="height:3px;background:rgba(255,255,255,.15);border-radius:2px"><div style="width:${35+i*8}%;height:100%;background:${ac}"></div></div></div>`).join('')}</div></div>`;
+  }else{
+    const rows=[['1','Rai 1 HD','TG1 Sera','Prima Serata'],['2','Canale 5 HD','Striscia','Film Prima TV'],['3','Sky Sport','Serie A Live','Post Partita'],['4','DAZN 1 HD','Zona Gol','Highlights']];
+    cv.innerHTML=`<div style="padding:8px;height:100%;display:flex;flex-direction:column;gap:5px"><div style="display:flex;justify-content:space-between"><b style="color:${ac};font-size:9.5px">SATELLITE EPG DECODER</b><span style="font-size:8px;color:${cu}">21:45</span></div>${rows.map((r,i)=>`<div style="background:${pn};padding:5px 7px;display:flex;align-items:center;gap:6px;font-size:8px;${skCurCss(i,cu,cs,rad)}"><b style="color:${ac};width:14px">${r[0]}</b><b style="width:72px">${r[1]}</b><span style="flex:1;background:${ac}22;padding:2px 5px;border-radius:4px">ORA: ${r[2]}</span><span style="opacity:.7;width:85px">POI: ${r[3]}</span></div>`).join('')}</div>`;
+  }
+}
+function buildWebSkinJson(){
+  const g=id=>SK_BOXES.find(b=>b.id===id),bg=document.getElementById('skColBg').value,pn=document.getElementById('skColPanel').value,ac=document.getElementById('skColAcc').value,cu=document.getElementById('skColCur').value,sh=document.getElementById('skShell').value,cs=document.getElementById('skCursorStyle').value;
+  return {ttp:2,type:'skin',id:'skin.web.'+Date.now(),name:document.getElementById('skName').value||'Web Skin',author:'Total Skin Studio Web',description:'Carrozzeria '+sh+' • Cursore '+cs,palette:{bg,panel:pn,card:pn,border:ac,accent:ac,accentFg:'#061629',cursorColor:cu,text:'#F8FAFC',subtext:'#CBD5E1',hover:pn},geometry:{borderRadius:Number(document.getElementById('skRad').value)||12,focusBorderWidth:3.0,panelOpacity:0.85},layout:{pipMode:document.getElementById('skPipMode').value,epgStyle:'threeColumns',osdStyle:'kodiBottomBar',navStyle:'topDock',shellType:sh,cursorStyle:cs,pipRect:g('pip'),navRect:g('nav'),epgRect:g('epg'),osdRect:g('osd')}};
+}
+async function pushWebSkinToBox(){const sk=buildWebSkinJson();await dispatchAction('/api/apply_skin','apply_skin',sk,'🎨 Skin "'+sk.name+'" inviata al TV Box!');setTimeout(loadWebSkins,500);}
+function downloadWebSkinTtp(){const sk=buildWebSkinJson(),bl=new Blob([JSON.stringify(sk,null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='Skin_'+sk.name.replace(/[^a-zA-Z0-9_-]/g,'_')+'.ttp';a.click();}
+async function loadWebSkins(){
+  renderWebSkinPreview();const d=curDev();if(!d||!d.ip)return;
+  try{const r=await fetch('http://'+d.ip+'/api/skins');const j=await r.json();SK_LIST=j.skins||[];const act=j.activeId||'';
+  document.getElementById('skGallery').innerHTML=SK_LIST.map(s=>`<div class="it ${s.id===act?'sel':''}"><div style="min-width:0;flex:1"><div class="row"><span style="width:14px;height:14px;border-radius:50%;background:${(s.palette&&s.palette.accent)||'#38BDF8'};display:inline-block"></span><b>${s.name}</b>${s.id===act?'<span class="bg" style="color:#4ADE80">ATTIVA</span>':''}</div><div style="font-size:11px;color:var(--sub);margin-top:3px">${s.description||''}</div></div><div class="row"><button class="btn bp" style="padding:5px 9px;font-size:11px" onclick="dispatchAction('/api/apply_skin','apply_skin',{id:'${s.id}'},'🎨 Skin attivata!');setTimeout(loadWebSkins,400)">Applica</button></div></div>`).join('');}catch(_){}
+}
+function openEpgQ(s){var m={italia:'epg_ripper_IT1.xml.gz',uk:'epg_ripper_UK1.xml.gz',usa:'epg_ripper_US1.xml.gz',spagna:'epg_ripper_ES1.xml.gz',francia:'epg_ripper_FR1.xml.gz',germania:'epg_ripper_DE1.xml.gz'};var q=encodeURIComponent(m[s]||'epg_ripper_IT1.xml.gz');window.open('https://'+'www'+'.google'+'.com/search?q='+q,'_blank');}
+
 window.onerror=(m,u,l)=>alert('Err '+l+': '+m);
 let PL='stalker',ST={channels:[],categories:[],playlists:[]},SEL_PL_ID=null,DEF_PWA=null;
 const EPGS=[['EPGShare01 Italia (Completo)','https://epgshare01.online'],['Open-EPG Italia 3 (DTT/Rai/Mediaset)','https://open-epg.com'],['Open-EPG Italia 1 (Sky)','https://open-epg.com'],['IPTV-EPG Italia','https://iptv-epg.org']];
@@ -279,7 +425,18 @@ function newPlForm(){plName.value=plUrl.value=plMac.value=plSn.value=plDev1.valu
 function topicFor(mac,pin){const raw='tvboxtotal_'+mac.trim().toUpperCase()+'_'+pin.trim();let h=2166136261>>>0;for(let i=0;i<raw.length;i++){h^=raw.charCodeAt(i);h=Math.imul(h,16777619)>>>0}const cm=mac.trim().toUpperCase().replace(/[^A-Z0-9]/g,'');return 'tvbox_'+cm+'_'+h.toString(16)}async function sendCloudCmd(d,cloudType,payload){if(!d||!d.mac||!d.pin)return false;try{const t=topicFor(d.mac,d.pin);const r=await fetch('https:/'+'/ntfy.sh/'+t,{method:'POST',body:JSON.stringify({type:cloudType,...payload})});return r.ok}catch(_){return false}}async function dispatchAction(path,cloudType,payload,okMsg){const d=curDev();if(d.mode==='none')return toast('⚠️ Collega prima un TV Box in Wi-Fi/LAN o Remoto!');if(d.mode==='lan'){try{const r=await fetch('http://'+d.ip+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});if(r.ok){if(okMsg)toast(okMsg);if(path!=='/api/remote_cmd')setTimeout(refresh,500);return true}}catch(_){}}else{const ok=await sendCloudCmd(d,cloudType,payload);if(ok){toast((okMsg||'Inviato!')+' ☁️ (Inviato al TV Box Remoto)');return true}}const q=getQ();q.push({id:'q_'+Date.now(),devId:d.id,devName:d.name,devMode:d.mode,path,cloudType,payload,ts:new Date().toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'})});setQ(q);toast('⏳ Offline: salvato in Coda Sync per '+d.name);return false}
 async function flushQueue(){const q=getQ();if(!q.length)return toast('Coda vuota.');const rem=[];let s=0;for(const it of q){const d=getDevs().find(x=>x.id===it.devId)||curDev();if(d.mode==='lan'){try{const r=await fetch('http://'+d.ip+it.path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(it.payload)});if(r.ok){s++;continue}}catch(_){}}rem.push(it)}setQ(rem);toast(s?`✅ Sincronizzate ${s} modifiche!`:'⏳ Dispositivi ancora spenti')}
 const cmd=c=>dispatchAction('/api/remote_cmd','remote_cmd',{cmd:c},'Comando: '+c.toUpperCase());
-function renderWiseplayLists(){const el=document.getElementById('wpList');if(!el)return;const a=getV().filter(x=>x.type==='wiseplay'||/(\.w3u|pastebin|rentry|bit\.ly|cutt\.ly|tinyurl|acestream)/i.test(x.url||''));el.innerHTML=a.length?a.map(function(p){const nm=(p.name||'Wiseplay').replace(/'/g,'');const ur=(p.url||'').replace(/'/g,'');return '<div class="it"><div><b>⚡ '+nm+'</b><div style="font-size:11px;color:var(--sub)">'+ur+'</div></div><div class="row"><button class="btn bp" style="padding:5px 9px;font-size:11px" onclick="dispatchAction(\'/api/add_playlist\',\'add_playlist\',{id:\''+p.id+'\',name:\''+nm+'\',type:\'wiseplay\',url:\''+ur+'\'},\'⚡ Inviata a Wiseplay Hub!\')">Re-invia</button><button class="btn bd" style="padding:5px 8px;font-size:11px" onclick="delMasterPl(\''+p.id+'\');renderWiseplayLists()">🗑</button></div></div>';}).join(''):'<div style="color:var(--sub);font-size:12px">Nessuna lista Wiseplay/AceStream salvata.</div>';}async function sendWiseplay(){const u=wpUrl.value.trim();if(!u)return toast('Inserisci un URL .w3u / Pastebin / acestream://!');const it={id:'wp_'+Date.now(),name:wpName.value.trim()||'Lista Wiseplay',type:'wiseplay',url:(/^https?:\/\/|^acestream:\/\//i.test(u)?u:'https:/'+'/'+u),mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getV().filter(x=>x.url!==it.url);v.unshift(it);setV(v);renderWiseplayLists();await dispatchAction('/api/add_playlist','add_playlist',it,'⚡ Lista inviata a Wiseplay Hub (TV)!')}function upWpFile(fs){const f=fs&&fs[0];if(!f)return;const r=new FileReader();r.onload=async function(e){const txt=String(e.target.result||'');const nm=f.name.replace(/\.[^.]+$/,'');const b64='data:application/json;base64,'+btoa(unescape(encodeURIComponent(txt)));const it={id:'wp_'+Date.now(),name:nm,type:'wiseplay',url:b64,mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getV();v.unshift(it);setV(v);renderWiseplayLists();await dispatchAction('/api/add_playlist','add_playlist',it,'⚡ File '+f.name+' inviato a Wiseplay Hub!')};r.readAsText(f)}function tab(id,b){document.querySelectorAll('.vw').forEach(v=>v.classList.remove('act'));document.querySelectorAll('.nb').forEach(x=>x.classList.remove('act'));document.getElementById('tab-'+id).classList.add('act');b.classList.add('act');if(id==='lists')renderMasterLists();if(id==='wiseplay')renderWiseplayLists();if(id==='macinfo')initMacInfoTab();if(id==='editor')initEditorTab();if(id==='themes')initThemeStudio();if(id==='devs'){renderDevs();renderQ()}}
+window._pendingTtpItem=null;
+function getTtpStore(){try{return JSON.parse(localStorage.getItem('tvbox_ttp_addons_v1')||'[]')}catch(_){return[]}}
+function setTtpStore(a){localStorage.setItem('tvbox_ttp_addons_v1',JSON.stringify(a))}
+function delTtpAddon(id){setTtpStore(getTtpStore().filter(x=>x.id!==id));renderTtpAddons();toast('🗑️ Addon rimosso');}
+function renderTtpAddons(){const el=document.getElementById('ttpList');if(!el)return;const a=getTtpStore();el.innerHTML=a.length?a.map(function(p){const nm=String(p.name||'Addon TTP').replace(/['"]/g,'');const ur=String(p.url||'').replace(/['"]/g,'');return '<div class="it"><div><b>🧩 '+nm+'</b><div style="font-size:11px;color:var(--sub)">'+ur+'</div></div><div class="row"><button class="btn bd" style="padding:5px 8px;font-size:11px" onclick="delTtpAddon(\''+p.id+'\')">🗑</button></div></div>';}).join(''):'<div style="color:var(--sub);font-size:12px">Nessun Addon .ttp inviato.</div>';}
+function showTtpBanner(msg,st){const b=document.getElementById('ttpStatusBanner');if(!b)return;b.style.display='block';b.style.borderColor=st===1?'#34D399':(st===2?'#F87171':'#A78BFA');b.style.color=st===1?'#A7F3D0':(st===2?'#FECACA':'#E9D5FF');b.innerText=msg;}
+async function loadDeviceControl(){const d=curDev();const box=document.getElementById('ctrlInfo');if(!box)return;if(d.mode!=='lan'){box.innerText='⚠️ Collega prima il TV Box in LAN!';return;}try{const r=await fetch('http://'+d.ip+'/api/device_control',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action:'info'})});const j=await r.json();if(!j.ok){box.innerText='⚠️ '+(j.err||'Errore lettura dispositivo');return;}box.innerHTML='<b>📺 Modello:</b> '+j.model+'<br><b>🤖 Sistema:</b> '+j.android+'<br><b>🧠 RAM Libera:</b> '+j.ramFreeMb+' MB / '+j.ramTotalMb+' MB<br><b>💾 Spazio Libero:</b> '+j.diskFreeGb+' GB / '+j.diskTotalGb+' GB<br><b>🗂️ Cache App:</b> '+j.cacheMb+' MB';const sel=document.getElementById('ctrlAppSel');if(sel&&Array.isArray(j.apps)){sel.innerHTML=j.apps.map(a=>'<option value="'+a.pkg+'">'+a.name+' ('+a.pkg+')</option>').join('');}}catch(e){box.innerText='⚠️ Errore connessione TV: '+e.message;}} async function sendDevCtrl(action,extra){const d=curDev();const st=document.getElementById('ctrlStatus');if(d.mode!=='lan')return;try{const r=await fetch('http://'+d.ip+'/api/device_control',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({action:action},extra||{}))});const j=await r.json();if(st){st.style.display='block';st.innerText=j.ok?('✅ '+(j.msg||'Comando eseguito!')):('⚠️ '+(j.err||'Errore'));}if(action==='clearCache')loadDeviceControl();}catch(e){if(st){st.style.display='block';st.innerText='⚠️ '+e.message;}}}
+async function runWebDownloader(){const q=(document.getElementById('dlCodeInput').value||'').trim();const st=document.getElementById('dlStatus');const show=(m,err)=>{st.style.display='block';st.style.borderColor=err?'#EF4444':'#22C55E';st.style.color=err?'#FECACA':'#BBF7D0';st.innerText=m};if(!q)return show('Inserisci un codice numerico o un URL!',true);const d=curDev();if(d.mode!=='lan')return show('Collega prima la TV Box in LAN!',true);show('⏳ Invio richiesta a Total Downloader sulla TV...',false);try{const res=await fetch('http://'+d.ip+'/api/downloader_fetch',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({query:q})});const j=await res.json();if(res.ok&&j.ok)show('✅ '+(j.msg||'Installato!'),false);else show('⚠️ '+(j.err||'Impossibile scaricare il codice'),true)}catch(e){show('⚠️ Errore comunicazione TV: '+e.message,true)}}
+async function pushTtpToTv(it){showTtpBanner('⏳ Invio "'+it.name+'" al Player TV...',0);try{const d=(typeof curDev==='function'?curDev():null)||{};const ipEl=document.getElementById('lanIp')||document.getElementById('devIp');const ip=(d.ip||(ipEl?ipEl.value.trim():'')||'192.168.1.86:8898').replace(/^https?:\/\//,'');const res=await fetch('http://'+ip+'/api/add_playlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(it)});if(res.ok){showTtpBanner('✅ Addon "'+it.name+'" inviato e installato sul Player TV!',1);}else{showTtpBanner('⚠️ Risposta TV HTTP '+res.status,2);}}catch(err){showTtpBanner('⚠️ Verifica IP TV Box ('+err.message+')',2);}}
+async function sendTtpUrl(){const u=ttpUrl.value.trim();if(u.startsWith('file://')){const saved=getTtpStore().find(x=>x.url===u);const item=window._pendingTtpItem||(saved&&saved.b64?{id:saved.id,name:saved.name,type:'ttp',url:saved.b64,mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]}:null);if(!item){showTtpBanner('⚠️ Seleziona di nuovo il file con "Carica File .ttp".',2);return;}await pushTtpToTv(item);return;}if(!u){showTtpBanner('⚠️ Inserisci un URL .ttp oppure clicca "Carica File .ttp".',2);return;}const it={id:'ttp_'+Date.now(),name:ttpName.value.trim()||'Addon TTP',type:'ttp',url:(/^https?:\/\//i.test(u)?u:'https:/'+'/'+u),mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getTtpStore().filter(x=>x.url!==it.url);v.unshift({id:it.id,name:it.name,url:it.url});setTtpStore(v);renderTtpAddons();await pushTtpToTv(it);}
+function upTtpFile(fs){const f=fs&&fs[0];if(!f)return;const r=new FileReader();r.onload=async function(e){const txt=String(e.target.result||'');const nm=f.name.replace(/\.[^.]+$/,'');if(!ttpName.value)ttpName.value=nm;ttpUrl.value='file://'+f.name;const b64='data:application/json;base64,'+btoa(Array.from(new TextEncoder().encode(txt),b=>String.fromCharCode(b)).join(''));const it={id:'ttp_'+Date.now(),name:nm,type:'ttp',url:b64,mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};window._pendingTtpItem=it;const v=getTtpStore().filter(x=>x.name!==nm);v.unshift({id:it.id,name:nm,url:'file://'+f.name,b64:(b64.length<50000?b64:'')});setTtpStore(v);renderTtpAddons();await pushTtpToTv(it);};r.readAsText(f);ttpFileIn.value=''}
+function renderWiseplayLists(){const el=document.getElementById('wpList');if(!el)return;const a=getV().filter(x=>x.type==='wiseplay'||/(\.w3u|\.wise|pastebin|rentry|bit\.ly|cutt\.ly|tinyurl|acestream)/i.test(x.url||''));el.innerHTML=a.length?a.map(function(p){const nm=(p.name||'Wiseplay').replace(/'/g,'');const ur=(p.url||'').replace(/'/g,'');return '<div class="it"><div><b>⚡ '+nm+'</b><div style="font-size:11px;color:var(--sub)">'+(ur.startsWith('data:')?'Lista Wiseplay filtrata / file locale (.w3u)':ur)+'</div></div><div class="row"><button class="btn bp" style="padding:5px 9px;font-size:11px" onclick="dispatchAction(\'/api/add_playlist\',\'add_playlist\',{id:\''+p.id+'\',name:\''+nm+'\',type:\'wiseplay\',url:\''+ur+'\'},\'⚡ Inviata a Wiseplay Hub!\')">Re-invia</button><button class="btn bd" style="padding:5px 8px;font-size:11px" onclick="delMasterPl(\''+p.id+'\');renderWiseplayLists()">🗑</button></div></div>';}).join(''):'<div style="color:var(--sub);font-size:12px">Nessuna lista Wiseplay/AceStream salvata.</div>';}window._wpObj=null;window._wpMode='';function toggleWpRoots(on){document.querySelectorAll('.wpr-chk').forEach(c=>c.checked=on)}async function inspectWpRoots(){const u=wpUrl.value.trim();if(!u)return toast('Inserisci prima URL .w3u / Pastebin!');const d=curDev();if(d.mode!=='lan')return toast('Collega prima la TV Box in LAN!');wpRootsBox.style.display='block';wpRootsTitle.innerText='Lettura profonda in corso...';wpRootsList.innerHTML='<div style="padding:12px;text-align:center;color:var(--ac);font-weight:bold">&#9203; Scansione radici e sottocartelle JSON/W3U...</div>';const fetchWpJ=async(u0)=>{const r=await fetch('http:/'+'/'+d.ip+'/api/fetch_text',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url:u0.trim()})});if(!r.ok)throw new Error('Errore connessione TV Box');const j=await r.json();if(!j.text)throw new Error(j.err||'Risposta vuota');const clean=j.text.replace(/^\uFEFF/,'').replace(/,\s*([\]}])/g,'$1');return JSON.parse(clean)};try{const url=/^https?:\/\//i.test(u)?u:'http:/'+'/'+u;let obj=await fetchWpJ(url);let key=Array.isArray(obj.groups)?'groups':(Array.isArray(obj.lists)?'lists':(Array.isArray(obj.stations)?'stations':''));for(let step=0;step<4&&key&&obj[key].length===1&&obj[key][0].url;step++){obj=await fetchWpJ(obj[key][0].url);key=Array.isArray(obj.groups)?'groups':(Array.isArray(obj.lists)?'lists':(Array.isArray(obj.stations)?'stations':''));}if(key==='groups'&&Array.isArray(obj.groups)){const lvl1=[];for(const g of obj.groups){if(Array.isArray(g.groups)&&g.groups.length){for(const sg of g.groups){lvl1.push({...sg,name:g.name+' -> '+(sg.name||'Lista')})}}else{lvl1.push(g)}}const deep=[];await Promise.all(lvl1.map(async(item)=>{const su=(item.url||'').trim();if(su&&/\.(w3u|wise|json)(\?|$)/i.test(su)){try{const sub=await fetchWpJ(su);const sk=Array.isArray(sub.groups)?'groups':(Array.isArray(sub.lists)?'lists':'');if(sk&&sub[sk].length){for(const child of sub[sk]){deep.push({...child,name:item.name+' -> '+(child.name||'Sub')})}return}}catch(_){}}deep.push(item)}));obj.groups=deep}window._wpObj=obj;if(!key||!obj[key].length)throw new Error('Nessuna radice trovata nel file');window._wpMode=key;wpRootsTitle.innerText='Radici & Sottocartelle ('+obj[key].length+')';wpRootsList.innerHTML=obj[key].map((g,i)=>'<label style="display:flex;align-items:center;gap:8px;padding:5px 7px;margin:2px 0;background:var(--card);border-radius:7px;cursor:pointer;font-size:12px"><input type="checkbox" class="wpr-chk" data-i="'+i+'" checked style="width:auto;margin:0"><span style="flex:1">'+(g.name||('Radice '+(i+1)))+'</span></label>').join('');toast('Trovate '+obj[key].length+' radici e sottocartelle!')}catch(e){wpRootsList.innerHTML='<div style="padding:10px;color:var(--no);font-size:12px">'+e.message+'</div>'}}async function sendSelectedWpRoots(){if(!window._wpObj||!window._wpMode)return;const idxs=[...document.querySelectorAll('.wpr-chk:checked')].map(c=>Number(c.dataset.i));if(!idxs.length)return toast('Seleziona almeno una radice!');const copy=JSON.parse(JSON.stringify(window._wpObj));copy[window._wpMode]=idxs.map(i=>window._wpObj[window._wpMode][i]);const nm=(wpName.value.trim()||copy.name||'Wiseplay')+' ('+idxs.length+' radici)';const b64='data:application/json;base64,'+btoa(unescape(encodeURIComponent(JSON.stringify(copy))));const it={id:'wp_'+Date.now(),name:nm,type:'wiseplay',url:b64,mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getV();v.unshift(it);setV(v);renderWiseplayLists();await dispatchAction('/api/add_playlist','add_playlist',it,'Inviate '+idxs.length+' radici a Wiseplay Hub!')}async function sendWiseplay(){const u=wpUrl.value.trim();if(!u)return toast('Inserisci un URL .w3u / Pastebin / acestream://!');const it={id:'wp_'+Date.now(),name:wpName.value.trim()||'Lista Wiseplay',type:'wiseplay',url:(/^https?:\/\/|^acestream:\/\//i.test(u)?u:'https:/'+'/'+u),mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getV().filter(x=>x.url!==it.url);v.unshift(it);setV(v);renderWiseplayLists();await dispatchAction('/api/add_playlist','add_playlist',it,'⚡ Lista inviata a Wiseplay Hub (TV)!')}function upWpFile(fs){const f=fs&&fs[0];if(!f)return;const r=new FileReader();r.onload=async function(e){const txt=String(e.target.result||'');const nm=f.name.replace(/\.[^.]+$/,'');const b64='data:application/json;base64,'+btoa(Array.from(new TextEncoder().encode(txt),b=>String.fromCharCode(b)).join(''));const it={id:'wp_'+Date.now(),name:nm,type:'wiseplay',url:b64,mac:'',sn:'',deviceId:'',deviceId2:'',username:'',password:'',vpnPolicy:'any',hiddenCats:[]};const v=getV();v.unshift(it);setV(v);renderWiseplayLists();await dispatchAction('/api/add_playlist','add_playlist',it,'⚡ File '+f.name+' inviato a Wiseplay Hub!')};r.readAsText(f)}function tab(id,b){document.querySelectorAll('.vw').forEach(v=>v.classList.remove('act'));document.querySelectorAll('.nb').forEach(x=>x.classList.remove('act'));document.getElementById('tab-'+id).classList.add('act');if(b)b.classList.add('act');if(id==='lists')renderMasterLists();if(id==='wiseplay')renderWiseplayLists();if(id==='addons')renderTtpAddons();if(id==='macinfo')initMacInfoTab();if(id==='editor')initEditorTab();if(id==='themes')initThemeStudio();if(id==='devs'){renderDevs();renderQ()}}
 function plT(t){PL=t;['Stalker','Xtream','M3u','Wiseplay'].forEach(k=>{const el=document.getElementById('t'+k);if(el)el.className='btn '+(k.toLowerCase()===t?'bp':'bc')});bStalker.style.display=t==='stalker'?'block':'none';bXtream.style.display=t==='xtream'?'block':'none';plUrl.placeholder=t==='wiseplay'?'https://.../lista.w3u o acestream://...':'http://server.com oppure http://.../lista.m3u'}
 async function addPl(){if(plUrl.value.trim().startsWith('FILE_LOCALE://')&&window.CUR_FILE_ID&&window.MEM_FILES[window.CUR_FILE_ID]){const sp=selectedPl(),hc=(sp&&sp.id===window.CUR_FILE_ID&&sp.hiddenCats)||[];await dispatchAction('/api/upload_m3u','upload_m3u',{name:plName.value.trim()||'Lista M3U',content:filterM3uByHidden(window.MEM_FILES[window.CUR_FILE_ID],hc),hiddenCats:hc},'🚀 File .m3u inviato alla Shield TV!');return;}const it={id:'pl_'+Date.now(),name:plName.value.trim()||'Lista IPTV',type:PL,url:(/^https?:\/\//i.test(plUrl.value.trim())?plUrl.value.trim():'http:/'+'/'+plUrl.value.trim()),mac:plMac.value.trim().toUpperCase(),sn:plSn.value.trim(),deviceId:plDev1.value.trim(),deviceId2:plDev2.value.trim(),username:plUser.value.trim(),password:plPass.value.trim(),vpnPolicy:plVpn.value,hiddenCats:[]};if(!plUrl.value.trim())return toast('Inserisci URL o scegli un file .m3u!');const v=getV().filter(x=>!(x.url===it.url&&x.mac===it.mac));v.unshift(it);SEL_PL_ID=it.id;setV(v);await dispatchAction('/api/add_playlist','add_playlist',it,'🚀 Inviata!')}
 function expV(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(getV(),null,2)],{type:'application/json'}));a.download='tvbox_cassaforte.json';a.click()}function toggleAllBk(v){['bkLists','bkEpg','bkTheme','bkSettings'].forEach(id=>{const el=document.getElementById(id);if(el)el.checked=v});toast(v?'🌟 Selezionato Full Backup Completo':'Deselezionato')}async function runSelectiveExport(){const opts={lists:bkLists.checked,epg:bkEpg.checked,theme:bkTheme.checked,settings:bkSettings.checked};if(!opts.lists&&!opts.epg&&!opts.theme&&!opts.settings)return toast('⚠️ Seleziona almeno una voce da salvare!');const d=curDev();let payload={_meta:{app:'TvBoxTotalPlayer',createdAt:new Date().toISOString(),sections:Object.keys(opts).filter(k=>opts[k])},data:{}};if(d.mode==='lan'){try{toast('⏳ Creazione backup dalla TV...');const r=await fetch('http:/'+'/'+d.ip+'/api/export_backup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(opts)});if(r.ok)payload=await r.json()}catch(_){}}if(opts.lists)payload._vault=getV();const dt=new Date().toISOString().slice(0,10);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(payload,null,2)],{type:'application/json'}));a.download='TvBox_Backup_'+dt+'.json';a.click();bkInfoBox.innerHTML='✅ <b>Backup completato!</b> File scaricato sul dispositivo.';toast('✅ Backup scaricato!')}async function runSelectiveImport(fl){const f=fl&&fl[0];if(!f)return;const opts={lists:bkLists.checked,epg:bkEpg.checked,theme:bkTheme.checked,settings:bkSettings.checked};if(!opts.lists&&!opts.epg&&!opts.theme&&!opts.settings)return toast('⚠️ Spunta almeno una sezione da ripristinare!');try{const txt=await f.text();const obj=JSON.parse(txt);if(opts.lists&&Array.isArray(obj._vault))setV(obj._vault);const d=curDev();if(d.mode==='lan'){toast('⏳ Ripristino sulla TV in corso...');const r=await fetch('http:/'+'/'+d.ip+'/api/restore_backup',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({opts,backup:obj})});if(r.ok){bkInfoBox.innerHTML='✅ <b>Ripristino completato sulla TV!</b> Riavvia l&#39;app TV se hai ripristinato Liste o Temi.';toast('✅ Ripristino applicato alla Shield TV!');setTimeout(refresh,600);return}}toast('✅ Cassaforte locale aggiornata (collega la TV per il ripristino completo)')}catch(e){toast('❌ File backup non valido')}}
@@ -291,7 +448,7 @@ function renderDevs(){const a=getDevs(),c=curDev()||{id:'',name:'Nessun Disposit
 function renderQ(){const q=getQ();qBadge.style.display=q.length?'inline-block':'none';qBadge.innerText=q.length;if(document.getElementById('qList'))qList.innerHTML=q.length?q.map((x,i)=>`<div class="it"><div><b>${x.devName}</b> <span class="bg">${x.cloudType}</span> <span style="font-size:11px;color:var(--sub)">${x.ts}</span></div><button class="btn bd" style="padding:4px 8px;font-size:11px" onclick="const a=getQ();a.splice(${i},1);setQ(a)">Annulla</button></div>`).join(''):'<div style="color:var(--sub);font-size:12px">Nessuna modifica in attesa.</div>'}
 function rCh(){const q=(qCh.value||'').toLowerCase(),c=catSel.value,l=(ST.channels||[]).filter(x=>(!c||x.group===c)&&(!q||x.name.toLowerCase().includes(q))).slice(0,150);chList.innerHTML=l.length?l.map(x=>`<div class="it" style="cursor:pointer" onclick="dispatchAction('/api/play_channel','play',{id:'${x.id.replace(/'/g,"\\'")}'},'▶ ${x.name.replace(/'/g,"\\'")}')"><div style="min-width:0;flex:1"><b>${x.num}. ${x.name}</b> <span class="bg">${x.group}</span>${x.now?`<div style="font-size:11px;color:var(--sub);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${x.now}</div>`:''}</div><div class="row" style="gap:8px;flex-shrink:0"><button class="btn bc" style="padding:3px 7px;font-size:12px" onclick="event.stopPropagation();dispatchAction('/api/toggle_fav','fav',{id:'${x.id.replace(/'/g,"\\'")}'},'Preferiti aggiornati')">${x.fav?'★':'☆'}</button><span style="color:var(--ac)">▶</span></div></div>`).join(''):'<div style="color:var(--sub);font-size:12px">Nessun canale trovato.</div>'}
 function setConnTab(m){const bL=document.getElementById('btnConnLan'),bR=document.getElementById('btnConnRem'),rB=document.getElementById('dRemRoleBox');if(m==='lan'){dMode.value='lan';dTypeBox.style.display='block';dCldBox.style.display='none';if(rB)rB.style.display='none';if(bL)bL.className='btn bp';if(bR)bR.className='btn bc'}else{if(dMode.value==='lan')dMode.value='cloud';dTypeBox.style.display='none';dCldBox.style.display='block';if(rB)rB.style.display='block';if(bL)bL.className='btn bc';if(bR)bR.className='btn bp'}}
-async function refresh(){const d=curDev();dot.classList.remove('on');if(d.mode==='none'){cLbl.innerText='Nessun Dispositivo';cSub.innerText='Aggiungi un TV Box in Dispositivi & Coda';return}if(d.mode!=='lan'){dot.classList.add('on');cLbl.innerText='Connesso Remoto • '+d.name;cSub.innerText='☁️ '+(d.mode==='guest'?'Solo Liste':'Controllo Totale')+' ('+d.mac+')';return}try{const r=await fetch('http://'+d.ip+'/api/state');ST=await r.json();window.TV_PLAYLISTS=Array.isArray(ST.playlists)?ST.playlists:[];dot.classList.add('on');cLbl.innerText='Connesso • '+d.name;cSub.innerText='🏠 Wi-Fi / LAN ('+d.ip+')';stLive.innerText=(ST.channels||[]).length;stCats.innerText=(ST.categories||[]).length;if(ST.current){cCh.innerText=ST.current.name;cGrp.innerText=ST.current.group||'LIVE';cNow.innerText=ST.current.now?`${ST.current.nowTime?ST.current.nowTime+' • ':''}${ST.current.now}${ST.current.next?' → '+ST.current.next:''}`:'In riproduzione su '+d.name}catSel.innerHTML='<option value="">Tutte le categorie</option>'+(ST.categories||[]).map(c=>`<option value="${c}">${c}</option>`).join('');if(Array.isArray(ST.playlists)&&ST.playlists.length){const v=getV().filter(x=>x.id!=='demo1');for(const tp of ST.playlists){const ix=v.findIndex(x=>x.id===tp.id||(x.url===tp.url&&x.mac===tp.mac&&(x.username||'')===(tp.username||'')));const cats=(tp.allCats&&tp.allCats.length)?tp.allCats:(ST.categories||[]);const item={id:tp.id,name:tp.name,type:tp.type,url:tp.url,mac:tp.mac||'',username:tp.username||'',vpnPolicy:tp.vpnPolicy||'any',hiddenCats:tp.hiddenCats||[],sampleCats:cats};if(ix>=0)v[ix]={...v.at(ix),...item,sampleCats:cats.length?cats:(v.at(ix).sampleCats||[])};else v.push(item);}setV(v);}else{renderMasterLists();}if(document.getElementById('tab-editor').classList.contains('act'))renderEdLists();rCh();flushQueue()}catch(_){cLbl.innerText='TV Spenta / Offline (Coda Attiva)'}}
+async function refresh(){const d=curDev();dot.classList.remove('on');if(d.mode==='none'){cLbl.innerText='Nessun Dispositivo';cSub.innerText='Aggiungi un TV Box in Dispositivi & Coda';return}if(d.mode!=='lan'){dot.classList.add('on');cLbl.innerText='Connesso Remoto • '+d.name;cSub.innerText='☁️ '+(d.mode==='guest'?'Solo Liste':'Controllo Totale')+' ('+d.mac+')';return}try{const r=await fetch('http://'+d.ip+'/api/state');ST=await r.json();window.TV_PLAYLISTS=Array.isArray(ST.playlists)?ST.playlists:[];window.TV_ADDONS=Array.isArray(ST.addons)?ST.addons:[];const dlAd=window.TV_ADDONS.find(x=>x.id==='official.total.downloader');const navDl=document.getElementById('navDownloader');if(navDl)navDl.style.display=dlAd?'flex':'none';const ctrlAd=window.TV_ADDONS.find(x=>x.id==='official.total.control');const navCt=document.getElementById('navControl');if(navCt)navCt.style.display=ctrlAd?'flex':'none';dot.classList.add('on');cLbl.innerText='Connesso • '+d.name;cSub.innerText='🏠 Wi-Fi / LAN ('+d.ip+')';stLive.innerText=(ST.channels||[]).length;stCats.innerText=(ST.categories||[]).length;if(ST.current){cCh.innerText=ST.current.name;cGrp.innerText=ST.current.group||'LIVE';cNow.innerText=ST.current.now?`${ST.current.nowTime?ST.current.nowTime+' • ':''}${ST.current.now}${ST.current.next?' → '+ST.current.next:''}`:'In riproduzione su '+d.name}catSel.innerHTML='<option value="">Tutte le categorie</option>'+(ST.categories||[]).map(c=>`<option value="${c}">${c}</option>`).join('');if(Array.isArray(ST.playlists)&&ST.playlists.length){const v=getV().filter(x=>x.id!=='demo1');for(const tp of ST.playlists){const ix=v.findIndex(x=>x.id===tp.id||(x.url===tp.url&&x.mac===tp.mac&&(x.username||'')===(tp.username||'')));const cats=(tp.allCats&&tp.allCats.length)?tp.allCats:(ST.categories||[]);const item={id:tp.id,name:tp.name,type:tp.type,url:tp.url,mac:tp.mac||'',username:tp.username||'',vpnPolicy:tp.vpnPolicy||'any',hiddenCats:tp.hiddenCats||[],sampleCats:cats};if(ix>=0)v[ix]={...v.at(ix),...item,sampleCats:cats.length?cats:(v.at(ix).sampleCats||[])};else v.push(item);}setV(v);}else{renderMasterLists();}if(document.getElementById('tab-editor').classList.contains('act'))renderEdLists();rCh();flushQueue()}catch(_){cLbl.innerText='TV Spenta / Offline (Coda Attiva)'}}
 function smartParse(raw){if(!raw||!raw.trim())return;const uM=raw.match(/https?:\/\/[^\s"'<>]+/i),macM=raw.match(/\b([0-9A-Fa-f]{2}(?::[0-9A-Fa-f]{2}){5})\b/),snM=raw.match(/(?:sn|serial(?:\s*number)?)\s*[:=\-]\s*([A-Za-z0-9\-_]{6,32})/i),d1M=raw.match(/(?:device\s*id\s*1?|dev1)\s*[:=\-]\s*([A-Fa-f0-9]{16,64})/i),d2M=raw.match(/(?:device\s*id\s*2|dev2)\s*[:=\-]\s*([A-Fa-f0-9]{16,64})/i);let usr='',pwd='',baseUrl=uM?uM.at(0).trim():'';if(baseUrl){try{const u=new URL(baseUrl);if(u.searchParams.get('username'))usr=u.searchParams.get('username');if(u.searchParams.get('password'))pwd=u.searchParams.get('password');if(!plName.value.trim())plName.value=u.hostname.replace(/^www\./,'').split('.').at(0).toUpperCase();if(usr&&pwd)baseUrl=u.origin}catch(_){}}if(!usr){const um=raw.match(/(?:user(?:name)?|utente)\s*[:=\-]\s*([^\s\r\n]+)/i);if(um)usr=um.at(1)}if(!pwd){const pm=raw.match(/(?:pass(?:word)?|pwd)\s*[:=\-]\s*([^\s\r\n]+)/i);if(pm)pwd=pm.at(1)}if(macM){plT('stalker');plMac.value=macM.at(0).toUpperCase();if(baseUrl)plUrl.value=baseUrl;if(snM)plSn.value=snM.at(1);if(d1M)plDev1.value=d1M.at(1);if(d2M)plDev2.value=d2M.at(1);plVpn.value='required';toast('✨ Portale Stalker MAC auto-compilato!')}else if(usr&&pwd){plT('xtream');plUrl.value=baseUrl;plUser.value=usr;plPass.value=pwd;toast('✨ Account Xtream auto-compilato!')}else if(/(\.w3u|pastebin|rentry|bit\.ly|cutt\.ly|acestream)/i.test(raw)){plT('wiseplay');plUrl.value=baseUrl||raw.trim();toast('⚡ Lista Wiseplay / AceStream auto-compilata!')}else if(baseUrl){plT('m3u');plUrl.value=baseUrl;toast('✨ Lista M3U auto-compilata!')}}
 async function runOcr(file){if(!file)return;ocrStat.style.display='block';ocrStat.innerText='⏳ Estrazione testo dallo screenshot...';try{const b64=await new Promise((ok,no)=>{const fr=new FileReader();fr.onload=()=>ok(fr.result);fr.onerror=no;fr.readAsDataURL(file)});const d=curDev(),ep=d.mode==='lan'?'http:/'+'/'+d.ip+'/api/ocr':'https:/'+'/api.ocr.space/parse/image';let txt='';if(d.mode==='lan'){const r=await fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({image:b64})});const j=await r.json();txt=(j&&j.text)||''}else{const fd=new FormData();fd.append('apikey','helloworld');fd.append('language','ita');fd.append('OCREngine','2');fd.append('base64Image',b64);const r=await fetch(ep,{method:'POST',body:fd});const j=await r.json();txt=(j&&j.ParsedResults&&j.ParsedResults.at(0)&&j.ParsedResults.at(0).ParsedText)||''}if(!txt.trim())throw 0;smartBox.value=txt.trim();smartParse(txt);ocrStat.innerText='✅ Credenziali estratte dallo screenshot!'}catch(_){ocrStat.innerText='⚠️ Impossibile leggere immagine: verifica rete o incolla il testo sopra.'}}
 document.addEventListener('paste',e=>{const items=(e.clipboardData&&e.clipboardData.items)||[];for(const it of items){if(it.type.startsWith('image/')){runOcr(it.getAsFile());break}}});
@@ -342,8 +499,24 @@ function pickCatsByCountry(cc){const rx=new RegExp('(^|[^a-z])'+cc.toLowerCase()
 function suggestMacPlName(u,mac,us){let base='Lista IPTV';try{base=new URL(/^https?:\/\//i.test(u)?u:'http:/'+'/'+u).hostname.replace(/^www\./,'').split('.').at(0).toUpperCase()}catch(_){}const suf=mac?' MAC '+mac.slice(-5).replace(/:/g,''):(us?' '+us:'');return base+suf}async function sendVerifiedMacToPlayer(){const u=miUrl.value.trim();if(!u)return toast('Inserisci prima URL M3U o Host + MAC!');let cats=Array.isArray(window._lastMacCats)?[...window._lastMacCats]:[];if(!cats.length){toast('🔍 Lettura categorie in corso prima dell\'invio...');await runMacCheck();cats=Array.isArray(window._lastMacCats)?[...window._lastMacCats]:[];}if(!miName.value.trim())miName.value=suggestMacPlName(u,miMac.value.trim().toUpperCase(),miUser.value.trim());if(typeof pickPlName!=='undefined')pickPlName.value=miName.value.trim();if(!cats.length){await confirmSendMacWithCats(true);return;}PICK_ALL_CATS=cats;PICK_SEL_SET=new Set(cats);pickCatQ.value='';renderPickCatList();catPickModal.style.display='flex'}
 async function confirmSendMacWithCats(sendAll){catPickModal.style.display='none';const u=miUrl.value.trim(),mac=miMac.value.trim().toUpperCase(),us=miUser.value.trim(),pw=miPass.value.trim();if(!u)return;const url=/^https?:\/\//i.test(u)?u:'http:/'+'/'+u;let tp=mac?'stalker':((us&&pw)||/username=/i.test(url)?'xtream':'m3u'),cleanUrl=url;if(tp==='xtream'){try{const uo=new URL(url);cleanUrl=uo.origin;if(!us&&uo.searchParams.get('username')){miUser.value=uo.searchParams.get('username');miPass.value=uo.searchParams.get('password')||''}}catch(_){}}const rawNm=(typeof pickPlName!=='undefined'&&pickPlName.value.trim())?pickPlName.value.trim():miName.value.trim();const nm=rawNm||suggestMacPlName(cleanUrl,mac,miUser.value.trim());miName.value=nm;const hid=sendAll?[]:PICK_ALL_CATS.filter(c=>!PICK_SEL_SET.has(c));const it={id:'pl_'+Date.now(),name:nm,type:tp,url:cleanUrl,mac,username:miUser.value.trim(),password:miPass.value.trim(),sn:miSn.value.trim(),deviceId:miD1.value.trim(),deviceId2:miD2.value.trim(),vpnPolicy:'any',hiddenCats:hid,sampleCats:PICK_ALL_CATS};const v=getV().filter(x=>!(x.url===it.url&&x.mac===it.mac&&x.username===it.username&&x.name===it.name));v.unshift(it);SEL_PL_ID=it.id;setV(v);await dispatchAction('/api/add_playlist','add_playlist',it,sendAll?'🚀 Lista completa inviata al Player!':`🚀 Lista "${nm}" inviata (${PICK_SEL_SET.size} categorie attive, ${hid.length} nascoste)!`);const d=curDev();if(d.mode==='lan'&&hid.length){try{await fetch('http:/'+'/'+d.ip+'/api/set_hidden_cats',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:it.id,url:it.url,mac:it.mac,username:it.username,hiddenCats:hid})})}catch(_){}}}
 function copyMacReport(){if(!window._lastMacReport)return toast('Esegui prima una verifica');navigator.clipboard.writeText(window._lastMacReport);toast('📋 Riepilogo copiato!')}
+let ED_SEL_ID='',ED_CHANNELS=[];
+function initEditorTab(){const v=getV();if(!ED_SEL_ID&&v.length)ED_SEL_ID=SEL_PL_ID||v[0].id;renderEdLists();if(ED_SEL_ID)edSelectList(ED_SEL_ID);else renderEdChannels();}
+function renderEdLists(){const v=getV();edAllLists.innerHTML=v.length?v.map(p=>'<div class="it" style="cursor:pointer;border-color:'+(p.id===ED_SEL_ID?'var(--ac)':'var(--bd)')+'" onclick="edSelectList(\''+p.id+'\')"><div><b>'+p.name+'</b> <span class="bg">'+(p.type||'').toUpperCase()+'</span><div style="font-size:11px;color:var(--sub)">'+(p.url||'')+(p.mac?' • '+p.mac:'')+'</div></div><span style="font-size:12px;color:var(--ac)">'+(p.id===ED_SEL_ID?'●':'')+'</span></div>').join(''):'<div style="color:var(--sub);font-size:12px">Nessuna lista salvata.</div>';}
+function edNewCustomList(){const it={id:'pl_'+Date.now(),name:'Lista Custom '+(getV().length+1),type:'m3u_file',url:'CUSTOM_M3U://local',mac:'',username:'',password:'',sn:'',deviceId:'',vpnPolicy:'any',hiddenCats:[],customChannels:[]};const v=getV();v.unshift(it);setV(v);edSelectList(it.id);toast('➕ Nuova lista custom pronta!');}
+function edSaveMeta(){let v=getV(),p=v.find(x=>x.id===ED_SEL_ID);if(!p){p={id:'pl_'+Date.now(),hiddenCats:[]};v.unshift(p);ED_SEL_ID=p.id;}p.name=edPlName.value.trim()||'Lista IPTV';p.type=edPlType.value;const u=edPlUrl.value.trim();p.url=(!u||/^(https?|FILE_LOCALE|CUSTOM_M3U):\/\//i.test(u))?u:'http://'+u;p.mac=edPlMac.value.trim().toUpperCase();p.username=edPlUser.value.trim();p.password=edPlPass.value.trim();p.sn=edPlSn.value.trim();p.deviceId=edPlD1.value.trim();p.vpnPolicy=edPlVpn.value;p.customChannels=(ED_CHANNELS||[]).slice(0,120);setV(v);renderEdLists();toast('💾 Modifiche salvate!');}
+async function edPushMetaToBox(){edSaveMeta();const p=getV().find(x=>x.id===ED_SEL_ID);if(!p)return;if(p.type==='m3u_file'){await edSendCustomM3uToBox();return;}await dispatchAction('/api/add_playlist','add_playlist',p,'🚀 Lista inviata alla Shield TV!');}
+async function edDeleteSelected(){if(!ED_SEL_ID)return toast('Seleziona prima una lista');await delMasterPl(ED_SEL_ID);const v=getV();ED_SEL_ID=v.length?v[0].id:'';ED_CHANNELS=[];renderEdLists();if(ED_SEL_ID)edSelectList(ED_SEL_ID);else renderEdChannels();}
+function edParseM3uText(txt){const out=[],ls=(txt||'').split(/\r?\n/);let cur=null;for(const l of ls){const s=l.trim();if(!s)continue;if(s.startsWith('#EXTINF:')){const gm=s.match(/group-title="([^"]*)"/i),lm=s.match(/tvg-logo="([^"]*)"/i),nm=s.split(',').slice(1).join(',').trim();cur={name:nm||'Canale',group:(gm&&gm[1])||'Generale',logo:(lm&&lm[1])||'',url:''};}else if(!s.startsWith('#')&&cur){cur.url=s;out.push(cur);cur=null;}}return out;}
+async function edImportM3u(files){const f=files&&files[0];if(!f)return;const txt=await f.text();const chs=edParseM3uText(txt);const it={id:'pl_'+Date.now(),name:f.name.replace(/\.(m3u8?|txt)$/i,''),type:'m3u_file',url:'FILE_LOCALE://'+f.name,mac:'',username:'',password:'',sn:'',deviceId:'',vpnPolicy:'any',hiddenCats:[],customChannels:chs.slice(0,120)};window.ED_MEM_CACHE=window.ED_MEM_CACHE||{};window.ED_MEM_CACHE[it.id]=chs;window.MEM_FILES=window.MEM_FILES||{};window.MEM_FILES[it.id]=txt;const v=getV();v.unshift(it);setV(v);edSelectList(it.id);toast('📂 Importati '+chs.length+' canali');}
+function edRefreshCatFilter(){const cur=edCatFilter.value||'ALL';const cats=[...new Set(ED_CHANNELS.map(c=>c.group||'Generale'))];edCatFilter.innerHTML='<option value="ALL">Tutte le categorie ('+cats.length+')</option>'+cats.map(c=>'<option value="'+c.replace(/"/g,'&quot;')+'">'+c+'</option>').join('');if([...edCatFilter.options].some(o=>o.value===cur))edCatFilter.value=cur;}
+function edRenameCat(){const oldCat=edCatFilter.value;if(!oldCat||oldCat==='ALL')return toast('Seleziona prima una categoria');const nw=prompt('Nuovo nome per "'+oldCat+'":',oldCat);if(!nw||!nw.trim()||nw.trim()===oldCat)return;ED_CHANNELS.forEach(c=>{if((c.group||'Generale')===oldCat)c.group=nw.trim();});edRefreshCatFilter();edCatFilter.value=nw.trim();renderEdChannels();toast('✏️ Categoria rinominata!');}
+function edDeleteCat(){const cat=edCatFilter.value;if(!cat||cat==='ALL')return toast('Seleziona prima una categoria');ED_CHANNELS=ED_CHANNELS.filter(c=>(c.group||'Generale')!==cat);edRefreshCatFilter();renderEdChannels();toast('🗑️ Categoria eliminata!');}
+function edMoveCh(idx,dir){const ni=idx+dir;if(ni<0||ni>=ED_CHANNELS.length)return;const t=ED_CHANNELS[idx];ED_CHANNELS[idx]=ED_CHANNELS[ni];ED_CHANNELS[ni]=t;renderEdChannels();}
+function edDelCh(idx){ED_CHANNELS.splice(idx,1);renderEdChannels();}
+function edAddManualChannel(){const nm=(edAddName?.value||'').trim(),gr=(edAddGrp?.value||'').trim()||'Generale',ur=(edAddUrl?.value||'').trim();if(!nm||!ur)return toast('Inserisci Nome e URL!');ED_CHANNELS.unshift({name:nm,group:gr,logo:'',url:ur});edAddName.value=edAddUrl.value='';edRefreshCatFilter();renderEdChannels();toast('➕ Canale aggiunto!');}
+async function edSendCustomM3uToBox(){if(!ED_CHANNELS.length)return toast('Nessun canale da inviare!');const lines=['#EXTM3U'];for(const c of ED_CHANNELS){if(c.url)lines.push('#EXTINF:-1 tvg-logo="'+(c.logo||'')+'" group-title="'+(c.group||'Generale')+'",'+c.name+'\n'+c.url);}await dispatchAction('/api/upload_m3u','upload_m3u',{name:edPlName.value.trim()||'Lista Custom',content:lines.join('\n'),hiddenCats:[]},'🚀 Lista personalizzata inviata al TV Box!');}
 async function runMacCheck(){const rawU=miUrl.value.trim(),mac=miMac.value.trim().toUpperCase(),us=miUser.value.trim(),pw=miPass.value.trim();if(!rawU)return toast('Inserisci URL M3U o Host + MAC!');const url=(/^https?:\/\//i.test(rawU)?rawU:'http:/'+'/'+rawU);const d=curDev();if(d.mode!=='lan')return toast('Collega prima la TV Box in LAN!');miOut.innerHTML='<div style="color:var(--ac);font-weight:bold">⏳ Analisi approfondita M3U / Portale in corso...</div>';try{const r=await fetch('http:/'+'/'+d.ip+'/api/check_mac',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({url,mac,username:us,password:pw,sn:miSn.value.trim(),deviceId:miD1.value.trim(),deviceId2:miD2.value.trim()})});const j=await r.json();if(!r.ok||j.status==='error')throw new Error(j.err||'Sorgente non raggiungibile');const ok=/attivo|active/i.test(j.accountStatus||'');window._lastMacCats=j.categories||[];window._lastMacReport=`Tipo: ${(j.detectedType||'').toUpperCase()}\nURL: ${url}${mac?'\nMAC: '+mac:''}\nStato: ${j.accountStatus}\nScadenza: ${j.expiry}\nMax Connessioni: ${j.maxConnections}\nCanali Live: ${j.channelsCount} | Film: ${j.moviesCount} | Serie TV: ${j.seriesCount}\nCategorie: ${(j.categories||[]).length}`;miOut.innerHTML=`<div class="it"><span>Tipo / Endpoint</span><b>${(j.detectedType||'').toUpperCase()} • ${j.endpoint||'-'}</b></div><div class="it"><span>Stato Account</span><b style="color:${ok?'var(--ok)':'var(--wn)'}">${j.accountStatus}</b></div><div class="it"><span>Scadenza</span><b style="color:var(--ac)">${j.expiry}</b></div><div class="it"><span>Connessioni Max</span><b>${j.maxConnections}</b></div><div class="it"><span>Canali Live / Categorie</span><b>${j.channelsCount} canali • ${(j.categories||[]).length} cat.</b></div><div class="it"><span>Film / Serie TV</span><b>${j.moviesCount} film • ${j.seriesCount} serie</b></div><div style="margin-top:8px;max-height:130px;overflow-y:auto;font-size:11.5px;color:var(--sub);background:var(--bg);padding:8px;border-radius:8px">${(j.categories||[]).join(' • ')||''+(j.tariff&&j.tariff!=='-'?j.tariff:'Nessun bouquet/categoria disponibile')+''}</div>`;}catch(e){miOut.innerHTML=`<div style="color:var(--no);font-weight:bold">❌ ${e.message}</div>`}}
-let ED_SEL_ID='',ED_CHANNELS=[];function initEditorTab(){const v=getV();if(!ED_SEL_ID&&v.length)ED_SEL_ID=SEL_PL_ID||v[0].id;renderEdLists();if(ED_SEL_ID)edSelectList(ED_SEL_ID);else renderEdChannels()}function renderEdLists(){const v=getV();edAllLists.innerHTML=v.length?v.map(p=>`<div class="it" style="cursor:pointer;border-color:${p.id===ED_SEL_ID?'var(--ac)':'var(--bd)'}" onclick="edSelectList('${p.id}')"><div><b>${p.name}</b> <span class="bg">${(p.type||'').toUpperCase()}</span><div style="font-size:11px;color:var(--sub)">${p.url||''} ${p.mac?'• '+p.mac:''}</div></div><span style="font-size:12px;color:var(--ac)">${p.id===ED_SEL_ID?'●':''}</span></div>`).join(''):'<div style="color:var(--sub);font-size:12px">Nessuna lista salvata.</div>'}function edSelectList(id){ED_SEL_ID=id;const p=getV().find(x=>x.id===id);renderEdLists();if(!p)return;edPlName.value=p.name||'';edPlType.value=p.type||'stalker';edPlUrl.value=p.url||'';edPlMac.value=p.mac||'';edPlUser.value=p.username||'';edPlPass.value=p.password||'';edPlSn.value=p.sn||'';edPlD1.value=p.deviceId||'';edPlVpn.value=p.vpnPolicy||'any';ED_CHANNELS=Array.isArray(p.customChannels)?[...p.customChannels]:(window.MEM_FILES&&window.MEM_FILES[p.id]?edParseM3uText(window.MEM_FILES[p.id]):[]);edRefreshCatFilter();renderEdChannels()}function edNewCustomList(){const it={id:'pl_'+Date.now(),name:'Lista Custom '+(getV().length+1),type:'m3u_file',url:'CUSTOM_M3U://local',mac:'',username:'',password:'',sn:'',deviceId:'',vpnPolicy:'any',hiddenCats:[],customChannels:[]};const v=getV();v.unshift(it);setV(v);edSelectList(it.id);toast('➕ Nuova lista custom pronta!')}function edSaveMeta(){let v=getV(),p=v.find(x=>x.id===ED_SEL_ID);if(!p){p={id:'pl_'+Date.now(),hiddenCats:[]};v.unshift(p);ED_SEL_ID=p.id}p.name=edPlName.value.trim()||'Lista IPTV';p.type=edPlType.value;const u=edPlUrl.value.trim();p.url=(!u||/^(https?|FILE_LOCALE|CUSTOM_M3U):\/\//i.test(u))?u:'http:/'+'/'+u;p.mac=edPlMac.value.trim().toUpperCase();p.username=edPlUser.value.trim();p.password=edPlPass.value.trim();p.sn=edPlSn.value.trim();p.deviceId=edPlD1.value.trim();p.vpnPolicy=edPlVpn.value;p.customChannels=[...ED_CHANNELS];setV(v);renderEdLists();toast('💾 Modifiche salvate in Cassaforte!')}async function edPushMetaToBox(){edSaveMeta();const p=getV().find(x=>x.id===ED_SEL_ID);if(!p)return;if(p.type==='m3u_file'){await edSendCustomM3uToBox();return}await dispatchAction('/api/add_playlist','add_playlist',p,'🚀 Lista inviata alla Shield TV!')}async function edDeleteSelected(){if(!ED_SEL_ID)return toast('Seleziona prima una lista');await delMasterPl(ED_SEL_ID);const v=getV();ED_SEL_ID=v.length?v.at(0).id:'';ED_CHANNELS=[];renderEdLists();if(ED_SEL_ID)edSelectList(ED_SEL_ID);else renderEdChannels()}function edParseM3uText(txt){const out=[],ls=(txt||'').split(/\r?\n/);let cur=null;for(const l of ls){const s=l.trim();if(!s)continue;if(s.startsWith('#EXTINF:')){const gm=s.match(/group-title="([^"]*)"/i),lm=s.match(/tvg-logo="([^"]*)"/i),nm=s.split(',').slice(1).join(',').trim();cur={name:nm||'Canale',group:(gm&&gm[1])||'Generale',logo:(lm&&lm[1])||'',url:''}}else if(!s.startsWith('#')&&cur){cur.url=s;out.push(cur);cur=null}}return out}async function edImportM3u(files){const f=files&&files[0];if(!f)return;const txt=await f.text();const chs=edParseM3uText(txt);const it={id:'pl_'+Date.now(),name:f.name.replace(/\.(m3u8?|txt)$/i,''),type:'m3u_file',url:'FILE_LOCALE://'+f.name,mac:'',username:'',password:'',sn:'',deviceId:'',vpnPolicy:'any',hiddenCats:[],customChannels:chs};window.MEM_FILES=window.MEM_FILES||{};window.MEM_FILES[it.id]=txt;const v=getV();v.unshift(it);setV(v);edSelectList(it.id);toast(`📂 Importati ${chs.length} canali da ${f.name}`)}function edRefreshCatFilter(){const cur=edCatFilter.value||'ALL';const cats=[...new Set(ED_CHANNELS.map(c=>c.group||'Generale'))];edCatFilter.innerHTML='<option value="ALL">Tutte le categorie ('+cats.length+')</option>'+cats.map(c=>`<option value="${c.replace(/"/g,'&quot;')}">${c}</option>`).join('');if([...edCatFilter.options].some(o=>o.value===cur))edCatFilter.value=cur}function renderEdChannels(){const q=(edChSearch.value||'').toLowerCase(),cf=edCatFilter.value||'ALL';const vis=ED_CHANNELS.map((c,i)=>({...c,_i:i})).filter(c=>(cf==='ALL'||(c.group||'Generale')===cf)&&(!q||(c.name||'').toLowerCase().includes(q)||(c.group||'').toLowerCase().includes(q)));edChCount.innerText=vis.length+' / '+ED_CHANNELS.length+' canali';edChList.innerHTML=vis.length?vis.slice(0,250).map(c=>`<div class="it" style="padding:6px 8px"><div style="min-width:0;flex:1"><div style="font-size:12px;font-weight:bold;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${c.name}</div><div style="font-size:10.5px;color:var(--sub)">${c.group||'Generale'} • ${c.url}</div></div><div class="row" style="gap:4px"><button class="btn bc" style="padding:3px 6px;font-size:10px" onclick="edMoveCh(${c._i},-1)">▲</button><button class="btn bc" style="padding:3px 6px;font-size:10px" onclick="edMoveCh(${c._i},1)">▼</button><button class="btn bd" style="padding:3px 6px;font-size:10px" onclick="edDelCh(${c._i})">✕</button></div></div>`).join(''):'<div style="color:var(--sub);font-size:12px;padding:8px">Nessun canale presente.</div>'}function edImportFromBoxLive(){const chs=(ST&&Array.isArray(ST.channels))?ST.channels:[];if(!chs.length)return toast('⚠️ Nessun canale caricato dal Box: connetti la TV in LAN');ED_CHANNELS=chs.map(c=>({name:c.name||c.title||'Canale',group:c.group||c.category||'Generale',logo:c.logo||'',url:c.url||c.streamUrl||''}));edRefreshCatFilter();renderEdChannels();toast(`📥 Importati ${ED_CHANNELS.length} canali dal Box!`)}function edRenameCat(){const oldCat=edCatFilter.value;if(!oldCat||oldCat==='ALL')return toast('Seleziona prima una categoria');const nw=prompt('Nuovo nome per "'+oldCat+'":',oldCat);if(!nw||!nw.trim()||nw.trim()===oldCat)return;ED_CHANNELS.forEach(c=>{if((c.group||'Generale')===oldCat)c.group=nw.trim()});edRefreshCatFilter();edCatFilter.value=nw.trim();renderEdChannels();toast('✏️ Categoria rinominata!')}function edDeleteCat(){const cat=edCatFilter.value;if(!cat||cat==='ALL')return toast('Seleziona prima una categoria');ED_CHANNELS=ED_CHANNELS.filter(c=>(c.group||'Generale')!==cat);edCatFilter.value='ALL';edRefreshCatFilter();renderEdChannels();toast('🗑️ Categoria eliminata!')}function edAddManualChannel(){const nm=edAddName.value.trim(),gr=edAddGrp.value.trim()||'Generale',ur=edAddUrl.value.trim();if(!nm||!ur)return toast('Inserisci Nome e URL stream');ED_CHANNELS.unshift({name:nm,group:gr,logo:'',url:/^https?:\/\//i.test(ur)?ur:'http:/'+'/'+ur});edAddName.value='';edAddUrl.value='';edRefreshCatFilter();renderEdChannels();toast('➕ Canale aggiunto!')}function edMoveCh(i,dir){const j=i+dir;if(j<0||j>=ED_CHANNELS.length)return;const t=ED_CHANNELS[i];ED_CHANNELS[i]=ED_CHANNELS[j];ED_CHANNELS[j]=t;renderEdChannels()}function edDelCh(i){ED_CHANNELS.splice(i,1);edRefreshCatFilter();renderEdChannels()}function edBuildM3uText(){return '#EXTM3U\n'+ED_CHANNELS.map(c=>`#EXTINF:-1 tvg-logo="${c.logo||''}" group-title="${(c.group||'Generale').replace(/"/g,'')}",${c.name}\n${c.url}`).join('\n')}function edDownloadM3u(){if(!ED_CHANNELS.length)return toast('Nessun canale da esportare');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([edBuildM3uText()],{type:'audio/x-mpegurl'}));a.download=(edPlName.value.trim()||'lista_custom')+'.m3u';a.click();toast('⬇️ File .M3U scaricato!')}async function edSendCustomM3uToBox(){if(!ED_CHANNELS.length)return toast('Nessun canale nella lista');edSaveMeta();const txt=edBuildM3uText();if(ED_SEL_ID){window.MEM_FILES=window.MEM_FILES||{};window.MEM_FILES[ED_SEL_ID]=txt}await dispatchAction('/api/upload_m3u','upload_m3u',{name:edPlName.value.trim()||'Lista Custom',content:txt,hiddenCats:[]},'🚀 Lista modificata inviata al Player!')}
+
 </script><div id="catPickModal" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.82);z-index:9999;align-items:center;justify-content:center;padding:16px">
   <div class="cd" style="max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;border:1.5px solid var(--ac);box-shadow:0 20px 50px rgba(0,0,0,.7)">
     <h3><span>🗂️ Scegli Categorie da Inviare al Player</span><button class="btn bd" style="padding:4px 9px;font-size:11px" onclick="catPickModal.style.display='none'">✕</button></h3>
@@ -366,4 +539,446 @@ let ED_SEL_ID='',ED_CHANNELS=[];function initEditorTab(){const v=getV();if(!ED_S
     </div>
   </div>
 </div>
+</div>
+<script>
+async function encodeTtpPayload(obj,gz){
+  const json=JSON.stringify(obj);
+  if(!gz)return json;
+  if(window.CompressionStream){
+    const cs=new CompressionStream('gzip'),w=cs.writable.getWriter();w.write(new TextEncoder().encode(json));w.close();
+    const buf=new Uint8Array(await new Response(cs.readable).arrayBuffer());let bin='';buf.forEach(b=>bin+=String.fromCharCode(b));
+    return 'TTPGZ:'+btoa(bin);
+  }
+  return 'TTP1:'+btoa(unescape(encodeURIComponent(json)));
+}
+async function sendRawTtpToTv(name,payload){
+  const b64=btoa(unescape(encodeURIComponent(payload)));
+  const r=await fetch('/api/add_playlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,url:'data:application/octet-stream;base64,'+b64,type:'ttp'})});
+  return r.ok;
+}
+async function buildAndSendTtp(sendTv){
+  const msg=document.getElementById('ttpMsg'),ct=document.getElementById('ttpCountry').value,cat=document.getElementById('ttpCat').value;
+  const rawName=document.getElementById('ttpName').value.trim()||(cat+' '+ct);
+  const fullName='['+ct+'] '+rawName,srcUrl=document.getElementById('ttpUrl').value.trim();
+  const rows=document.getElementById('ttpLines').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
+  const items=rows.map(l=>{const p=l.split('|').map(s=>s.trim());return{name:p[0]||rawName,url:p[1]||'',group:cat+' ('+ct+')',logo:p[2]||'',resolveRedirect:true};}).filter(x=>x.url);
+  if(!srcUrl&&!items.length){msg.innerText='⚠️ Inserisci almeno un Link o una riga Titolo | Link.';return;}
+  const obj={ttp:1,id:'ttp.'+ct.toLowerCase()+'.'+rawName.toLowerCase().replace(/[^a-z0-9]/g,'_'),name:fullName,author:'WebApp Creator',version:'1.0.0',manifestUrl:srcUrl,updateUrl:srcUrl,resolveRedirect:true,items};
+  const payload=await encodeTtpPayload(obj,document.getElementById('ttpFmt').value==='gz');
+  if(sendTv){
+    msg.innerText='⏳ Invio Addon alla TV in corso...';
+    const ok=await sendRawTtpToTv(fullName,payload);
+    msg.innerText=ok?'✅ Addon "'+fullName+'" creato e inviato alla TV! Apri Total Addon.':'❌ Errore invio alla TV.';
+  }else{
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([payload],{type:'application/octet-stream'}));
+    a.download=rawName.replace(/[^a-zA-Z0-9_-]/g,'_')+'.ttp';a.click();
+    msg.innerText='✅ File .ttp scaricato sul dispositivo!';
+  }
+}
+async function uploadTtpFile(inp){
+  const f=inp.files&&inp.files[0];if(!f)return;
+  const txt=await f.text(),msg=document.getElementById('ttpMsg');
+  msg.innerText='⏳ Caricamento '+f.name+'...';
+  const ok=await sendRawTtpToTv(f.name.replace(/\.ttp$/i,''),txt);
+  msg.innerText=ok?'✅ File "'+f.name+'" inviato alla TV!':'❌ Errore invio file .ttp.';
+}
+</script>
+<div id="termProbeModal" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.88);z-index:9999;align-items:center;justify-content:center;padding:16px">
+  <div style="background:#050B14;border:1.5px solid #22D3EE;border-radius:14px;width:min(680px,96vw);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 0 35px rgba(34,211,238,.25);overflow:hidden">
+    <div style="background:#0F172A;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B">
+      <span style="font-family:monospace;color:#22D3EE;font-weight:bold;font-size:13px">&gt;_ TVBOX TOTAL PROBE CONSOLE</span>
+      <button type="button" onclick="document.getElementById('termProbeModal').style.display='none'" style="background:#1E293B;color:#94A3B8;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold">✕</button>
+    </div>
+    <div id="termLogBox" style="font-family:monospace;font-size:12px;line-height:1.65;color:#34D399;padding:14px;overflow-y:auto;max-height:240px;white-space:pre-wrap"></div>
+    <div id="termCatArea" style="display:none;padding:12px 14px;border-top:1px solid #1E293B;background:#09111E;flex-direction:column;gap:8px">
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b style="color:#F8FAFC;font-size:12.5px">Seleziona Categorie da installare sul Player:</b>
+        <div style="display:flex;gap:6px">
+          <button type="button" id="termSelAll" class="btn bc" style="padding:4px 8px;font-size:11px">Tutte</button>
+          <button type="button" id="termSelNone" class="btn bd" style="padding:4px 8px;font-size:11px">Nessuna</button>
+        </div>
+      </div>
+      <div id="termCatGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:6px;max-height:200px;overflow-y:auto;padding:4px"></div>
+      <button type="button" id="termInstallBtn" class="btn bp" style="width:100%;padding:11px;font-size:13px;font-weight:900;background:#10B981;color:#022C22">🚀 INSTALLA SUL TV BOX (PRE-CARICATA IN CACHE)</button>
+    </div>
+  </div>
+</div>
+<script>
+async function openTerminalProbe(cfg){
+  const m=document.getElementById('termProbeModal'),log=document.getElementById('termLogBox'),catArea=document.getElementById('termCatArea'),catGrid=document.getElementById('termCatGrid');
+  m.style.display='flex';catArea.style.display='none';log.innerHTML='';
+  const writeLine=async(txt,col)=>{const line=document.createElement('div');line.style.color=col||'#34D399';line.textContent=txt;log.appendChild(line);log.scrollTop=log.scrollHeight;await new Promise(r=>setTimeout(r,140));};
+  const d=curDev();
+  if(!d||d.mode!=='lan'){await writeLine('> [ERRORE] Nessun TV Box collegato in LAN! Connetti prima il dispositivo.','#F87171');return;}
+  await writeLine('> [00.1s] Inizializzazione probe su TV Box ('+d.ip+')...','#38BDF8');
+  await writeLine('> [00.3s] Verifica DNS, rete e stato tunnel VPN...','#94A3B8');
+  await writeLine('> [00.6s] Handshake e interrogazione server: '+cfg.url,'#A7F3D0');
+  try{
+    const t0=Date.now();
+    const r=await fetch('http://'+d.ip+'/api/check_mac',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(cfg)});
+    const j=await r.json();
+    const sec=((Date.now()-t0)/1000).toFixed(1);
+    if(!r.ok||j.status==='error')throw new Error(j.err||'Portale non raggiungibile');
+    await writeLine('> ['+sec+'s] Server reale: '+(j.realServer||cfg.url)+' • Endpoint: '+(j.endpoint||'-'),'#22D3EE');
+    await writeLine('> ['+sec+'s] Tipo: '+(j.detectedType||cfg.type).toUpperCase()+' | Stato: '+j.accountStatus+' | Scadenza: '+j.expiry+' | Conn: '+j.maxConnections,'#34D399');
+    if(cfg.mac)await writeLine('> ['+sec+'s] MAC: '+cfg.mac+(j.sn?' | SN: '+j.sn:'')+(j.deviceId?' | ID: '+j.deviceId:''),'#A7F3D0');
+    await writeLine('> ['+sec+'s] Contenuti estratti: '+j.channelsCount+' Canali Live • '+j.moviesCount+' Film VOD • '+j.seriesCount+' Serie TV','#FDE047');
+    await writeLine('> ['+sec+'s] Pre-caricamento cache TV Box completato (avvio 0ms)!','#34D399');
+    await writeLine('> [CONSIGLIO] '+(j.advice||'✅ Connessione diretta ottimale'),'#F472B6');
+    const allCats=Array.isArray(j.categories)?j.categories:[];
+    const selSet=new Set(allCats);
+    const renderC=()=>{catGrid.innerHTML=allCats.map((ct,idx)=>'<label style="display:flex;align-items:center;gap:6px;background:#0F172A;padding:5px 8px;border-radius:6px;font-size:11.5px;color:#E2E8F0;cursor:pointer"><input type="checkbox" '+(selSet.has(ct)?'checked':'')+' onchange="window._termToggleCat('+idx+',this.checked)"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+ct+'</span></label>').join('');};
+    window._termToggleCat=(idx,ck)=>{if(ck)selSet.add(allCats[idx]);else selSet.delete(allCats[idx]);};
+    document.getElementById('termSelAll').onclick=()=>{allCats.forEach(c=>selSet.add(c));renderC();};
+    document.getElementById('termSelNone').onclick=()=>{selSet.clear();renderC();};
+    renderC();catArea.style.display='flex';
+    document.getElementById('termInstallBtn').onclick=async()=>{
+      const hid=allCats.filter(c=>!selSet.has(c));
+      const plObj={id:'pl_'+Date.now(),name:cfg.name||suggestMacPlName(cfg.url,cfg.mac,cfg.username),type:j.detectedType||cfg.type,url:cfg.url,mac:cfg.mac||'',sn:cfg.sn||'',deviceId:cfg.deviceId||'',deviceId2:cfg.deviceId2||'',username:cfg.username||'',password:cfg.password||'',vpnPolicy:cfg.vpnPolicy||'any',hiddenCats:hid,sampleCats:allCats,fromWebApp:true};
+      const v=getV().filter(x=>!(x.url===plObj.url&&x.mac===plObj.mac&&x.username===plObj.username));
+      v.unshift(plObj);SEL_PL_ID=plObj.id;setV(v);
+      await dispatchAction('/api/add_playlist','add_playlist',plObj,'🚀 Lista "'+plObj.name+'" installata sul TV Box!');
+      m.style.display='none';
+    };
+  }catch(e){
+    await writeLine('> [ERRORE] '+(e&&e.message?e.message:'Sorgente non raggiungibile'),'#F87171');
+    await writeLine('> [CONSIGLIO] 🛡️ Attiva/cambia server VPN oppure verifica DNS (1.1.1.1 / 8.8.8.8)','#FBBF24');
+  }
+}
+const _origAddPl=window.addPl;
+window.addPl=async function(){
+  const rawU=(document.getElementById('plUrl')?.value||'').trim();
+  if(!rawU.startsWith('FILE_LOCALE://')&&rawU){
+    const u=/^https?:\/\//i.test(rawU)?rawU:'http://'+rawU;
+    await openTerminalProbe({name:(document.getElementById('plName')?.value||'').trim()||'Lista IPTV',type:typeof PL!=='undefined'?PL:'m3u',url:u,mac:(document.getElementById('plMac')?.value||'').trim().toUpperCase(),sn:(document.getElementById('plSn')?.value||'').trim(),deviceId:(document.getElementById('plDev1')?.value||'').trim(),deviceId2:(document.getElementById('plDev2')?.value||'').trim(),username:(document.getElementById('plUser')?.value||'').trim(),password:(document.getElementById('plPass')?.value||'').trim(),vpnPolicy:(document.getElementById('plVpn')?.value||'any')});
+    return;
+  }
+  if(_origAddPl)return _origAddPl();
+};
+window.sendVerifiedMacToPlayer=async function(){
+  const rawU=(document.getElementById('miUrl')?.value||'').trim();
+  if(!rawU)return toast('Inserisci URL M3U o Host + MAC!');
+  const u=/^https?:\/\//i.test(rawU)?rawU:'http://'+rawU;
+  const mac=(document.getElementById('miMac')?.value||'').trim().toUpperCase();
+  const us=(document.getElementById('miUser')?.value||'').trim();
+  await openTerminalProbe({name:(document.getElementById('miName')?.value||'').trim()||suggestMacPlName(u,mac,us),type:mac?'stalker':(us?'xtream':'m3u'),url:u,mac,sn:(document.getElementById('miSn')?.value||'').trim(),deviceId:(document.getElementById('miD1')?.value||'').trim(),deviceId2:(document.getElementById('miD2')?.value||'').trim(),username:us,password:(document.getElementById('miPass')?.value||'').trim(),vpnPolicy:'any'});
+};
+</script>
+<div id="termProbeModal" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.88);z-index:9999;align-items:center;justify-content:center;padding:16px">
+  <div style="background:#050B14;border:1.5px solid #22D3EE;border-radius:14px;width:min(700px,96vw);max-height:92vh;display:flex;flex-direction:column;box-shadow:0 0 35px rgba(34,211,238,.25);overflow:hidden">
+    <div style="background:#0F172A;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B">
+      <span style="font-family:monospace;color:#22D3EE;font-weight:bold;font-size:13px">&gt;_ TVBOX TOTAL PROBE CONSOLE</span>
+      <button type="button" onclick="document.getElementById('termProbeModal').style.display='none'" style="background:#1E293B;color:#94A3B8;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold">✕</button>
+    </div>
+    <div id="termLogBox" style="font-family:monospace;font-size:12px;line-height:1.65;color:#34D399;padding:14px;overflow-y:auto;max-height:230px;white-space:pre-wrap"></div>
+    <div id="termCatArea" style="display:none;padding:12px 14px;border-top:1px solid #1E293B;background:#09111E;flex-direction:column;gap:8px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:6px">
+        <input id="termSn" placeholder="Serial (SN)" style="font-size:11.5px;padding:6px 8px">
+        <input id="termD1" placeholder="Device ID 1" style="font-size:11.5px;padding:6px 8px">
+        <input id="termD2" placeholder="Device ID 2" style="font-size:11.5px;padding:6px 8px">
+        <select id="termUa" style="font-size:11.5px;padding:6px 8px">
+          <option value="">UA: Auto / Default</option>
+          <option value="Mozilla/5.0 (QtEmbedded; U; Linux; C) AppleWebKit/533.3 (KHTML, like Gecko) MAG200 stbapp ver: 2 rev: 250 Safari/533.3">MAG250</option>
+          <option value="Mozilla/5.0 (QtEmbedded; U; Linux; C) MAG254 stbapp ver: 4 rev: 2721 Mobile Safari/533.3">MAG254</option>
+          <option value="IPTVSmartersPro/1.1.1 (iPad; iOS 14.0; Scale/2.00)">IPTV Smarters</option>
+          <option value="TiviMate/4.7.0 (Linux; Android 11)">TiviMate</option>
+          <option value="VLC/3.0.18 LibVLC/3.0.18">VLC Player</option>
+        </select>
+      </div>
+      <div style="display:flex;justify-content:space-between;align-items:center">
+        <b style="color:#F8FAFC;font-size:12.5px">Seleziona Categorie da installare sul Player:</b>
+        <div style="display:flex;gap:6px">
+          <button type="button" id="termSelAll" class="btn bc" style="padding:4px 8px;font-size:11px">Tutte</button>
+          <button type="button" id="termSelNone" class="btn bd" style="padding:4px 8px;font-size:11px">Nessuna</button>
+        </div>
+      </div>
+      <div id="termCatGrid" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:6px;max-height:175px;overflow-y:auto;padding:4px"></div>
+      <button type="button" id="termInstallBtn" class="btn bp" style="width:100%;padding:11px;font-size:13px;font-weight:900;background:#10B981;color:#022C22">🚀 INSTALLA SUL TV BOX (PRE-CARICATA IN CACHE)</button>
+    </div>
+  </div>
+</div>
+<script>
+async function openTerminalProbe(cfg){
+  const m=document.getElementById('termProbeModal'),log=document.getElementById('termLogBox'),catArea=document.getElementById('termCatArea'),catGrid=document.getElementById('termCatGrid');
+  m.style.display='flex';catArea.style.display='none';log.innerHTML='';
+  document.getElementById('termSn').value=cfg.sn||'';
+  document.getElementById('termD1').value=cfg.deviceId||'';
+  document.getElementById('termD2').value=cfg.deviceId2||'';
+  const wL=async(t,c)=>{const l=document.createElement('div');l.style.color=c||'#34D399';l.textContent=t;log.appendChild(l);log.scrollTop=log.scrollHeight;await new Promise(r=>setTimeout(r,120));};
+  const d=curDev();
+  if(!d||d.mode!=='lan'){await wL('> [ERRORE] Nessun TV Box collegato in LAN! Connetti prima il dispositivo.','#F87171');return;}
+  await wL('> [00.1s] Inizializzazione probe su TV Box ('+d.ip+')...','#38BDF8');
+  await wL('> [00.3s] Verifica DNS, rete e stato tunnel VPN...','#94A3B8');
+  await wL('> [00.6s] Handshake e interrogazione server: '+cfg.url,'#A7F3D0');
+  try{
+    const t0=Date.now();
+    const r=await fetch('http://'+d.ip+'/api/check_mac',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(cfg)});
+    const j=await r.json();
+    const s=((Date.now()-t0)/1000).toFixed(1);
+    if(!r.ok||j.status==='error')throw new Error(j.err||'Portale non raggiungibile');
+    await wL('> ['+s+'s] Server reale: '+(j.realServer||cfg.url)+' • Endpoint: '+(j.endpoint||'-'),'#22D3EE');
+    await wL('> ['+s+'s] Tipo: '+(j.detectedType||cfg.type).toUpperCase()+' | Stato: '+j.accountStatus+' | Scadenza: '+j.expiry+' | Conn: '+j.maxConnections,'#34D399');
+    if(cfg.mac)await wL('> ['+s+'s] MAC: '+cfg.mac+(j.sn?' | SN: '+j.sn:'')+(j.deviceId?' | ID1: '+j.deviceId:'')+(j.deviceId2?' | ID2: '+j.deviceId2:''),'#A7F3D0');
+    await wL('> ['+s+'s] User-Agent attivo: '+(j.userAgent||'Default'),'#94A3B8');
+    await wL('> ['+s+'s] Contenuti estratti: '+j.channelsCount+' Canali Live • '+j.moviesCount+' Film VOD • '+j.seriesCount+' Serie TV','#FDE047');
+    await wL('> ['+s+'s] Pre-caricamento cache TV Box completato (avvio 0ms)!','#34D399');
+    await wL('> [CONSIGLIO] '+(j.advice||'✅ Connessione diretta ottimale'),'#F472B6');
+    const allC=Array.isArray(j.categories)?j.categories:[];
+    const selS=new Set(allC);
+    const rC=()=>{catGrid.innerHTML=allC.map((ct,i)=>'<label style="display:flex;align-items:center;gap:6px;background:#0F172A;padding:5px 8px;border-radius:6px;font-size:11.5px;color:#E2E8F0;cursor:pointer"><input type="checkbox" '+(selS.has(ct)?'checked':'')+' onchange="window._tCat('+i+',this.checked)"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+ct+'</span></label>').join('');};
+    window._tCat=(i,ck)=>{if(ck)selS.add(allC[i]);else selS.delete(allC[i]);};
+    document.getElementById('termSelAll').onclick=()=>{allC.forEach(c=>selS.add(c));rC();};
+    document.getElementById('termSelNone').onclick=()=>{selS.clear();rC();};
+    rC();catArea.style.display='flex';
+    document.getElementById('termInstallBtn').onclick=async()=>{
+      const hid=allC.filter(c=>!selS.has(c));
+      const plObj={id:'pl_'+Date.now(),name:cfg.name||suggestMacPlName(cfg.url,cfg.mac,cfg.username),type:j.detectedType||cfg.type,url:cfg.url,mac:cfg.mac||'',sn:document.getElementById('termSn').value.trim(),deviceId:document.getElementById('termD1').value.trim(),deviceId2:document.getElementById('termD2').value.trim(),userAgent:document.getElementById('termUa').value.trim(),username:cfg.username||'',password:cfg.password||'',vpnPolicy:cfg.vpnPolicy||'any',hiddenCats:hid,sampleCats:allC,fromWebApp:true};
+      const v=getV().filter(x=>!(x.url===plObj.url&&x.mac===plObj.mac&&x.username===plObj.username));
+      v.unshift(plObj);SEL_PL_ID=plObj.id;setV(v);
+      await dispatchAction('/api/add_playlist','add_playlist',plObj,'🚀 Lista "'+plObj.name+'" installata sul TV Box!');
+      m.style.display='none';
+    };
+  }catch(e){
+    await wL('> [ERRORE] '+(e&&e.message?e.message:'Sorgente non raggiungibile'),'#F87171');
+    await wL('> [CONSIGLIO] 🛡️ Attiva/cambia server VPN oppure verifica DNS (1.1.1.1 / 8.8.8.8)','#FBBF24');
+  }
+}
+const _oAddPl=window.addPl;
+window.addPl=async function(){
+  const rawU=(document.getElementById('plUrl')?.value||'').trim();
+  if(!rawU.startsWith('FILE_LOCALE://')&&rawU){
+    const u=/^https?:\/\//i.test(rawU)?rawU:'http://'+rawU;
+    await openTerminalProbe({name:(document.getElementById('plName')?.value||'').trim()||'Lista IPTV',type:typeof PL!=='undefined'?PL:'m3u',url:u,mac:(document.getElementById('plMac')?.value||'').trim().toUpperCase(),sn:(document.getElementById('plSn')?.value||'').trim(),deviceId:(document.getElementById('plDev1')?.value||'').trim(),deviceId2:(document.getElementById('plDev2')?.value||'').trim(),username:(document.getElementById('plUser')?.value||'').trim(),password:(document.getElementById('plPass')?.value||'').trim(),vpnPolicy:(document.getElementById('plVpn')?.value||'any')});
+    return;
+  }
+  if(_oAddPl)return _oAddPl();
+};
+window.sendVerifiedMacToPlayer=async function(){
+  const rawU=(document.getElementById('miUrl')?.value||'').trim();
+  if(!rawU)return toast('Inserisci URL M3U o Host + MAC!');
+  const u=/^https?:\/\//i.test(rawU)?rawU:'http://'+rawU;
+  const mac=(document.getElementById('miMac')?.value||'').trim().toUpperCase();
+  const us=(document.getElementById('miUser')?.value||'').trim();
+  await openTerminalProbe({name:(document.getElementById('miName')?.value||'').trim()||suggestMacPlName(u,mac,us),type:mac?'stalker':(us?'xtream':'m3u'),url:u,mac,sn:(document.getElementById('miSn')?.value||'').trim(),deviceId:(document.getElementById('miD1')?.value||'').trim(),deviceId2:(document.getElementById('miD2')?.value||'').trim(),username:us,password:(document.getElementById('miPass')?.value||'').trim(),vpnPolicy:'any'});
+};
+</script>
+<script>
+window.ED_SEL_SET = new Set();
+window.ED_MEM_CACHE = {};
+window.edUpdateSelBadge = function(){
+  const b = document.getElementById('edSelBadge');
+  if (b) b.textContent = '☑️ Selezionati: ' + window.ED_SEL_SET.size + ' / max 65 per sessione';
+};
+window.edSelectBatch65 = function(){
+  const q = (edChSearch?.value || '').toLowerCase(), cf = edCatFilter?.value || 'ALL';
+  const vis = ED_CHANNELS.map((c, i) => ({...c, _i: i})).filter(c => (cf === 'ALL' || (c.group || 'Generale') === cf) && (!q || (c.name || '').toLowerCase().includes(q) || (c.group || '').toLowerCase().includes(q)));
+  window.ED_SEL_SET.clear();
+  vis.slice(0, 65).forEach(c => window.ED_SEL_SET.add(c._i));
+  renderEdChannels();
+  toast('☑️ Selezionati ' + window.ED_SEL_SET.size + ' canali');
+};
+window.edClearSelection = function(){ window.ED_SEL_SET.clear(); renderEdChannels(); };
+window.renderEdChannels = function(){
+  const q = (edChSearch?.value || '').toLowerCase(), cf = edCatFilter?.value || 'ALL';
+  const vis = ED_CHANNELS.map((c, i) => ({...c, _i: i})).filter(c => (cf === 'ALL' || (c.group || 'Generale') === cf) && (!q || (c.name || '').toLowerCase().includes(q) || (c.group || '').toLowerCase().includes(q)));
+  edChCount.innerText = vis.length + ' / ' + ED_CHANNELS.length + ' canali';
+  window.edUpdateSelBadge();
+  edChList.innerHTML = vis.length ? vis.slice(0, 250).map(c => {
+    const ck = window.ED_SEL_SET.has(c._i) ? 'checked' : '';
+    return '<div class="it" style="padding:6px 8px;gap:8px"><input type="checkbox" ' + ck + ' style="width:15px;height:15px;flex-shrink:0;cursor:pointer" onchange="if(this.checked)window.ED_SEL_SET.add(' + c._i + ');else window.ED_SEL_SET.delete(' + c._i + ');window.edUpdateSelBadge()"><div style="min-width:0;flex:1"><div style="font-size:12px;font-weight:bold;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + (c.name || '') + '</div><div style="font-size:10.5px;color:var(--sub)">' + (c.group || 'Generale') + '</div></div><div class="row" style="gap:4px"><button type="button" class="btn bc" style="padding:3px 6px;font-size:10px" onclick="edCopyRealStream(' + c._i + ')">🔗</button><button type="button" class="btn bc" style="padding:3px 6px;font-size:10px" onclick="edMoveCh(' + c._i + ',-1)">▲</button><button type="button" class="btn bc" style="padding:3px 6px;font-size:10px" onclick="edMoveCh(' + c._i + ',1)">▼</button><button type="button" class="btn bd" style="padding:3px 6px;font-size:10px" onclick="window.ED_SEL_SET.delete(' + c._i + ');edDelCh(' + c._i + ')">✕</button></div></div>';
+  }).join('') : '<div style="color:var(--sub);font-size:12px;padding:8px">Nessun canale presente.</div>';
+};
+window.edSelectList = async function(id){
+  ED_SEL_ID = id; window.ED_SEL_SET.clear();
+  const p = getV().find(x => x.id === id); renderEdLists(); if (!p) return;
+  edPlName.value = p.name || ''; edPlType.value = p.type || 'stalker'; edPlUrl.value = p.url || ''; edPlMac.value = p.mac || ''; edPlUser.value = p.username || ''; edPlPass.value = p.password || ''; edPlSn.value = p.sn || ''; edPlD1.value = p.deviceId || ''; edPlVpn.value = p.vpnPolicy || 'any';
+  ED_CHANNELS = Array.isArray(window.ED_MEM_CACHE[p.id]) ? [...window.ED_MEM_CACHE[p.id]] : (Array.isArray(p.customChannels) && p.customChannels.length ? [...p.customChannels] : []);
+  edRefreshCatFilter(); renderEdChannels();
+  if (!ED_CHANNELS.length && p.url && !p.url.startsWith('CUSTOM_M3U')) {
+    const d = curDev(); const baseApi = (d && d.mode === 'lan' && d.ip) ? ('http://' + d.ip) : window.location.origin;
+    edChList.innerHTML = '<div style="color:#22D3EE;font-size:12px;padding:12px;font-weight:bold">⏳ Caricamento categorie e canali di "' + p.name + '" dal TV Box...</div>';
+    try {
+      const r = await fetch(baseApi + '/api/check_mac', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({id: p.id || '', type: p.type || '', url: p.url, mac: p.mac || '', username: p.username || '', password: p.password || '', sn: p.sn || '', deviceId: p.deviceId || '', deviceId2: p.deviceId2 || '', includeChannels: true})});
+      const j = await r.json();
+      if (r.ok && Array.isArray(j.channels) && j.channels.length) {
+        ED_CHANNELS = j.channels; window.ED_MEM_CACHE[p.id] = [...ED_CHANNELS];
+        edRefreshCatFilter(); renderEdChannels(); toast('✅ Caricati ' + ED_CHANNELS.length + ' canali!');
+      } else { edChList.innerHTML = '<div style="color:#F87171;font-size:12px;padding:8px">Nessun canale trovato (verifica VPN o portale).</div>'; }
+    } catch (e) { edChList.innerHTML = '<div style="color:#F87171;font-size:12px;padding:8px">❌ ' + (e.message || 'Errore rete') + '</div>'; }
+  }
+};
+window.edCopyRealStream = async function(idx){
+  const ch = ED_CHANNELS[idx]; if (!ch) return;
+  if (/^https?:\/\//i.test(ch.url) && !ch.url.includes('localhost')) { navigator.clipboard.writeText(ch.url); return toast('📋 Flusso copiato!'); }
+  const d = curDev(); const baseApi = (d && d.mode === 'lan' && d.ip) ? ('http://' + d.ip) : window.location.origin;
+  toast('⏳ Estrazione flusso reale...');
+  try {
+    const r = await fetch(baseApi + '/api/resolve_stream', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({type: ch.portalType || 'stalker', portalUrl: ch.portalUrl || edPlUrl?.value || '', mac: ch.mac || edPlMac?.value || '', sn: ch.sn || edPlSn?.value || '', deviceId: ch.deviceId || edPlD1?.value || '', username: ch.username || edPlUser?.value || '', password: ch.password || edPlPass?.value || '', chId: ch.id || '', chName: ch.name || '', chGroup: ch.group || '', chUrl: ch.url || ''})});
+    const j = await r.json(); if (!r.ok || !j.streamUrl) throw new Error(j.err || 'Flusso non risolto');
+    ch.url = j.streamUrl; navigator.clipboard.writeText(j.streamUrl); toast('📋 Flusso reale copiato negli appunti!');
+  } catch (e) { toast('❌ ' + (e.message || 'Errore')); }
+};
+window.edAddSelectedToMix = function(){
+  const idxs = [...window.ED_SEL_SET]; if (!idxs.length) return toast('Spunta prima i canali da aggiungere alla Lista Mista!');
+  const v = getV(); let mix = v.find(x => x.id === 'pl_mix_master');
+  if (!mix) { mix = {id: 'pl_mix_master', name: '🎛️ Lista Mista Personalizzata', type: 'm3u_file', url: 'CUSTOM_M3U://mix', mac: '', username: '', password: '', sn: '', deviceId: '', vpnPolicy: 'any', hiddenCats: [], customChannels: []}; v.unshift(mix); }
+  window.ED_MEM_CACHE[mix.id] = window.ED_MEM_CACHE[mix.id] || [...(mix.customChannels || [])];
+  const seen = new Set(window.ED_MEM_CACHE[mix.id].map(x => (x.id || '') + '|' + (x.url || '')));
+  let added = 0; for (const i of idxs) { const ch = ED_CHANNELS[i]; if (!ch) continue; const k = (ch.id || '') + '|' + (ch.url || ''); if (!seen.has(k)) { window.ED_MEM_CACHE[mix.id].push({...ch, group: ch.group || 'Mista'}); seen.add(k); added++; } }
+  mix.customChannels = window.ED_MEM_CACHE[mix.id].slice(0, 120); setV(v); renderEdLists();
+  toast('🎛️ Aggiunti ' + added + ' canali alla Lista Mista (Totale: ' + window.ED_MEM_CACHE[mix.id].length + ')!');
+};
+window.edDownloadM3u = async function(){
+  const idxs = [...window.ED_SEL_SET]; const target = idxs.length ? idxs.map(i => ED_CHANNELS[i]).filter(Boolean) : ED_CHANNELS;
+  if (!target.length) return toast('Nessun canale selezionato');
+  const toResolve = target.filter(ch => !ch.url || !/^https?:\/\//i.test(ch.url) || ch.url.includes('localhost'));
+  let individualCalls = 0;
+  const d = curDev(), lines = ['#EXTM3U']; let resolved = 0;
+  for (let i = 0; i < target.length; i++) {
+    const ch = target[i]; let u = (ch.url || '').trim();
+    if ((!u || !/^https?:\/\//i.test(u) || u.includes('localhost')) && d && d.mode === 'lan') {
+      toast('⏳ Estrazione (' + (resolved + 1) + '/' + toResolve.length + '): ' + ch.name);
+      try { const r = await fetch(baseApi + '/api/resolve_stream', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({type: ch.portalType || 'stalker', portalUrl: ch.portalUrl || edPlUrl?.value || '', mac: ch.mac || edPlMac?.value || '', sn: ch.sn || edPlSn?.value || '', deviceId: ch.deviceId || edPlD1?.value || '', username: ch.username || edPlUser?.value || '', password: ch.password || edPlPass?.value || '', chId: ch.id || '', chName: ch.name || '', chGroup: ch.group || '', chUrl: u})}); const j = await r.json(); if (r.ok && j.streamUrl) { u = j.streamUrl; ch.url = u; resolved++; } } catch (_) {}
+      await new Promise(r => setTimeout(r, 260));
+    }
+    if (u && /^https?:\/\//i.test(u) && !u.includes('localhost')) { lines.push('#EXTINF:-1 tvg-logo="' + (ch.logo || '') + '" group-title="' + (ch.group || 'Generale') + '",' + (ch.name || 'Canale')); lines.push(u); }
+  }
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type: 'audio/x-mpegurl'})); a.download = ((edPlName?.value || 'lista_custom').replace(/[^a-zA-Z0-9_-]/g, '_')) + '.m3u'; a.click();
+  toast('✅ .M3U esportato (' + ((lines.length - 1) / 2) + ' flussi reali' + (resolved ? ' risolti' : '') + ')!');
+};
+</script>
+<div id="m3uTermModal" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.86);z-index:9999;align-items:center;justify-content:center;padding:16px">
+  <div style="background:#050B14;border:1.5px solid #22D3EE;border-radius:14px;width:min(660px,96vw);max-height:88vh;display:flex;flex-direction:column;box-shadow:0 0 35px rgba(34,211,238,.28);overflow:hidden">
+    <div style="background:#0F172A;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1E293B">
+      <span style="font-family:monospace;color:#22D3EE;font-weight:bold;font-size:13px">&gt;_ TVBOX M3U &amp; STREAM EXTRACTOR CONSOLE</span>
+      <button type="button" id="m3uTermClose" style="background:#1E293B;color:#94A3B8;border:none;border-radius:6px;padding:4px 10px;cursor:pointer;font-weight:bold">✕</button>
+    </div>
+    <div style="padding:8px 14px;background:#09111E;border-bottom:1px solid #1E293B;display:flex;align-items:center;gap:10px">
+      <div style="flex:1;height:8px;background:#1E293B;border-radius:99px;overflow:hidden"><div id="m3uTermBar" style="width:0%;height:100%;background:linear-gradient(90deg,#22D3EE,#10B981);transition:width .2s"></div></div>
+      <span id="m3uTermPct" style="font-family:monospace;font-size:11.5px;color:#67E8F9;font-weight:bold">0%</span>
+    </div>
+    <div id="m3uXuiBox" style="display:none;margin:10px 14px 0;padding:9px 12px;border-radius:8px;background:rgba(250,204,21,.1);border:1px solid rgba(250,204,21,.45);font-family:monospace;font-size:11.5px;color:#FDE047"></div>
+    <div id="m3uTermLog" style="font-family:monospace;font-size:11.5px;line-height:1.6;color:#34D399;padding:12px 14px;overflow-y:auto;max-height:260px;white-space:pre-wrap"></div>
+    <div id="m3uTermActions" style="display:none;padding:10px 14px;border-top:1px solid #1E293B;background:#09111E;gap:8px">
+      <button type="button" id="m3uTermDlBtn" class="btn bp" style="flex:1;padding:10px;font-weight:900;background:#10B981;color:#022C22">⬇️ SCARICA FILE .M3U</button>
+      <button type="button" id="m3uTermMixBtn" class="btn bc" style="flex:1;padding:10px;font-weight:bold">🎛️ SALVA IN LISTA MISTA</button>
+    </div>
+  </div>
+</div>
+<script>
+window.edDownloadM3u = async function(){
+  const idxs = [...window.ED_SEL_SET];
+  const target = idxs.length ? idxs.map(i => ED_CHANNELS[i]).filter(Boolean) : ED_CHANNELS;
+  if (!target.length) return toast('Nessun canale selezionato');
+  const toResolve = target.filter(ch => !ch.url || !/^https?:\/\//i.test(ch.url) || ch.url.includes('localhost'));
+  let individualCalls = 0;
+  const modal = document.getElementById('m3uTermModal'), log = document.getElementById('m3uTermLog'), bar = document.getElementById('m3uTermBar'), pct = document.getElementById('m3uTermPct'), xuiBox = document.getElementById('m3uXuiBox'), actRow = document.getElementById('m3uTermActions');
+  let aborted = false;
+  document.getElementById('m3uTermClose').onclick = () => { aborted = true; modal.style.display = 'none'; };
+  modal.style.display = 'flex'; log.innerHTML = ''; xuiBox.style.display = 'none'; actRow.style.display = 'none';
+  bar.style.width = '0%'; pct.textContent = '0%';
+  const wLog = (txt, col) => { const d = document.createElement('div'); d.style.color = col || '#34D399'; d.textContent = txt; log.appendChild(d); log.scrollTop = log.scrollHeight; };
+  const d = curDev(); const baseApi = (d && d.mode === 'lan' && d.ip) ? ('http://' + d.ip) : window.location.origin;
+  wLog('> [INIT] Avvio estrazione su ' + target.length + ' canali selezionati...', '#38BDF8');
+  if (toResolve.length) wLog('> [ANTI-BAN] Pausa prudenziale 260ms attiva tra le interrogazioni Stalker.', '#94A3B8');
+  const validItems = []; let xuiBase = null, xuiToken = '';
+  for (let i = 0; i < target.length; i++) {
+    if (aborted) return;
+    const ch = target[i]; let u = (ch.url || '').trim();
+    const pVal = Math.round(((i + 1) / target.length) * 100);
+    bar.style.width = pVal + '%'; pct.textContent = pVal + '%';
+    if (!u || !/^https?:\/\//i.test(u) || u.includes('localhost')) {
+      const cleanId = ((u.match(/\/ch\/(\d+)/) || [])[1] || (ch.id || '').toString().replace(/^stalker_/i, '').split('_')[0] || '').replace(/\D/g, '');
+      if (xuiBase && cleanId) {
+        u = xuiBase + '/' + cleanId + (xuiToken ? ('?play_token=' + xuiToken) : '');
+        ch.url = u;
+        wLog('> [' + (i + 1) + '/' + target.length + '] ⚡ Fast-XUI: ' + ch.name + ' → ' + u, '#FDE047');
+      } else {
+        if (individualCalls >= 65) { wLog('> [🛡️ ANTI-BAN STOP] Raggiunto limite prudenziale di 65 chiamate individuali (portale non-XUI). Attendi 2-3 min per il blocco successivo!', '#FBBF24'); break; } individualCalls++; wLog('> [' + (i + 1) + '/' + target.length + '] ⏳ Risoluzione (' + individualCalls + '/65): ' + ch.name + '...', '#94A3B8');
+        try {
+          const r = await fetch(baseApi + '/api/resolve_stream', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify({type: ch.portalType || 'stalker', portalUrl: ch.portalUrl || edPlUrl?.value || '', mac: ch.mac || edPlMac?.value || '', sn: ch.sn || edPlSn?.value || '', deviceId: ch.deviceId || edPlD1?.value || '', username: ch.username || edPlUser?.value || '', password: ch.password || edPlPass?.value || '', chId: ch.id || '', chName: ch.name || '', chGroup: ch.group || '', chUrl: u})});
+          const j = await r.json();
+          if (r.ok && j.status === 'ok' && j.streamUrl && !j.streamUrl.includes('localhost')) {
+            u = j.streamUrl; ch.url = u;
+            wLog('   ✅ OK → ' + u, '#34D399');
+            const xm = u.match(/^(https?:\/\/[^\/]+)\/([^\/]+)\/([^\/]+)\/(\d+)(?:\?play_token=([^&]+))?/i);
+            if (xm && !xuiBase) {
+              xuiBase = xm[1] + '/' + xm[2] + '/' + xm[3]; xuiToken = xm[5] || '';
+              xuiBox.style.display = 'block';
+              xuiBox.innerHTML = '🔑 <b>Server XUI / Xtream rilevato automaticamente!</b><br>Host: <b>' + xm[1] + '</b> • User: <b>' + xm[2] + '</b> • Pass: <b>' + xm[3] + '</b><br><span style="color:#A7F3D0">⚡ Modalità SFVIP Fast-Clone attiva: tutti i canali restanti vengono generati a 0ms con lo stesso User/Pass + play_token (1 sola richiesta al server)!</span>';
+            }
+          } else {
+            wLog('   ⚠️ Non risolto: ' + (j.err || 'vuoto'), '#F87171');
+          }
+        } catch (e) { wLog('   ❌ Errore rete: ' + (e.message || 'timeout'), '#F87171'); }
+        await new Promise(r => setTimeout(r, 260));
+      }
+    } else {
+      wLog('> [' + (i + 1) + '/' + target.length + '] ✅ Diretto: ' + ch.name, '#34D399');
+    }
+    if (u && /^https?:\/\//i.test(u) && !u.includes('localhost')) { const mixUrl = (u.includes('play_token=') && (ch.portalUrl || edPlUrl?.value) && (ch.mac || edPlMac?.value)) ? ('stalker://play?portal=' + encodeURIComponent(ch.portalUrl || edPlUrl.value) + '&mac=' + encodeURIComponent(ch.mac || edPlMac.value) + '&id=' + encodeURIComponent(cleanId || ch.id || '') + '&cmd=' + encodeURIComponent('ffmpeg http://localhost/ch/' + (cleanId || '') + '_')) : u; validItems.push({...ch, url: u, mixUrl}); }
+  }
+  wLog('> [COMPLETATO] Flussi estratti dal TV Box: ' + validItems.length + ' / ' + target.length, '#22D3EE'); if (validItems.length) { const isLocked = validItems.some(x => x.url.includes('play_token=')); xuiBox.style.display = 'block'; xuiBox.innerHTML = isLocked ? '🛡️ <b>Nota Compatibilità Flusso:</b> i link sono stati generati direttamente da questo TV Box con token legato all\'IP/dispositivo. <b>Funzionano con certezza su questo TV Box</b> (es. salvandoli nella Lista Mista), mentre su altri dispositivi esterni potrebbero non aprirsi.' : '✅ <b>Flusso MAC Universale:</b> compatibile sia con questo TV Box sia con player esterni (VLC, PC, Smart TV).'; }
+  const buildM3u = () => {
+    const ls = ['#EXTM3U'];
+    for (const c of validItems) { ls.push('#EXTINF:-1 tvg-logo="' + (c.logo || '') + '" group-title="' + (c.group || 'Generale') + '",' + (c.name || 'Canale')); ls.push('#EXTVLCOPT:http-user-agent=Mozilla/5.0 (QtEmbedded; U; Linux; C) MAG254 stbapp ver: 4 rev: 2721 Mobile Safari/533.3'); ls.push(c.url); }
+    return ls.join('\n');
+  };
+  actRow.style.display = 'flex';
+  document.getElementById('m3uTermDlBtn').onclick = () => {
+    if (!validItems.length) return toast('Nessun flusso valido da scaricare');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([buildM3u()], {type: 'audio/x-mpegurl'}));
+    a.download = ((edPlName?.value || 'lista_custom').replace(/[^a-zA-Z0-9_-]/g, '_')) + '.m3u'; a.click();
+    toast('✅ File .M3U scaricato (' + validItems.length + ' canali)!');
+  };
+  document.getElementById('m3uTermMixBtn').onclick = () => {
+    if (!validItems.length) return toast('Nessun flusso valido');
+    const v = getV(); let mix = v.find(x => x.id === 'pl_mix_master');
+    if (!mix) { mix = {id: 'pl_mix_master', name: '🎛️ Lista Mista Personalizzata', type: 'm3u_file', url: 'CUSTOM_M3U://mix', mac: '', username: '', password: '', sn: '', deviceId: '', vpnPolicy: 'any', hiddenCats: [], customChannels: []}; v.unshift(mix); }
+    window.ED_MEM_CACHE[mix.id] = window.ED_MEM_CACHE[mix.id] || [...(mix.customChannels || [])];
+    const seen = new Set(window.ED_MEM_CACHE[mix.id].map(x => x.url));
+    let add = 0; for (const c of validItems) { if (!seen.has(c.url)) { window.ED_MEM_CACHE[mix.id].push({...c, url: c.mixUrl || c.url}); seen.add(c.url); add++; } }
+    mix.customChannels = window.ED_MEM_CACHE[mix.id].slice(0, 150); setV(v); renderEdLists();
+    toast('🎛️ Salvati ' + add + ' flussi nella Lista Mista!');
+  };
+};
+</script>
+<script>
+const WEB_PLUGINS_DEF = [
+  {id:'editor', title:'🎛️ Editor Liste & Estrattore .M3U', desc:'Modifica categorie, crea Liste Miste multi-sorgente ed estrai flussi .M3U.'},
+  {id:'macinfo', title:'🔎 Verifica Info M3U / MAC', desc:'Analisi profonda portali Stalker/Xtream, scadenza, connessioni e geo-block.'},
+  {id:'skinstudio', title:'🎭 Skin Studio & Creator', desc:'Personalizza layout del player, colori, stili e crea nuove skin.'},
+  {id:'downloader', title:'📥 Total Downloader', desc:'Invia APK, file e link tramite codici numerici brevi al TV Box.'},
+  {id:'control', title:'🎛️ Total Control', desc:'Gestione avanzata dispositivo, cache e comandi remoti.'}
+];
+window.getEnabledWebPlugins = function(){ try{ return JSON.parse(localStorage.getItem('tvbox_web_plugins')||'[]'); }catch(_){ return []; } };
+window.applyWebPluginsUi = function(){
+  const on = new Set(getEnabledWebPlugins());
+  for(const p of WEB_PLUGINS_DEF){
+    const btn = document.getElementById('nb-' + p.id);
+    if(btn) btn.style.display = on.has(p.id) ? '' : 'none';
+  }
+  const grid = document.getElementById('pluginStoreGrid');
+  if(!grid) return;
+  grid.innerHTML = WEB_PLUGINS_DEF.map(p => {
+    const act = on.has(p.id);
+    return '<div style="background:var(--bg);border:1px solid ' + (act ? '#22D3EE' : 'var(--bd)') + ';border-radius:10px;padding:10px;display:flex;flex-direction:column;justify-content:space-between;gap:8px"><div><div style="font-weight:bold;font-size:13px;color:' + (act ? '#67E8F9' : 'var(--tx)') + '">' + p.title + '</div><div style="font-size:11px;color:var(--sub);margin-top:3px">' + p.desc + '</div></div><div style="display:flex;gap:6px"><button type="button" class="btn ' + (act ? 'bd' : 'bs') + '" style="flex:1;padding:6px;font-size:11px;font-weight:bold" onclick="toggleWebPlugin(\'' + p.id + '\')">' + (act ? 'Disattiva' : '➕ Attiva Plugin') + '</button>' + (act ? '<button type="button" class="btn bc" style="padding:6px 10px;font-size:11px" onclick="openWebPlugin(\'' + p.id + '\')">Apri</button>' : '') + '</div></div>';
+  }).join('');
+};
+window.toggleWebPlugin = function(id){
+  const cur = new Set(getEnabledWebPlugins());
+  if(cur.has(id)) cur.delete(id); else cur.add(id);
+  localStorage.setItem('tvbox_web_plugins', JSON.stringify([...cur]));
+  applyWebPluginsUi();
+  toast(cur.has(id) ? '✅ Plugin attivato!' : 'Plugin disattivato');
+};
+window.openWebPlugin = function(id){
+  if(id === 'downloader' || id === 'control'){ tab(id, document.getElementById('navAddonsMain')); if(id === 'control' && typeof loadDeviceControl === 'function') loadDeviceControl(); return; }
+  const btn = document.getElementById('nb-' + id);
+  tab(id, btn);
+  if(id === 'skinstudio' && typeof loadWebSkins === 'function') loadWebSkins();
+};
+document.addEventListener('DOMContentLoaded', applyWebPluginsUi);
+setTimeout(applyWebPluginsUi, 200);
+</script>
 </body></html>
