@@ -1,6 +1,6 @@
 <!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TvBox Total Free Store</title>
 <style>body{margin:0;font-family:system-ui,sans-serif;background:#060B19;color:#F8FAFC;padding:18px}.wrap{max-width:1180px;margin:0 auto}.top{background:linear-gradient(135deg,#0F172A,#1E1B4B);border:1.5px solid #22D3EE;border-radius:16px;padding:18px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}.howto{margin-top:12px;background:#091326;border:1px solid #22D3EE;border-radius:12px;padding:12px 16px;font-size:12.5px;line-height:1.5;color:#CBD5E1}.cats{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;padding:10px;background:#0B1326;border-radius:12px}.pill{background:#0F172A;border:1px solid #334155;color:#CBD5E1;padding:6px 11px;border-radius:99px;font-size:12px;font-weight:700;cursor:pointer}.pill.act{background:linear-gradient(90deg,#22D3EE,#10B981);color:#042F2E;border-color:#22D3EE}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:14px}.card{background:#0F172A;border:1px solid #1E293B;border-radius:14px;padding:15px;display:flex;flex-direction:column;justify-content:space-between;gap:10px}.b1{background:#070D1D;border-left:3px solid #22D3EE;padding:9px;border-radius:6px;font-size:12.5px;color:#CBD5E1;line-height:1.45}.dev{margin-top:24px;background:#09111E;border:1.5px solid #A78BFA;border-radius:14px;padding:16px}.btn{border:none;border-radius:8px;padding:9px 11px;font-weight:800;font-size:12px;cursor:pointer;text-decoration:none;text-align:center}.bp{background:linear-gradient(90deg,#22D3EE,#10B981);color:#042F2E}.br{background:#050B14;color:#22D3EE;border:1px solid #22D3EE;font-family:monospace}.bc{background:#1E293B;color:#E2E8F0;border:1px solid #334155}input{background:#060B19;border:1px solid #334155;color:#F8FAFC;padding:8px 11px;border-radius:8px}pre{background:#040812;padding:10px;border-radius:8px;overflow-x:auto;font-size:11.5px;color:#E9D5FF}#termModal{display:none;position:fixed;inset:0;background:rgba(2,6,23,.88);z-index:9999;align-items:center;justify-content:center;padding:16px}.tBox{background:#050B14;border:1.5px solid #22D3EE;border-radius:14px;max-width:680px;width:100%;max-height:88vh;display:flex;flex-direction:column;box-shadow:0 0 35px rgba(34,211,238,.28);overflow:hidden}.tLog{padding:14px 16px;overflow-y:auto;font-family:monospace;font-size:12px;line-height:1.65;color:#34D399;white-space:pre-wrap}</style></head>
-<body><div class="wrap"><div class="top"><div style="display:flex;align-items:center;gap:12px"><img src="img/logo_player.png" alt="TvBox" style="width:44px;height:44px;border-radius:11px;box-shadow:0 0 14px rgba(34,211,238,.35);object-fit:cover"><div><h1 style="margin:0;font-size:22px">🛒 Total Free Store — Addon &amp; Plugin (.ttp)</h1><div style="font-size:12.5px;color:#94A3B8">Ispeziona ogni plugin col Miniterminale Diagnostico prima di installarlo sul TV Box</div></div></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><div id="google_translate_element"></div><input id="boxIp" placeholder="IP TV Box (es. 192.168.1.86:8898)" style="width:220px"><a href="index.html" class="btn bc">🎛️ Web App</a></div></div>
+<body><div class="wrap"><div class="top"><div style="display:flex;align-items:center;gap:12px"><img src="img/logo_player.png" alt="TvBox" style="width:44px;height:44px;border-radius:11px;box-shadow:0 0 14px rgba(34,211,238,.35);object-fit:cover"><div><h1 style="margin:0;font-size:22px">🛒 Total Free Store — Addon &amp; Plugin (.ttp)</h1><div style="font-size:12.5px;color:#94A3B8">Ispeziona ogni plugin col Miniterminale Diagnostico prima di installarlo sul TV Box</div></div></div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><div id="langWrap" class="notranslate" style="position:relative;display:inline-block"><button type="button" id="langBtn" onclick="const m=document.getElementById('langMenu');m.style.display=m.style.display==='block'?'none':'block'" style="background:#0F172A;color:#F8FAFC;border:1.5px solid #22D3EE;border-radius:10px;padding:7px 11px;font-size:12.5px;font-weight:800;cursor:pointer">🌐 IT ▾</button><div id="langMenu" style="display:none;position:absolute;right:0;top:115%;background:#0B132B;border:1.5px solid #22D3EE;border-radius:10px;padding:4px;min-width:115px;z-index:9999;box-shadow:0 10px 25px rgba(0,0,0,.7)"><div onclick="setSiteLang('it','IT')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇮🇹 Italiano</div><div onclick="setSiteLang('en','EN')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇬🇧 English</div><div onclick="setSiteLang('es','ES')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇪🇸 Español</div><div onclick="setSiteLang('fr','FR')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇫🇷 Français</div><div onclick="setSiteLang('de','DE')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇩🇪 Deutsch</div><div onclick="setSiteLang('pt','PT')" style="padding:6px 10px;cursor:pointer;border-radius:6px;font-size:12.5px;font-weight:700">🇵🇹 Português</div></div></div><input id="boxIp" placeholder="IP TV Box (es. 192.168.1.86:8898)" style="width:220px"><a href="index.html" class="btn bc">🎛️ Web App</a></div></div>
 <div class="howto"><div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px"><b style="color:#67E8F9">📘 COME SI USA IN 3 PASSI:</b><input id="q" placeholder="🔍 Cerca plugin..." style="width:240px" oninput="draw()"></div>1) Inserisci in alto l'IP del TV Box • 2) Premi <b>&gt;_ Info &amp; Uso</b> per aprire il Miniterminale con consumi e guida completa • 3) Premi <b>🚀 Installa</b>.</div>
 <div id="cats" class="cats"></div><div id="msg" style="margin-top:10px;font-size:13px;color:#34D399;font-weight:bold"></div><div id="grid" class="grid"></div>
 <div class="dev" style="padding:20px">
@@ -150,7 +150,7 @@ const INLINE_CAT={
                         "name":  "Editor Liste \u0026 Estrattore .M3U",
                         "file":  "plugins/02_Editor_Liste_Estrattore_M3U.ttp",
                         "version":  "1.0.0",
-                        "category":  "â­ Essenziali IPTV",
+                        "category":  "⭐  Essenziali IPTV",
                         "webModule":  "editor",
                         "description":  "Crea Liste Miste unendo piÃ¹ portali (Stalker MAC + Xtream + M3U), modifica categorie ed estrai flussi .M3U.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn vero studio di montaggio per le tue liste IPTV, dotato di Terminale Estrattore in tempo reale.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai piÃ¹ liste (es. 2 portali MAC + 1 lista M3U) e vuoi unire i tuoi canali preferiti in un\u0027unica Lista Mista.\nâ€¢ Vuoi rinominare o eliminare intere categorie scomode ed esportare flussi reali in formato .M3U.\n\nâ›” NON SERVE SE:\nâ€¢ Usi una sola lista giÃ  ordinata e non vuoi mai modificarla.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri \u0027ðŸŽ›ï¸ Editor Liste \u0026 Canali\u0027, seleziona una lista e spunta i canali.\n3. Clicca \u0027Salva in Lista Mista\u0027 oppure \u0027Esporta .M3U\u0027."
@@ -159,7 +159,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/01_Canali_Italia_DTT.ttp",
                         "id":  "01_canali_italia_dtt",
-                        "category":  "ðŸ“º TV Live \u0026 News",
+                        "category":  "📺 TV Live \u0026 News",
                         "name":  "Canali Italia DTT",
                         "description":  "Canali nazionali italiani del Digitale Terrestre (Rai, Mediaset, La7, TV8, Nove) da flussi web ufficiali senza antenna.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccoglie i principali canali generalisti italiani trasmessi in streaming ufficiale dai rispettivi portali web, pronti da guardare sul TV Box senza cavo antenna.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai un TV Box in una stanza senza presa dell\u0027antenna TV.\nâ€¢ Vuoi avere i canali nazionali italiani sempre pronti anche senza alcuna lista IPTV esterna.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  una tua lista IPTV M3U/Stalker che include giÃ  tutti i canali Rai/Mediaset/DTT.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Sul TV Box apri Total Addon -\u003e Canali Italia DTT e premi OK sul canale.",
@@ -169,7 +169,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/02_Cineteca_Classici_Pubblico_Dominio.ttp",
                         "id":  "02_cineteca_classici_pubblico_dominio",
-                        "category":  "ðŸŽ¬ Cinema \u0026 VOD",
+                        "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca Classici Pubblico Dominio",
                         "description":  "Collezione di film storici e cult internazionali (Charlie Chaplin, His Girl Friday, The Fast and the Furious 1954) in pubblico dominio.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna rassegna di 12 lungometraggi classici del cinema mondiale (anni \u002730-\u002760) provenienti dagli archivi pubblici legali (Internet Archive), riproducibili on-demand.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami il cinema classico, i film di Charlie Chaplin o le pellicole storiche d\u0027archivio.\nâ€¢ Vuoi contenuti on-demand 100% legali e sempre online senza scadenze.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi esclusivamente film recenti o doppiati in italiano moderno.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cineteca Classici Pubblico Dominio. Puoi mettere in pausa e scorrere avanti/indietro.",
@@ -179,17 +179,17 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/02_Radio_Jukebox_Italia.ttp",
                         "id":  "02_radio_jukebox_italia",
-                        "category":  "ðŸ“» Radio \u0026 Musica",
+                        "category":  "📻 Radio \u0026 Musica",
                         "name":  "Radio Jukebox Italia",
                         "description":  "Le principali radio nazionali italiane (RTL 102.5, RDS, Radio Deejay, Radio 105, Virgin Radio, Rai Radio) in streaming continuo.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nTrasforma il tuo televisore o impianto home-theater in una radio digitale con le emittenti musicali e d\u0027informazione italiane piÃ¹ ascoltate.\n\nâœ… INSTALLALO SE:\nâ€¢ Ti piace tenere musica o radio accesa in salotto tramite la TV o la soundbar.\nâ€¢ Vuoi fare zapping rapido tra le radio italiane col telecomando.\n\nâ›” NON SERVE SE:\nâ€¢ Non ascolti mai la radio dal televisore.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Radio Jukebox Italia e seleziona l\u0027emittente.",
-                        "icon":  "ðŸ“»"
+                        "icon":  "📻 "
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/03_Documentari_Spazio_Natura_Archivio.ttp",
                         "id":  "03_documentari_spazio_natura_archivio",
-                        "category":  "ðŸŒ Documentari \u0026 Kids",
+                        "category":  "🌍  Documentari \u0026 Kids",
                         "name":  "Documentari Spazio Natura Archivio",
                         "description":  "12 filmati e documentari originali NASA (Apollo 11 16mm, esperimenti sulla Stazione Spaziale ISS, scienza e natura).",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nArchivio video tematico con 12 documentari scientifici e filmati storici originali della NASA (missione Apollo 11, vita a bordo della ISS, biologia e fisica).\n\nâœ… INSTALLALO SE:\nâ€¢ Sei appassionato di spazio, astronautica, scienza e divulgazione.\nâ€¢ Cerchi contenuti educativi affascinanti da guardare con i ragazzi.\n\nâ›” NON SERVE SE:\nâ€¢ Preferisci solo canali TV tradizionali in diretta.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Documentari Spazio \u0026 Natura.",
@@ -199,7 +199,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/03_News_Meteo_24H.ttp",
                         "id":  "03_news_meteo_24h",
-                        "category":  "ðŸ“º TV Live \u0026 News",
+                        "category":  "📺 TV Live \u0026 News",
                         "name":  "News Meteo 24H",
                         "description":  "Accesso immediato ai 3 canali all-news italiani 24/7: Rai News 24, TGCOM24 e Sky TG24 in diretta.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn pannello rapido con i tre principali telegiornali italiani in diretta continua 24 ore su 24 (Rai News 24, TGCOM24, Sky TG24).\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi aggiornarti sulle ultime notizie al mattino o durante il giorno con 1 click senza cercare tra centinaia di canali.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  i canali news nei tuoi Preferiti della lista IPTV principale.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e News \u0026 Meteo 24H.",
@@ -209,17 +209,17 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/04_Cineteca_TMDB_Cinema.ttp",
                         "id":  "04_cineteca_tmdb_cinema",
-                        "category":  "ðŸŽ¬ Cinema \u0026 VOD",
+                        "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca TMDB Cinema",
                         "description":  "Sblocca il catalogo interattivo Cineteca integrato con schede film, trame, locandine HD e ricerca titoli.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nAttiva nel player la vista Cineteca organizzata per locandine, generi, trame e valutazioni (stile Netflix/Prime), collegata ai contenuti VOD delle tue liste.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai liste Xtream/Stalker con tanti Film e Serie TV e vuoi sfogliarli per copertina e trama invece che in un semplice elenco testuale.\n\nâ›” NON SERVE SE:\nâ€¢ Guardi esclusivamente canali TV in diretta (Live TV) e non usi mai Film/Serie VOD.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Cineteca TMDB per sfogliare i film per locandina.",
-                        "icon":  "ðŸŽ¬"
+                        "icon":  "🎬 "
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/05_Total_Downloader.ttp",
                         "id":  "05_total_downloader",
-                        "category":  "â­ Essenziali IPTV",
+                        "category":  "⭐  Essenziali IPTV",
                         "name":  "Total Downloader",
                         "description":  "Scarica liste M3U, Wiseplay W3U, guide EPG e plugin sul TV Box digitando un codice numerico breve al posto di lunghi URL.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn gestore di download pensato per chi usa solo il telecomando del TV Box: inserisci un codice numerico breve (es. 1001) oppure un link corto (bit.ly, pastebin) e invii subito il contenuto al player.\n\nâœ… INSTALLALO SE:\nâ€¢ Non vuoi impazzire a scrivere indirizzi internet lunghissimi con la tastiera a schermo del telecomando.\nâ€¢ Vuoi installare rapidamente liste o plugin condivisi tramite codice breve.\n\nâ›” NON SERVE SE:\nâ€¢ Gestisci giÃ  tutto comodamente dal telefono/PC tramite la Web App.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Total Downloader, digita il codice numerico e premi Scarica.",
@@ -229,7 +229,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/10_Podcast_Audiolibri_RadioTalk.ttp",
                         "id":  "10_podcast_audiolibri_radiotalk",
-                        "category":  "ðŸ“» Radio \u0026 Musica",
+                        "category":  "📻 Radio \u0026 Musica",
                         "name":  "Podcast Audiolibri RadioTalk",
                         "description":  "7 emittenti italiane d\u0027informazione, economia, cultura e approfondimento (Radio 24, Rai Radio 1, Rai Radio 3, Radio Radicale).",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna selezione curata di 7 radio talk e canali culturali italiani dedicati a notizie, economia, dibattiti, scienza e letteratura.\n\nâœ… INSTALLALO SE:\nâ€¢ Ti piace ascoltare approfondimenti giornalistici (Radio 24, Radio 1), musica classica e programmi culturali (Radio 3) dalla TV.\n\nâ›” NON SERVE SE:\nâ€¢ Ascolti solo radio puramente musicali.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Podcast, Audiolibri \u0026 Radio Talk.",
@@ -239,17 +239,17 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/11_Webcam_Live_Italia_Mondo.ttp",
                         "id":  "11_webcam_live_italia_mondo",
-                        "category":  "ðŸ“¹ Webcam \u0026 Viaggi",
+                        "category":  "📹 Webcam \u0026 Viaggi",
                         "name":  "Webcam Live Italia Mondo",
                         "description":  "8 telecamere live HD 24/7: diretta dalla Stazione Spaziale ISS, Piazza di Spagna a Roma, Canal Grande a Venezia e Golfo di Napoli.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nCollega il tuo TV Box a 8 telecamere panoramiche dal vivo ad alta definizione, inclusa la vista della Terra in diretta dalla Stazione Spaziale Internazionale (NASA ISS) e le piazze piÃ¹ belle d\u0027Italia.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi controllare il meteo dal vivo a Roma, Venezia o Napoli o rilassarti guardando la Terra dallo spazio in HD.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi solo canali televisivi tradizionali.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Webcam Live Italia \u0026 Mondo.",
-                        "icon":  "ðŸ“¹"
+                        "icon":  "📹 "
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/12_Giochi_Arcade_e_Utility_TV.ttp",
                         "id":  "12_giochi_arcade_e_utility_tv",
-                        "category":  "ðŸŽ® Giochi \u0026 Lifestyle",
+                        "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Giochi Arcade e Utility TV",
                         "description":  "6 giochi classici giocabili direttamente sulla TV col telecomando (2048, Hextris, Scacchi vs Computer, Solitario Classico).",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna sala giochi leggera integrata nel player con 6 passatempi classici ottimizzati per essere controllati con le frecce D-Pad e il tasto OK del telecomando.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi fare una partita veloce a Scacchi, Solitario o 2048 sul grande schermo del salotto senza installare giochi pesanti sul TV Box.\n\nâ›” NON SERVE SE:\nâ€¢ Usi il TV Box esclusivamente per guardare video e TV.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Giochi Arcade \u0026 Utility TV e usa le frecce del telecomando.",
@@ -259,7 +259,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/13_Relax_Ambient_Camino_4K.ttp",
                         "id":  "13_relax_ambient_camino_4k",
-                        "category":  "ðŸŽ® Giochi \u0026 Lifestyle",
+                        "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Relax Ambient Camino 4K",
                         "description":  "6 scenari ambientali 4K e audio rilassante 24/7: Camino scoppiettante 4K, Pioggia nella foresta, Acquario corallino e Lofi Girl.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nTrasforma il televisore in un elemento d\u0027arredo rilassante con video lunghi in 4K (camino acceso, acquario marino, pioggia nel bosco) e musica Lofi 24/7 per studiare o riposare.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi creare atmosfera in salotto durante una cena, leggere o addormentarti con suoni naturali della pioggia.\n\nâ›” NON SERVE SE:\nâ€¢ Non usi mai video ambientali di sottofondo.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Relax Ambient \u0026 Camino 4K.",
@@ -269,7 +269,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/14_Fitness_Yoga_Casa_TV.ttp",
                         "id":  "14_fitness_yoga_casa_tv",
-                        "category":  "ðŸŽ® Giochi \u0026 Lifestyle",
+                        "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Fitness Yoga Casa TV",
                         "description":  "4 sessioni video guidate per allenarsi in salotto: Total Body 20 min senza attrezzi, Stretching schiena/collo, Yoga mattutino e Camminata.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna piccola palestra domestica su TV con 4 allenamenti video completi (Total Body, Stretching posturale, Yoga dolce per principianti e Cardio indoor).\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi fare 15-30 minuti di movimento o stretching davanti alla TV senza dover cercare ogni volta video su YouTube.\n\nâ›” NON SERVE SE:\nâ€¢ Non fai allenamento in casa davanti al televisore.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Fitness \u0026 Yoga Casa TV e avvia la sessione.",
@@ -279,7 +279,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/15_Cucina_Ricette_Chef_TV.ttp",
                         "id":  "15_cucina_ricette_chef_tv",
-                        "category":  "ðŸŽ® Giochi \u0026 Lifestyle",
+                        "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Cucina Ricette Chef TV",
                         "description":  "4 canali e raccolte di videoricette italiane (GialloZafferano, Pizza Napoletana fatta in casa, Pasticceria classica, Cucina veloce).",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn ricettario video sul televisore dedicato alla cucina italiana: primi piatti, guida passo-passo alla pizza napoletana, dolci classici e ricette veloci in 15 minuti.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai una TV in cucina o in soggiorno e vuoi seguire videoricette spiegate passo-passo.\n\nâ›” NON SERVE SE:\nâ€¢ Non segui programmi o tutorial di cucina.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cucina \u0026 Ricette Chef TV.",
@@ -289,7 +289,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/16_Bambini_Cartoni_Educativi.ttp",
                         "id":  "16_bambini_cartoni_educativi",
-                        "category":  "ðŸŒ Documentari \u0026 Kids",
+                        "category":  "🌍  Documentari \u0026 Kids",
                         "name":  "Bambini Cartoni Educativi",
                         "description":  "4 canali sicuri per bambini e ragazzi: Rai Yoyo, Rai Gulp, Canzoncine \u0026 Filastrocche animate e Fiabe della buonanotte in italiano.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn\u0027area protetta e isolata dedicata ai piÃ¹ piccoli con Rai Yoyo, Rai Gulp, filastrocche musicali e fiabe illustrate della buonanotte.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai bambini in casa e vuoi un accesso rapido e sicuro ai loro programmi senza farli navigare tra liste complesse.\n\nâ›” NON SERVE SE:\nâ€¢ Non ci sono bambini che usano il TV Box.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Bambini \u0026 Cartoni Educativi.",
@@ -299,7 +299,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/17_Cartoni_Animati_Classici_TV.ttp",
                         "id":  "17_cartoni_animati_classici_tv",
-                        "category":  "ðŸŒ Documentari \u0026 Kids",
+                        "category":  "🌍  Documentari \u0026 Kids",
                         "name":  "Cartoni Animati Classici TV",
                         "description":  "Rassegna di cartoni animati classici vintage e serie animate storiche per tutta la famiglia.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccolta dedicata ai cartoni animati classici di una volta, sempre disponibili in streaming dentro Total Addon.\n\nâœ… INSTALLALO SE:\nâ€¢ Sei appassionato di animazione classica o vuoi far scoprire ai tuoi figli i cartoni storici.\n\nâ›” NON SERVE SE:\nâ€¢ Preferisci solo serie animate moderne.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cartoni Animati Classici TV.",
@@ -309,7 +309,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/18_Concerti_Live_e_Musica_Archivio.ttp",
                         "id":  "18_concerti_live_e_musica_archivio",
-                        "category":  "ðŸ“» Radio \u0026 Musica",
+                        "category":  "📻 Radio \u0026 Musica",
                         "name":  "Concerti Live e Musica Archivio",
                         "description":  "Esibizioni dal vivo, concerti storici e canali tematici dedicati alla musica live su grande schermo.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna raccolta di concerti live e canali musicali selezionati per chi ama guardare esibizioni dal vivo sulla TV.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami la musica dal vivo e vuoi trasformare il salotto in un palco da concerto.\n\nâ›” NON SERVE SE:\nâ€¢ Non guardi canali musicali in TV.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Concerti Live \u0026 Musica Archivio.",
@@ -319,7 +319,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/19_Scienza_Natura_e_Storia_Doc.ttp",
                         "id":  "19_scienza_natura_e_storia_doc",
-                        "category":  "ðŸŒ Documentari \u0026 Kids",
+                        "category":  "🌍  Documentari \u0026 Kids",
                         "name":  "Scienza Natura e Storia Doc",
                         "description":  "Canali e approfondimenti dedicati a scoperte scientifiche, natura selvaggia, tecnologia e documentari storici.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn pacchetto tematico dedicato alla divulgazione scientifica, documentari naturalistici e racconti storici.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami i canali stile Focus / National Geographic / History.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  tutti i canali documentari nella tua lista IPTV principale.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Scienza, Natura \u0026 Storia Doc.",
@@ -329,7 +329,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/20_Sport_Storici_e_Motori_Epoca.ttp",
                         "id":  "20_sport_storici_e_motori_epoca",
-                        "category":  "âš½ Sport \u0026 Motori",
+                        "category":  "⚽ Sport \u0026 Motori",
                         "name":  "Sport Storici e Motori Epoca",
                         "description":  "Archivio dedicato alle grandi imprese sportive del passato, gare automobilistiche d\u0027epoca e motori storici.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccolta di filmati sportivi storici, motori d\u0027epoca e gare leggendarie per veri appassionati.\n\nâœ… INSTALLALO SE:\nâ€¢ Sei un appassionato di storia dello sport, auto d\u0027epoca e motori.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi esclusivamente eventi sportivi in diretta di oggi.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Sport Storici \u0026 Motori Epoca.",
@@ -339,7 +339,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/21_Web_Channel_Video_Extractor.ttp",
                         "id":  "21_web_channel_video_extractor",
-                        "category":  "â­ Essenziali IPTV",
+                        "category":  "⭐  Essenziali IPTV",
                         "name":  "Web Channel Video Extractor",
                         "description":  "Estrae il flusso video diretto (.m3u8 / .mp4) da pagine web pubbliche per riprodurlo a schermo intero sul TV Box senza browser.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn estrattore di flussi video web: gli dai l\u0027indirizzo di una pagina web pubblica che contiene un player video e lui cattura il flusso diretto per farlo girare fluido sul motore video del TV Box.\n\nâœ… INSTALLALO SE:\nâ€¢ Guardi spesso dirette streaming da siti web pubblici e vuoi aprirle comodamente sul TV Box senza usare un browser lento o pieno di banner.\n\nâ›” NON SERVE SE:\nâ€¢ Usi solo liste M3U, Xtream o Stalker giÃ  pronte.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Estrattore Canali Web, incolla l\u0027URL della pagina e avvia la scansione.",
@@ -349,7 +349,7 @@ const INLINE_CAT={
                         "version":  "1.0.0",
                         "file":  "plugins/25_Verifica_MAC_Xtream_M3U_Scanner.ttp",
                         "id":  "25_verifica_mac_xtream_m3u_scanner",
-                        "category":  "â­ Essenziali IPTV",
+                        "category":  "⭐  Essenziali IPTV",
                         "name":  "Verifica MAC Xtream M3U Scanner",
                         "description":  "Rileva e applica automaticamente SN, Device ID1, Device ID2 e User-Agent del server alla tua lista, oltre a controllare scadenza e connessioni.",
                         "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nLo scanner diagnostico ufficiale per verificare subito se una lista M3U, un account Xtream (User/Pass) o un portale Stalker (Host + MAC) funziona, quando scade e quante connessioni supporta.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi sapere la data di scadenza esatta e le connessioni massime prima di caricare una lista.\nâ€¢ Vuoi scoprire se un portale richiede VPN o se ha canali offline.\n\nâ›” NON SERVE SE:\nâ€¢ Non usi liste IPTV esterne.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027 (oppure attivalo nella Web App).\n2. Inserisci URL M3U oppure Host + MAC e premi \u0027Avvia Analisi\u0027.",
@@ -431,7 +431,78 @@ const INLINE_CAT={
     "store":  "TvBox Total Free Store",
     "updated":  "2026-12-07"
 };fetch('catalog.json?v='+Date.now()).then(r=>r.json()).then(d=>{ALL=d.plugins||INLINE_CAT.plugins||[];drawCats();draw();}).catch(()=>{ALL=INLINE_CAT.plugins||[];drawCats();draw();});
-</script><script src="https://google.com"></script></body></html>
+</script><script src="https://google.com"></script><script>(function(){
+  let CUR='it',REQ_ID=0;
+  try{CUR=localStorage.getItem('tvbox_lang')||'it';}catch(_){}
+  const MEM=new WeakMap(),ATTRS=new WeakMap(),RAM={};
+  const API_HOST=['translate','googleapis','com'].join('.');
+  function loadC(l){if(RAM[l])return RAM[l];try{RAM[l]=JSON.parse(localStorage.getItem('tvbox_tr3_'+l)||'{}');}catch(_){RAM[l]={};}return RAM[l];}
+  function saveC(l){try{localStorage.setItem('tvbox_tr3_'+l,JSON.stringify(RAM[l]));}catch(_){}}
+  function collect(){
+    const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null);
+    let n;while((n=w.nextNode())){
+      const p=n.parentElement;if(!p||p.closest('.notranslate,#langWrap')||p.tagName==='SCRIPT'||p.tagName==='STYLE')continue;
+      const v=n.nodeValue;if(!v||!/[a-zA-ZÀ-ÿ]{2,}/.test(v))continue;
+      if(!MEM.has(n))MEM.set(n,v);
+      nodes.push(n);
+    }
+    const ph=[...document.querySelectorAll('input[placeholder],textarea[placeholder]')];
+    ph.forEach(el=>{if(!ATTRS.has(el))ATTRS.set(el,el.getAttribute('placeholder'));});
+    return {nodes,ph};
+  }
+  function paint(nodes,ph,map){
+    nodes.forEach(n=>{const o=MEM.get(n),t=o.trim();if(map[t])n.nodeValue=o.replace(t,map[t]);});
+    ph.forEach(el=>{const o=ATTRS.get(el)||'',t=o.trim();if(map[t])el.setAttribute('placeholder',o.replace(t,map[t]));});
+  }
+  async function trList(list,tl,rid,nodes,ph){
+    const c=loadC(tl),miss=list.filter(s=>s&&!c[s]);
+    for(let i=0;i<miss.length;i+=16){
+      if(rid!==REQ_ID)return;
+      const chunk=miss.slice(i,i+16);
+      try{
+        const url='https://'+API_HOST+'/translate_a/single?client=gtx&sl=it&tl='+tl+'&dt=t&q='+encodeURIComponent(chunk.join('\n[#]\n'));
+        const r=await fetch(url,{signal:AbortSignal.timeout(4000)});
+        const j=await r.json();
+        const full=(j&&j[0])?j[0].map(x=>x[0]).join(''):'';
+        const parts=full.split(/\n?\s*\[#\]\s*\n?/);
+        chunk.forEach((orig,idx)=>{c[orig]=(parts[idx]&&parts[idx].trim())?parts[idx].trim():orig;});
+        if(rid===REQ_ID&&nodes)paint(nodes,ph,c);
+      }catch(_){}
+    }
+    if(miss.length)saveC(tl);
+  }
+  async function applyLang(l,lbl){
+    const rid=++REQ_ID;CUR=l;try{localStorage.setItem('tvbox_lang',l);}catch(_){}
+    if(lbl){const m=document.getElementById('langMenu');if(m)m.style.display='none';}
+    const b=document.getElementById('langBtn'),tag=(lbl||l.toUpperCase());
+    if(b)b.textContent='🌐 '+tag+(l==='it'?' ▾':' ⏳');
+    const {nodes,ph}=collect();
+    if(l==='it'){
+      nodes.forEach(n=>{if(MEM.has(n))n.nodeValue=MEM.get(n);});
+      ph.forEach(el=>{if(ATTRS.has(el))el.setAttribute('placeholder',ATTRS.get(el));});
+      return;
+    }
+    const c=loadC(l);paint(nodes,ph,c);
+    const vis=[],rest=[];
+    nodes.forEach(n=>{
+      const t=MEM.get(n).trim();if(!t||c[t])return;
+      const r=n.parentElement.getBoundingClientRect();
+      if(r.width>0&&r.top<window.innerHeight*1.25)vis.push(t);else rest.push(t);
+    });
+    ph.forEach(el=>{const t=(ATTRS.get(el)||'').trim();if(t&&!c[t])vis.push(t);});
+    await trList([...new Set(vis)],l,rid,nodes,ph);
+    if(rid===REQ_ID&&b)b.textContent='🌐 '+tag+' ▾';
+    setTimeout(()=>{if(rid===REQ_ID)trList([...new Set(rest)],l,rid,nodes,ph);},350);
+  }
+  window.setSiteLang=applyLang;
+  document.addEventListener('click',e=>{
+    if(e.target.closest('#langWrap'))return;
+    const m=document.getElementById('langMenu');if(m)m.style.display='none';
+    if(CUR!=='it'&&e.target.closest('button,.shot-card,.card'))setTimeout(()=>applyLang(CUR),90);
+  });
+  document.addEventListener('DOMContentLoaded',()=>{if(CUR!=='it')applyLang(CUR,CUR.toUpperCase());});
+})();</script>
+</body></html>
 
 
 
