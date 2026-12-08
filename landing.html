@@ -162,7 +162,7 @@ iframe.goog-te-banner-frame,iframe.skiptranslate,.goog-te-banner-frame.skiptrans
       const chunk=miss.slice(i,i+20);
       await Promise.all(chunk.map(async s=>{
         try{
-          const u='https:/'+'/https://googleapis.com;
+          const u='https://'+['translate','googleapis','com'].join('.')+'/translate_a/single?client=gtx&sl=it&tl='+tl+'&dt=t&q='+encodeURIComponent(s);
           const r=await fetch(u);const j=await r.json();
           const out=(j&&j[0])?j[0].map(x=>x[0]).join(''):s;
           c[s]=out||s;
