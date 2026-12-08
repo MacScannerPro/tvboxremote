@@ -150,112 +150,69 @@ iframe.goog-te-banner-frame,iframe.skiptranslate,.goog-te-banner-frame.skiptrans
 <div class="sec"><div style="background:linear-gradient(135deg,#1E1B4B,#0F172A);border:1.5px solid #6366F1;border-radius:20px;padding:24px;text-align:center"><h2 style="margin:0 0 8px;color:#DDD6FE;font-size:22px">👨‍💻 Sei un Creator o uno Sviluppatore?</h2><p style="margin:0 0 16px;color:#CBD5E1;font-size:14px">Crea i tuoi pacchetti <b>.ttp</b> con il Visual Creator Guidato nello Store e distribuiscili alla community.</p><a href="./store.html" style="display:inline-block;background:#6366F1;color:#fff;text-decoration:none;padding:10px 20px;border-radius:10px;font-weight:800;font-size:14px">🧩 Apri Total Free Store</a></div></div>
 <div id="exModal" onclick="if(event.target===this)this.style.display='none'" style="display:none;position:fixed;inset:0;background:rgba(2,6,23,.88);z-index:9999;align-items:center;justify-content:center;padding:16px"><div style="background:#0B132B;border:1.5px solid #22D3EE;border-radius:18px;max-width:680px;width:100%;padding:20px;color:#F8FAFC"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px"><b id="exT" style="color:#22D3EE;font-size:16px"></b><button onclick="document.getElementById('exModal').style.display='none'" style="background:#EF4444;color:#fff;border:none;border-radius:8px;padding:4px 10px;font-weight:800;cursor:pointer">✕</button></div><div id="exB"></div></div></div>
 <script>
-const I18N={
-  en:{
-    'Non il solito player IPTV.':'Not your average IPTV player.',
-    'Un’intera piattaforma potenziata dagli addon.':'An entire platform powered by add-ons.',
-    'ECOSISTEMA IPTV MODULARE • MULTILINGUA • ZERO ABBONAMENTI':'MODULAR IPTV ECOSYSTEM • MULTILINGUAL • NO SUBSCRIPTIONS',
-    '🛒 Esplora i 26+ Plugin (.ttp)':'🛒 Explore 26+ Plugins (.ttp)',
-    '🎛️ Apri Total Web App':'🎛️ Open Total Web App',
-    '📸 Guarda il Player in Azione':'📸 See the Player in Action',
-    'Auto-Configurazione Server (SN, ID1, ID2 & User-Agent)':'Auto Server Configuration (SN, ID1, ID2 & User-Agent)',
-    'Skin Studio: Micro-Blocchi & EPG Trasformabile':'Skin Studio: Micro-Blocks & Transformable EPG',
-    'Core Snello & Zero Rallentamenti':'Lean Core & Zero Lag',
-    'Total Free Store (.ttp) — Espandibile':'Total Free Store (.ttp) — Expandable',
-    'Total Web App (Smartphone, Tablet, PC)':'Total Web App (Smartphone, Tablet, PC)',
-    'Doppio Motore + Wiseplay & AceStream':'Dual Engine + Wiseplay & AceStream',
-    'Guida TV EPG Fulminea & Zapping':'Lightning-Fast EPG Guide & Zapping',
-    'Acquisto Unico a Vita, Zero Abbonamenti':'One-Time Lifetime Purchase, Zero Subscriptions',
-    'Utility IPTV: Verifica MAC, Editor .M3U & Downloader':'IPTV Utilities: MAC Checker, .M3U Editor & Downloader',
-    'Guarda il Player e le Sezioni dal Vivo':'See the Player & Sections Live',
-    'Basta Chiavette USB e Link Digitati col Telecomando':'No More USB Sticks or Typing Long Links with the Remote',
-    '👤 Accesso Ospite (LAN & Remoto)':'👤 Guest Access (LAN & Remote)',
-    '🔐 Accesso Total Control (Protetto da PIN)':'🔐 Total Control Access (PIN Protected)',
-    'Moduli Intelligenti che Potenziano il Tuo TV Box':'Smart Modules That Supercharge Your TV Box',
-    'Eventi Sportivi Live — Abbinamento Diretto alle Tue Liste':'Live Sports Events — Direct Match with Your Playlists',
-    'Cineteca TMDB & Classici — Videoteca HD da Salotto':'TMDB & Classics Cinema — Living Room HD Movie Library',
-    'Confronto Completo: Base vs Pro a Vita':'Full Comparison: Free Base vs Lifetime Pro',
-    'Entra nella Community di TvBox Total Player':'Join the TvBox Total Player Community',
-    '✈️ Unisciti al Canale Telegram':'✈️ Join the Telegram Channel',
-    'Porta TvBox Total Player sul Tuo TV Box':'Bring TvBox Total Player to Your TV Box'
-  },
-  es:{
-    'Non il solito player IPTV.':'No es el típico reproductor IPTV.',
-    'Un’intera piattaforma potenziata dagli addon.':'Toda una plataforma potenciada por complementos.',
-    'ECOSISTEMA IPTV MODULARE • MULTILINGUA • ZERO ABBONAMENTI':'ECOSISTEMA IPTV MODULAR • MULTILINGÜE • SIN SUSCRIPCIONES',
-    '🛒 Esplora i 26+ Plugin (.ttp)':'🛒 Explorar 26+ Plugins (.ttp)',
-    '🎛️ Apri Total Web App':'🎛️ Abrir Total Web App',
-    '📸 Guarda il Player in Azione':'📸 Ver el Reproductor en Acción',
-    'Guarda il Player e le Sezioni dal Vivo':'Mira el Reproductor y las Secciones en Vivo',
-    'Basta Chiavette USB e Link Digitati col Telecomando':'Adiós a los USB y a Escribir Enlaces con el Mando',
-    'Moduli Intelligenti che Potenziano il Tuo TV Box':'Módulos Inteligentes que Potencian tu TV Box',
-    'Confronto Completo: Base vs Pro a Vita':'Comparativa Completa: Base Gratis vs Pro de por Vida',
-    'Entra nella Community di TvBox Total Player':'Únete a la Comunidad de TvBox Total Player',
-    '✈️ Unisciti al Canale Telegram':'✈️ Únete al Canal de Telegram',
-    'Porta TvBox Total Player sul Tuo TV Box':'Lleva TvBox Total Player a tu TV Box'
-  },
-  fr:{
-    'Non il solito player IPTV.':'Pas un simple lecteur IPTV.',
-    'Un’intera piattaforma potenziata dagli addon.':'Toute une plateforme propulsée par des extensions.',
-    'ECOSISTEMA IPTV MODULARE • MULTILINGUA • ZERO ABBONAMENTI':'ÉCOSYSTÈME IPTV MODULAIRE • MULTILINGUE • SANS ABONNEMENT',
-    '🛒 Esplora i 26+ Plugin (.ttp)':'🛒 Explorer 26+ Plugins (.ttp)',
-    '🎛️ Apri Total Web App':'🎛️ Ouvrir Total Web App',
-    '📸 Guarda il Player in Azione':'📸 Voir le Lecteur en Action',
-    'Guarda il Player e le Sezioni dal Vivo':'Découvrez le Lecteur et les Sections en Direct',
-    'Basta Chiavette USB e Link Digitati col Telecomando':'Fini les Clés USB et la Saisie à la Télécommande',
-    'Moduli Intelligenti che Potenziano il Tuo TV Box':'Modules Intelligents qui Boostent Votre TV Box',
-    'Confronto Completo: Base vs Pro a Vita':'Comparaison Complète : Base Gratuite vs Pro à Vie',
-    'Entra nella Community di TvBox Total Player':'Rejoignez la Communauté TvBox Total Player',
-    '✈️ Unisciti al Canale Telegram':'✈️ Rejoindre le Canal Telegram',
-    'Porta TvBox Total Player sul Tuo TV Box':'Installez TvBox Total Player sur Votre TV Box'
-  },
-  de:{
-    'Non il solito player IPTV.':'Kein gewöhnlicher IPTV-Player.',
-    'Un’intera piattaforma potenziata dagli addon.':'Eine ganze Plattform erweitert durch Add-ons.',
-    'ECOSISTEMA IPTV MODULARE • MULTILINGUA • ZERO ABBONAMENTI':'MODULARES IPTV-ÖKOSYSTEM • MEHRSPRACHIG • KEINE ABOS',
-    '🛒 Esplora i 26+ Plugin (.ttp)':'🛒 26+ Plugins (.ttp) entdecken',
-    '🎛️ Apri Total Web App':'🎛️ Total Web App öffnen',
-    '📸 Guarda il Player in Azione':'📸 Player in Aktion ansehen',
-    'Guarda il Player e le Sezioni dal Vivo':'Player und Bereiche Live ansehen',
-    'Basta Chiavette USB e Link Digitati col Telecomando':'Schluss mit USB-Sticks und Tipperei per Fernbedienung',
-    'Moduli Intelligenti che Potenziano il Tuo TV Box':'Intelligente Module für Ihre TV-Box',
-    'Confronto Completo: Base vs Pro a Vita':'Vollständiger Vergleich: Kostenlose Basis vs. Pro auf Lebenszeit',
-    'Entra nella Community di TvBox Total Player':'Treten Sie der TvBox Total Player Community bei',
-    '✈️ Unisciti al Canale Telegram':'✈️ Telegram-Kanal beitreten',
-    'Porta TvBox Total Player sul Tuo TV Box':'Holen Sie sich TvBox Total Player auf Ihre TV-Box'
-  },
-  pt:{
-    'Non il solito player IPTV.':'Não é um player IPTV comum.',
-    'Un’intera piattaforma potenziata dagli addon.':'Uma plataforma inteira potencializada por add-ons.',
-    'ECOSISTEMA IPTV MODULARE • MULTILINGUA • ZERO ABBONAMENTI':'ECOSSISTEMA IPTV MODULAR • MULTILÍNGUE • SEM ASSINATURAS',
-    '🛒 Esplora i 26+ Plugin (.ttp)':'🛒 Explorar 26+ Plugins (.ttp)',
-    '🎛️ Apri Total Web App':'🎛️ Abrir Total Web App',
-    '📸 Guarda il Player in Azione':'📸 Ver o Player em Ação',
-    'Guarda il Player e le Sezioni dal Vivo':'Veja o Player e as Seções ao Vivo',
-    'Basta Chiavette USB e Link Digitati col Telecomando':'Chega de Pen Drives e Digitar Links no Controle Remoto',
-    'Moduli Intelligenti che Potenziano il Tuo TV Box':'Módulos Inteligentes que Turbinam sua TV Box',
-    'Confronto Completo: Base vs Pro a Vita':'Comparação Completa: Base Grátis vs Pro Vitalício',
-    'Entra nella Community di TvBox Total Player':'Entre na Comunidade do TvBox Total Player',
-    '✈️ Unisciti al Canale Telegram':'✈️ Entrar no Canal do Telegram',
-    'Porta TvBox Total Player sul Tuo TV Box':'Leve o TvBox Total Player para sua TV Box'
+(function(){
+  const LANGS=[['it','🇮🇹 Italiano'],['en','🇬🇧 English'],['es','🇪🇸 Español'],['fr','🇫🇷 Français'],['de','🇩🇪 Deutsch'],['pt','🇵🇹 Português']];
+  let CUR=localStorage.getItem('tvbox_lang')||'it',BUSY=false;
+  const MEM=new WeakMap(),ATTRS=new WeakMap();
+  function getCache(l){try{return JSON.parse(localStorage.getItem('tvbox_tr_'+l)||'{}');}catch(_){return{};}}
+  function setCache(l,c){try{localStorage.setItem('tvbox_tr_'+l,JSON.stringify(c));}catch(_){}}
+  async function trBatch(arr,tl){
+    const c=getCache(tl),miss=arr.filter(s=>!c[s]);
+    for(let i=0;i<miss.length;i+=20){
+      const chunk=miss.slice(i,i+20);
+      await Promise.all(chunk.map(async s=>{
+        try{
+          const u='https:/'+'/https://googleapis.com;
+          const r=await fetch(u);const j=await r.json();
+          const out=(j&&j[0])?j[0].map(x=>x[0]).join(''):s;
+          c[s]=out||s;
+        }catch(_){c[s]=s;}
+      }));
+    }
+    if(miss.length)setCache(tl,c);
+    return c;
   }
-};
-window._origNodes=[];
-function setSiteLang(l,lbl){
-  const m=document.getElementById('langMenu');if(m)m.style.display='none';
-  const b=document.getElementById('langBtn');if(b&&lbl)b.textContent='🌐 '+lbl+' ▾';
-  localStorage.setItem('tvbox_site_lang',l);
-  if(!window._origNodes.length){
-    const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null);
-    let n;while((n=w.nextNode())){if(n.nodeValue&&n.nodeValue.trim().length>2)window._origNodes.push({node:n,orig:n.nodeValue});}
+  function collect(){
+    const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null);
+    let n;while((n=w.nextNode())){
+      const p=n.parentElement;if(!p||p.closest('.notranslate')||p.tagName==='SCRIPT'||p.tagName==='STYLE')continue;
+      const v=n.nodeValue;if(!v||!/[a-zA-ZÀ-ÿ]{2,}/.test(v))continue;
+      if(!MEM.has(n))MEM.set(n,v);
+      nodes.push(n);
+    }
+    const ph=[...document.querySelectorAll('input[placeholder],textarea[placeholder]')];
+    ph.forEach(el=>{if(!ATTRS.has(el))ATTRS.set(el,el.getAttribute('placeholder'));});
+    return {nodes,ph};
   }
-  const dict=I18N[l]||{};
-  for(const item of window._origNodes){
-    const t=item.orig.trim();
-    item.node.nodeValue=(l!=='it'&&dict[t])?item.orig.replace(t,dict[t]):item.orig;
+  async function applyLang(l,lbl){
+    CUR=l;localStorage.setItem('tvbox_lang',l);
+    const m=document.getElementById('langMenu');if(m)m.style.display='none';
+    const b=document.getElementById('langBtn');if(b)b.textContent='🌐 '+(lbl||l.toUpperCase())+' ▾';
+    if(BUSY)return;BUSY=true;
+    try{
+      const {nodes,ph}=collect();
+      if(l==='it'){
+        nodes.forEach(n=>{if(MEM.has(n))n.nodeValue=MEM.get(n);});
+        ph.forEach(el=>{if(ATTRS.has(el))el.setAttribute('placeholder',ATTRS.get(el));});
+        return;
+      }
+      const uniq=[...new Set([
+        ...nodes.map(n=>MEM.get(n).trim()).filter(Boolean),
+        ...ph.map(el=>(ATTRS.get(el)||'').trim()).filter(Boolean)
+      ])];
+      const map=await trBatch(uniq,l);
+      nodes.forEach(n=>{const o=MEM.get(n),t=o.trim();if(map[t])n.nodeValue=o.replace(t,map[t]);});
+      ph.forEach(el=>{const o=ATTRS.get(el)||'',t=o.trim();if(map[t])el.setAttribute('placeholder',o.replace(t,map[t]));});
+    }finally{BUSY=false;}
   }
-}
-document.addEventListener('DOMContentLoaded',()=>{const sv=localStorage.getItem('tvbox_site_lang');if(sv&&sv!=='it')setSiteLang(sv,sv.toUpperCase());});
+  window.setSiteLang=applyLang;
+  let tmr=null;
+  const obs=new MutationObserver(()=>{if(CUR==='it'||BUSY)return;clearTimeout(tmr);tmr=setTimeout(()=>applyLang(CUR),180);});
+  document.addEventListener('DOMContentLoaded',()=>{
+    obs.observe(document.body,{childList:true,subtree:true,characterData:true});
+    if(CUR!=='it')applyLang(CUR,CUR.toUpperCase());
+  });
+})();
 const EX={
   srv:{t:'🔐 Handshake Stalker / Xtream Reale (Auto-Rilevamento)',h:'<div style="background:#040812;border:1px solid #1E293B;border-radius:10px;padding:12px;font-family:monospace;font-size:12px;line-height:1.6;color:#94A3B8"><div style="color:#38BDF8;font-weight:bold">[11:04:12] GET /portal.php?type=stb&action=handshake</div><div>• MAC Rilevato: <b style="color:#F8FAFC">00:1A:79:4B:8E:12</b></div><div>• Serial Number (SN): <b style="color:#34D399">A84F92C104E2</b> (Generato &amp; Verificato)</div><div>• Device ID1 / ID2: <b style="color:#34D399">9F21C8... / 44B0A1...</b> (Signature OK)</div><div>• User-Agent: <b style="color:#FBBF24">Mozilla/5.0 (QtEmbedded; U; Linux; C) MAG254 stbapp ver: 4</b></div><div style="margin-top:6px;padding-top:6px;border-top:1px dashed #1E293B;color:#34D399">✅ Token Bearer attivo • Scadenza: 18/11/2027 • 14.820 Canali + VOD caricati in 1.2s</div></div>'},
   skin:{t:'🎨 Skin Studio dal Vivo — 8 Layout & Preview Reali',h:'<p style="margin:0 0 8px;font-size:12.5px;color:#CBD5E1">Clicca su una schermata per ingrandirla a schermo intero e sfogliare tutti gli stili EPG, OSD e Drag &amp; Drop:</p><div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:10px"><div onclick="openSkinZoom(1)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_01.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #1</span></div><div onclick="openSkinZoom(2)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_02.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #2</span></div><div onclick="openSkinZoom(3)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_03.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #3</span></div><div onclick="openSkinZoom(4)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_04.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #4</span></div><div onclick="openSkinZoom(5)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_05.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #5</span></div><div onclick="openSkinZoom(6)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_06.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #6</span></div><div onclick="openSkinZoom(7)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_07.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #7</span></div><div onclick="openSkinZoom(8)" style="cursor:pointer;border:1.5px solid #1E293B;border-radius:9px;overflow:hidden;background:#040812;position:relative"><img src="./img/skin_08.png" style="width:100%;aspect-ratio:16/10;object-fit:cover;display:block"><span style="position:absolute;bottom:4px;right:4px;background:rgba(2,6,23,.85);color:#34D399;font-size:10px;font-weight:800;padding:1px 5px;border-radius:4px">🔍 #8</span></div></div><div style="display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:#94A3B8"><span>💡 8 vestiti EPG • 8 barre OSD • Drag &amp; Drop 16:9</span><a href="index.html" style="color:#34D399;font-weight:bold">Apri Skin Studio Live →</a></div>'},
