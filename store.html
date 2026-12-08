@@ -123,14 +123,319 @@ setTimeout(()=>{renderWizList();updDev();const s=document.getElementById('sdkTpl
 const INLINE_CAT={
     "plugins":  [
                     {
+                        "id":  "14_fusione_multi_lista_anti_doppioni",
+                        "name":  "* 🔀 Fusione Multi-Lista \u0026 Anti-Doppioni",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  9,
+                        "file":  "plugins/14_Fusione_Multi_Lista_Anti_Doppioni.ttp",
+                        "desc":  "Unisce piu liste IPTV (M3U, Xtream, Stalker MAC) in un unico elenco ordinato, raggruppa automaticamente i canali omonimi eliminando i doppioni e permette di commutare tra Fonte 1, Fonte 2 o Fonte 3 direttamente durante la visione.",
+                        "summary":  "Unisce piu liste IPTV (M3U, Xtream, Stalker MAC) in un unico elenco ordinato, raggruppa automaticamente i canali omonimi eliminando i doppioni e permette di commutare tra Fonte 1, Fonte 2 o Fonte 3 direttamente durante la visione.",
+                        "guide":  "1) Attiva la fusione dalle impostazioni del modulo nella sezione Total Addon.\n2) Il motore riconosce e accorpa i canali duplicati (es. Rai 1, RAI 1 HD, IT: Rai 1 FHD) sotto un unica voce pulita.\n3) Durante la visione premi il tasto Fonte per passare istantaneamente tra i flussi disponibili.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) Attiva la fusione dalle impostazioni del modulo nella sezione Total Addon.\n2) Il motore riconosce e accorpa i canali duplicati (es. Rai 1, RAI 1 HD, IT: Rai 1 FHD) sotto un unica voce pulita.\n3) Durante la visione premi il tasto Fonte per passare istantaneamente tra i flussi disponibili.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Attiva la fusione dalle impostazioni del modulo nella sezione Total Addon.\n2) Il motore riconosce e accorpa i canali duplicati (es. Rai 1, RAI 1 HD, IT: Rai 1 FHD) sotto un unica voce pulita.\n3) Durante la visione premi il tasto Fonte per passare istantaneamente tra i flussi disponibili.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Unisce piu liste IPTV (M3U, Xtream, Stalker MAC) in un unico elenco ordinato, raggruppa automaticamente i canali omonimi eliminando i doppioni e permette di commutare tra Fonte 1, Fonte 2 o Fonte 3 direttamente durante la visione.",
+                        "readme":  "1) Attiva la fusione dalle impostazioni del modulo nella sezione Total Addon.\n2) Il motore riconosce e accorpa i canali duplicati (es. Rai 1, RAI 1 HD, IT: Rai 1 FHD) sotto un unica voce pulita.\n3) Durante la visione premi il tasto Fonte per passare istantaneamente tra i flussi disponibili.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#0F766E,#0F172A)",
+                                        "ac":  "#2DD4BF",
+                                        "osd":  "Switch Fonte 1/2/3",
+                                        "epg":  "Lista Unica Pulita"
+                                    }
+                    },
+                    {
+                        "id":  "15_analizzatore_qualita_fps_bitrate",
+                        "name":  "* 📊 Analizzatore Qualita Reale (FPS \u0026 Bitrate)",
+                        "category":  "⚽ Sport \u0026 Motori",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  6,
+                        "file":  "plugins/15_Analizzatore_Qualita_FPS_Bitrate.ttp",
+                        "desc":  "Smonta i falsi tag 4K/FHD delle liste IPTV leggendo i parametri reali del flusso video: risoluzione effettiva, fotogrammi al secondo (25fps vs 50/60fps fluidi per lo sport), codec H.264/HEVC, audio EAC3/AAC e stabilita del buffer.",
+                        "summary":  "Smonta i falsi tag 4K/FHD delle liste IPTV leggendo i parametri reali del flusso video: risoluzione effettiva, fotogrammi al secondo (25fps vs 50/60fps fluidi per lo sport), codec H.264/HEVC, audio EAC3/AAC e stabilita del buffer.",
+                        "guide":  "1) Apri un canale sportivo o cinema e richiama la telemetria del modulo.\n2) Verifica subito se lo stream trasmette realmente a 1080p 50fps fluidi oppure e un 720p25 ricampionato.\n3) Salva nei preferiti solo gli stream certificati ad alto framerate per le partite.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) Apri un canale sportivo o cinema e richiama la telemetria del modulo.\n2) Verifica subito se lo stream trasmette realmente a 1080p 50fps fluidi oppure e un 720p25 ricampionato.\n3) Salva nei preferiti solo gli stream certificati ad alto framerate per le partite.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Apri un canale sportivo o cinema e richiama la telemetria del modulo.\n2) Verifica subito se lo stream trasmette realmente a 1080p 50fps fluidi oppure e un 720p25 ricampionato.\n3) Salva nei preferiti solo gli stream certificati ad alto framerate per le partite.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Smonta i falsi tag 4K/FHD delle liste IPTV leggendo i parametri reali del flusso video: risoluzione effettiva, fotogrammi al secondo (25fps vs 50/60fps fluidi per lo sport), codec H.264/HEVC, audio EAC3/AAC e stabilita del buffer.",
+                        "readme":  "1) Apri un canale sportivo o cinema e richiama la telemetria del modulo.\n2) Verifica subito se lo stream trasmette realmente a 1080p 50fps fluidi oppure e un 720p25 ricampionato.\n3) Salva nei preferiti solo gli stream certificati ad alto framerate per le partite.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#0369A1,#0F172A)",
+                                        "ac":  "#38BDF8",
+                                        "osd":  "Codec \u0026 Bitrate Reale",
+                                        "epg":  "Verifica 50/60 FPS"
+                                    }
+                    },
+                    {
+                        "id":  "16_profili_famiglia_controllo_parentale",
+                        "name":  "* 👨‍👩‍👧‍👦 Profili Famiglia \u0026 Controllo Parentale PIN",
+                        "category":  "📺 TV Live \u0026 News",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  5,
+                        "file":  "plugins/16_Profili_Famiglia_Controllo_Parentale.ttp",
+                        "desc":  "Crea profili su misura per ogni membro della famiglia: Profilo Casa/Nonni con i soli canali italiani essenziali a caratteri grandi, Profilo Bambini con cartoni e documentari, e Profilo Completo protetto da PIN.",
+                        "summary":  "Crea profili su misura per ogni membro della famiglia: Profilo Casa/Nonni con i soli canali italiani essenziali a caratteri grandi, Profilo Bambini con cartoni e documentari, e Profilo Completo protetto da PIN.",
+                        "guide":  "1) Configura i profili desiderati e assegna le categorie visibili a ciascun profilo.\n2) Proteggi con PIN di 4 cifre le categorie riservate o le impostazioni avanzate.\n3) Cambia profilo all avvio o dal menu rapido con un clic del telecomando.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) Configura i profili desiderati e assegna le categorie visibili a ciascun profilo.\n2) Proteggi con PIN di 4 cifre le categorie riservate o le impostazioni avanzate.\n3) Cambia profilo all avvio o dal menu rapido con un clic del telecomando.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Configura i profili desiderati e assegna le categorie visibili a ciascun profilo.\n2) Proteggi con PIN di 4 cifre le categorie riservate o le impostazioni avanzate.\n3) Cambia profilo all avvio o dal menu rapido con un clic del telecomando.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Crea profili su misura per ogni membro della famiglia: Profilo Casa/Nonni con i soli canali italiani essenziali a caratteri grandi, Profilo Bambini con cartoni e documentari, e Profilo Completo protetto da PIN.",
+                        "readme":  "1) Configura i profili desiderati e assegna le categorie visibili a ciascun profilo.\n2) Proteggi con PIN di 4 cifre le categorie riservate o le impostazioni avanzate.\n3) Cambia profilo all avvio o dal menu rapido con un clic del telecomando.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#6D28D9,#0F172A)",
+                                        "ac":  "#C084FC",
+                                        "osd":  "Categorie Protette",
+                                        "epg":  "Casa / Bimbi / PIN"
+                                    }
+                    },
+                    {
+                        "id":  "17_catchup_replay_visivo_timeshift",
+                        "name":  "* ⏪ Catch-Up Replay \u0026 Riparti dall Inizio",
+                        "category":  "📺 TV Live \u0026 News",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  8,
+                        "file":  "plugins/17_CatchUp_Replay_Visivo_Timeshift.ttp",
+                        "desc":  "Valorizza i canali Xtream e Stalker dotati di archivio Replay: evidenzia con il badge Catch-Up i canali abilitati, mostra la timeline dei programmi trasmessi negli ultimi giorni e fa ripartire dall inizio un programma gia iniziato.",
+                        "summary":  "Valorizza i canali Xtream e Stalker dotati di archivio Replay: evidenzia con il badge Catch-Up i canali abilitati, mostra la timeline dei programmi trasmessi negli ultimi giorni e fa ripartire dall inizio un programma gia iniziato.",
+                        "guide":  "1) I canali della tua lista che supportano il Catch-Up ricevono automaticamente il badge Replay.\n2) Apri la timeline oraria del canale per rivedere programmi, telegiornali o partite degli ultimi giorni.\n3) Usa il tasto Riparti dall Inizio durante una diretta gia avviata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) I canali della tua lista che supportano il Catch-Up ricevono automaticamente il badge Replay.\n2) Apri la timeline oraria del canale per rivedere programmi, telegiornali o partite degli ultimi giorni.\n3) Usa il tasto Riparti dall Inizio durante una diretta gia avviata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) I canali della tua lista che supportano il Catch-Up ricevono automaticamente il badge Replay.\n2) Apri la timeline oraria del canale per rivedere programmi, telegiornali o partite degli ultimi giorni.\n3) Usa il tasto Riparti dall Inizio durante una diretta gia avviata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Valorizza i canali Xtream e Stalker dotati di archivio Replay: evidenzia con il badge Catch-Up i canali abilitati, mostra la timeline dei programmi trasmessi negli ultimi giorni e fa ripartire dall inizio un programma gia iniziato.",
+                        "readme":  "1) I canali della tua lista che supportano il Catch-Up ricevono automaticamente il badge Replay.\n2) Apri la timeline oraria del canale per rivedere programmi, telegiornali o partite degli ultimi giorni.\n3) Usa il tasto Riparti dall Inizio durante una diretta gia avviata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#1D4ED8,#0F172A)",
+                                        "ac":  "#60A5FA",
+                                        "osd":  "Riparti dall Inizio",
+                                        "epg":  "Archivio 72 Ore"
+                                    }
+                    },
+                    {
+                        "id":  "18_avvio_rapido_decoder_sleep_timer",
+                        "name":  "* 🕒 Avvio Rapido Decoder \u0026 Sleep Timer",
+                        "category":  "🎮 Giochi \u0026 Lifestyle",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  4,
+                        "file":  "plugins/18_Avvio_Rapido_Decoder_Sleep_Timer.ttp",
+                        "desc":  "Trasforma il TV Box in un decoder tradizionale immediato: all accensione apre direttamente l ultimo canale visto a schermo intero e include uno Sleep Timer programmabile (30, 60, 90 o 120 minuti) per lo spegnimento automatico.",
+                        "summary":  "Trasforma il TV Box in un decoder tradizionale immediato: all accensione apre direttamente l ultimo canale visto a schermo intero e include uno Sleep Timer programmabile (30, 60, 90 o 120 minuti) per lo spegnimento automatico.",
+                        "guide":  "1) Attiva l avvio diretto sull ultimo canale per saltare la schermata iniziale quando accendi la TV.\n2) Imposta lo Sleep Timer serale dal menu rapido per interrompere lo stream automaticamente all orario scelto.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) Attiva l avvio diretto sull ultimo canale per saltare la schermata iniziale quando accendi la TV.\n2) Imposta lo Sleep Timer serale dal menu rapido per interrompere lo stream automaticamente all orario scelto.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Attiva l avvio diretto sull ultimo canale per saltare la schermata iniziale quando accendi la TV.\n2) Imposta lo Sleep Timer serale dal menu rapido per interrompere lo stream automaticamente all orario scelto.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Trasforma il TV Box in un decoder tradizionale immediato: all accensione apre direttamente l ultimo canale visto a schermo intero e include uno Sleep Timer programmabile (30, 60, 90 o 120 minuti) per lo spegnimento automatico.",
+                        "readme":  "1) Attiva l avvio diretto sull ultimo canale per saltare la schermata iniziale quando accendi la TV.\n2) Imposta lo Sleep Timer serale dal menu rapido per interrompere lo stream automaticamente all orario scelto.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#B45309,#0F172A)",
+                                        "ac":  "#FBBF24",
+                                        "osd":  "Timer 30/60/90 Min",
+                                        "epg":  "Boot Ultimo Canale"
+                                    }
+                    },
+                    {
+                        "id":  "19_monitor_server_scadenza_liste",
+                        "name":  "* 📡 Monitor Stato Server \u0026 Avviso Scadenze",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  5,
+                        "file":  "plugins/19_Monitor_Server_Scadenza_Liste.ttp",
+                        "desc":  "Controlla periodicamente la raggiungibilita dei portali M3U, Xtream e Stalker MAC inseriti nel player, mostrando un avviso discreto sulla TV quando una lista si avvicina alla scadenza o se un server e temporaneamente offline.",
+                        "summary":  "Controlla periodicamente la raggiungibilita dei portali M3U, Xtream e Stalker MAC inseriti nel player, mostrando un avviso discreto sulla TV quando una lista si avvicina alla scadenza o se un server e temporaneamente offline.",
+                        "guide":  "1) Il modulo legge in locale le date di scadenza dei tuoi account Xtream/Stalker gia configurati.\n2) Ricevi una notifica discreta 5 giorni prima della scadenza senza dover controllare manualmente.\n3) In caso di server offline mostra subito lo stato nella diagnostica rete.\n[*] Modulo da verificare sulla Shield TV.",
+                        "howto":  "1) Il modulo legge in locale le date di scadenza dei tuoi account Xtream/Stalker gia configurati.\n2) Ricevi una notifica discreta 5 giorni prima della scadenza senza dover controllare manualmente.\n3) In caso di server offline mostra subito lo stato nella diagnostica rete.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Il modulo legge in locale le date di scadenza dei tuoi account Xtream/Stalker gia configurati.\n2) Ricevi una notifica discreta 5 giorni prima della scadenza senza dover controllare manualmente.\n3) In caso di server offline mostra subito lo stato nella diagnostica rete.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Controlla periodicamente la raggiungibilita dei portali M3U, Xtream e Stalker MAC inseriti nel player, mostrando un avviso discreto sulla TV quando una lista si avvicina alla scadenza o se un server e temporaneamente offline.",
+                        "readme":  "1) Il modulo legge in locale le date di scadenza dei tuoi account Xtream/Stalker gia configurati.\n2) Ricevi una notifica discreta 5 giorni prima della scadenza senza dover controllare manualmente.\n3) In caso di server offline mostra subito lo stato nella diagnostica rete.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#047857,#0F172A)",
+                                        "ac":  "#34D399",
+                                        "osd":  "Avviso Scadenza Liste",
+                                        "epg":  "Check Server Live"
+                                    }
+                    },
+                    {
+                        "id":  "13_rimappatura_tasti_telecomando",
+                        "name":  "* 🎛️ Rimappatura Tasti Telecomando",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  4,
+                        "file":  "plugins/13_Rimappatura_Tasti_Telecomando.ttp",
+                        "desc":  "Pensato per TV Box generici, box satellitari/DTT ibridi e telecomandi universali con tasti extra (Rosso, Verde, Giallo, Blu, Info, Guide, Fav, Audio, Subtitle): permette di associare qualsiasi tasto fisico del telecomando (escluse frecce direzionali e OK) ad azioni rapide del player.",
+                        "summary":  "Pensato per TV Box generici, box satellitari/DTT ibridi e telecomandi universali con tasti extra (Rosso, Verde, Giallo, Blu, Info, Guide, Fav, Audio, Subtitle): permette di associare qualsiasi tasto fisico del telecomando (escluse frecce direzionali e OK) ad azioni rapide del player.",
+                        "guide":  "1) Apri \u0027Rimappatura Tasti Telecomando\u0027 dalla sezione Total Addon del tuo TV Box.\n2) Seleziona l\u0027azione rapida che vuoi assegnare (es. Diretta Gol, Cambia Motore Video, Zapping Mosaico, Info Bitrate, Canale Precedente, Sottotitoli).\n3) Premi il pulsante fisico desiderato sul telecomando universale (tasti colorati, Info, EPG, Media, ecc.): il codice tasto viene rilevato e salvato automaticamente.\n4) Le frecce direzionali, OK e Indietro restano sempre protette per garantire una navigazione sicura.\n[*] Modulo da verificare sul TV Box.",
+                        "howto":  "1) Apri \u0027Rimappatura Tasti Telecomando\u0027 dalla sezione Total Addon del tuo TV Box.\n2) Seleziona l\u0027azione rapida che vuoi assegnare (es. Diretta Gol, Cambia Motore Video, Zapping Mosaico, Info Bitrate, Canale Precedente, Sottotitoli).\n3) Premi il pulsante fisico desiderato sul telecomando universale (tasti colorati, Info, EPG, Media, ecc.): il codice tasto viene rilevato e salvato automaticamente.\n4) Le frecce direzionali, OK e Indietro restano sempre protette per garantire una navigazione sicura.\n[*] Modulo da verificare sul TV Box.",
+                        "details":  "1) Apri \u0027Rimappatura Tasti Telecomando\u0027 dalla sezione Total Addon del tuo TV Box.\n2) Seleziona l\u0027azione rapida che vuoi assegnare (es. Diretta Gol, Cambia Motore Video, Zapping Mosaico, Info Bitrate, Canale Precedente, Sottotitoli).\n3) Premi il pulsante fisico desiderato sul telecomando universale (tasti colorati, Info, EPG, Media, ecc.): il codice tasto viene rilevato e salvato automaticamente.\n4) Le frecce direzionali, OK e Indietro restano sempre protette per garantire una navigazione sicura.\n[*] Modulo da verificare sul TV Box.",
+                        "description":  "Pensato per TV Box generici, box satellitari/DTT ibridi e telecomandi universali con tasti extra (Rosso, Verde, Giallo, Blu, Info, Guide, Fav, Audio, Subtitle): permette di associare qualsiasi tasto fisico del telecomando (escluse frecce direzionali e OK) ad azioni rapide del player.",
+                        "readme":  "1) Apri \u0027Rimappatura Tasti Telecomando\u0027 dalla sezione Total Addon del tuo TV Box.\n2) Seleziona l\u0027azione rapida che vuoi assegnare (es. Diretta Gol, Cambia Motore Video, Zapping Mosaico, Info Bitrate, Canale Precedente, Sottotitoli).\n3) Premi il pulsante fisico desiderato sul telecomando universale (tasti colorati, Info, EPG, Media, ecc.): il codice tasto viene rilevato e salvato automaticamente.\n4) Le frecce direzionali, OK e Indietro restano sempre protette per garantire una navigazione sicura.\n[*] Modulo da verificare sul TV Box.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#1E293B,#090D16)",
+                                        "ac":  "#38BDF8",
+                                        "osd":  "Azioni Rapide Custom",
+                                        "epg":  "Tasti Colorati / Info"
+                                    }
+                    },
+                    {
+                        "id":  "06_diretta_gol_multi_match",
+                        "name":  "* ⚽ Diretta Gol \u0026 Multi-Match Switcher",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  8,
+                        "file":  "plugins/06_Diretta_Gol_Multi_Match.ttp",
+                        "desc":  "Ideale per le serate di Champions League, Serie A o eventi simultanei: seleziona da 2 a 6 partite direttamente dalle tue liste IPTV e crea una barra di commutazione rapida per passare istantaneamente da un campo all\u0027altro (o in finestra PiP) con un solo clic del telecomando.",
+                        "guide":  "1) Apri il modulo Diretta Gol dalla sezione Total Addon prima del calcio d\u0027inizio.\n2) Seleziona dalle tue liste M3U, Xtream o Stalker i canali che trasmettono i match in contemporanea.\n3) Durante la partita usa le frecce Sinistra/Destra o il tasto rapido su schermo per saltare istantaneamente da uno stadio all\u0027altro senza mai tornare alla guida EPG principale.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Ideale per le serate di Champions League, Serie A o eventi simultanei: seleziona da 2 a 6 partite direttamente dalle tue liste IPTV e crea una barra di commutazione rapida per passare istantaneamente da un campo all\u0027altro (o in finestra PiP) con un solo clic del telecomando.",
+                        "howto":  "1) Apri il modulo Diretta Gol dalla sezione Total Addon prima del calcio d\u0027inizio.\n2) Seleziona dalle tue liste M3U, Xtream o Stalker i canali che trasmettono i match in contemporanea.\n3) Durante la partita usa le frecce Sinistra/Destra o il tasto rapido su schermo per saltare istantaneamente da uno stadio all\u0027altro senza mai tornare alla guida EPG principale.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Apri il modulo Diretta Gol dalla sezione Total Addon prima del calcio d\u0027inizio.\n2) Seleziona dalle tue liste M3U, Xtream o Stalker i canali che trasmettono i match in contemporanea.\n3) Durante la partita usa le frecce Sinistra/Destra o il tasto rapido su schermo per saltare istantaneamente da uno stadio all\u0027altro senza mai tornare alla guida EPG principale.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Ideale per le serate di Champions League, Serie A o eventi simultanei: seleziona da 2 a 6 partite direttamente dalle tue liste IPTV e crea una barra di commutazione rapida per passare istantaneamente da un campo all\u0027altro (o in finestra PiP) con un solo clic del telecomando.",
+                        "readme":  "1) Apri il modulo Diretta Gol dalla sezione Total Addon prima del calcio d\u0027inizio.\n2) Seleziona dalle tue liste M3U, Xtream o Stalker i canali che trasmettono i match in contemporanea.\n3) Durante la partita usa le frecce Sinistra/Destra o il tasto rapido su schermo per saltare istantaneamente da uno stadio all\u0027altro senza mai tornare alla guida EPG principale.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#064E3B,#0F172A)",
+                                        "ac":  "#10B981",
+                                        "osd":  "Cambio Campo 1-Clic",
+                                        "epg":  "Switch 2-6 Partite"
+                                    }
+                    },
+                    {
+                        "id":  "07_radar_novita_vod",
+                        "name":  "* 🎬 Radar Novità \u0026 Ultime Uscite VOD",
+                        "category":  "🎬 Cinema \u0026 VOD",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  10,
+                        "file":  "plugins/07_Radar_Novita_VOD.ttp",
+                        "desc":  "Risolve il problema delle liste IPTV con decine di migliaia di film e serie TV: confronta l\u0027intero catalogo on-demand caricato nel player ed estrae in evidenza solo gli ultimi titoli aggiunti, completi di locandina HD, anno, trama e genere.",
+                        "guide":  "1) Avvia la scansione del catalogo Film e Serie TV delle tue liste attive.\n2) Il Radar confronta l\u0027indice attuale con la scansione precedente e isola esclusivamente le ultime uscite inserite dal provider.\n3) Filtra le novità per genere (Azione, Thriller, Serie TV, Animazione) e avvia subito la riproduzione con il doppio motore video.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Risolve il problema delle liste IPTV con decine di migliaia di film e serie TV: confronta l\u0027intero catalogo on-demand caricato nel player ed estrae in evidenza solo gli ultimi titoli aggiunti, completi di locandina HD, anno, trama e genere.",
+                        "howto":  "1) Avvia la scansione del catalogo Film e Serie TV delle tue liste attive.\n2) Il Radar confronta l\u0027indice attuale con la scansione precedente e isola esclusivamente le ultime uscite inserite dal provider.\n3) Filtra le novità per genere (Azione, Thriller, Serie TV, Animazione) e avvia subito la riproduzione con il doppio motore video.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Avvia la scansione del catalogo Film e Serie TV delle tue liste attive.\n2) Il Radar confronta l\u0027indice attuale con la scansione precedente e isola esclusivamente le ultime uscite inserite dal provider.\n3) Filtra le novità per genere (Azione, Thriller, Serie TV, Animazione) e avvia subito la riproduzione con il doppio motore video.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Risolve il problema delle liste IPTV con decine di migliaia di film e serie TV: confronta l\u0027intero catalogo on-demand caricato nel player ed estrae in evidenza solo gli ultimi titoli aggiunti, completi di locandina HD, anno, trama e genere.",
+                        "readme":  "1) Avvia la scansione del catalogo Film e Serie TV delle tue liste attive.\n2) Il Radar confronta l\u0027indice attuale con la scansione precedente e isola esclusivamente le ultime uscite inserite dal provider.\n3) Filtra le novità per genere (Azione, Thriller, Serie TV, Animazione) e avvia subito la riproduzione con il doppio motore video.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#4C1D95,#0F172A)",
+                                        "ac":  "#A78BFA",
+                                        "osd":  "Locandine \u0026 Trame",
+                                        "epg":  "Ultime Uscite HD"
+                                    }
+                    },
+                    {
+                        "id":  "08_auto_riparatore_canali",
+                        "name":  "* 🩺 Auto-Riparatore Canali \u0026 Backup Link",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  6,
+                        "file":  "plugins/08_Auto_Riparatore_Canali.ttp",
+                        "desc":  "Protezione intelligente contro blocchi e buffering durante dirette importanti: se il flusso video di un canale va in errore o si blocca, cerca automaticamente nelle altre liste o categorie caricate un canale con lo stesso nome e propone il passaggio immediato al link funzionante.",
+                        "guide":  "1) Attiva il monitoraggio automatico dello stream nelle impostazioni del modulo.\n2) Quando un canale restituisce errore HTTP o resta in buffering prolungato, il motore scansiona le tue altre fonti M3U/Xtream/MAC alla ricerca di un canale omonimo (es. Rai 1 HD, Sky Sport Uno).\n3) Premi OK sul banner rapido che appare su schermo per commutare istantaneamente sul flusso di backup attivo.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Protezione intelligente contro blocchi e buffering durante dirette importanti: se il flusso video di un canale va in errore o si blocca, cerca automaticamente nelle altre liste o categorie caricate un canale con lo stesso nome e propone il passaggio immediato al link funzionante.",
+                        "howto":  "1) Attiva il monitoraggio automatico dello stream nelle impostazioni del modulo.\n2) Quando un canale restituisce errore HTTP o resta in buffering prolungato, il motore scansiona le tue altre fonti M3U/Xtream/MAC alla ricerca di un canale omonimo (es. Rai 1 HD, Sky Sport Uno).\n3) Premi OK sul banner rapido che appare su schermo per commutare istantaneamente sul flusso di backup attivo.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Attiva il monitoraggio automatico dello stream nelle impostazioni del modulo.\n2) Quando un canale restituisce errore HTTP o resta in buffering prolungato, il motore scansiona le tue altre fonti M3U/Xtream/MAC alla ricerca di un canale omonimo (es. Rai 1 HD, Sky Sport Uno).\n3) Premi OK sul banner rapido che appare su schermo per commutare istantaneamente sul flusso di backup attivo.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Protezione intelligente contro blocchi e buffering durante dirette importanti: se il flusso video di un canale va in errore o si blocca, cerca automaticamente nelle altre liste o categorie caricate un canale con lo stesso nome e propone il passaggio immediato al link funzionante.",
+                        "readme":  "1) Attiva il monitoraggio automatico dello stream nelle impostazioni del modulo.\n2) Quando un canale restituisce errore HTTP o resta in buffering prolungato, il motore scansiona le tue altre fonti M3U/Xtream/MAC alla ricerca di un canale omonimo (es. Rai 1 HD, Sky Sport Uno).\n3) Premi OK sul banner rapido che appare su schermo per commutare istantaneamente sul flusso di backup attivo.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#0C4A6E,#0F172A)",
+                                        "ac":  "#22D3EE",
+                                        "osd":  "Ripristino Stream Auto",
+                                        "epg":  "Scansione Backup"
+                                    }
+                    },
+                    {
+                        "id":  "09_zapping_mosaico_live",
+                        "name":  "* 📺 Zapping Mosaico \u0026 Griglia Preferiti",
+                        "category":  "📺 TV Live \u0026 News",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  12,
+                        "file":  "plugins/09_Zapping_Mosaico_Live.ttp",
+                        "desc":  "Crea una griglia visiva compatta dei tuoi 6 o 9 canali TV preferiti con logo HD, titolo del programma attualmente in onda e barra di avanzamento oraria, permettendoti di controllare tutti i tuoi canali chiave in un colpo d\u0027occhio e sintonizzarti al volo.",
+                        "guide":  "1) Seleziona da 6 a 9 canali preferiti dalle tue liste per comporre la tua griglia Mosaico personale.\n2) Richiama il Mosaico dal menu Total Addon durante la pubblicità o lo zapping serale.\n3) Muoviti con le frecce del telecomando D-Pad sulle card e premi OK per aprire il canale a schermo intero.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Crea una griglia visiva compatta dei tuoi 6 o 9 canali TV preferiti con logo HD, titolo del programma attualmente in onda e barra di avanzamento oraria, permettendoti di controllare tutti i tuoi canali chiave in un colpo d\u0027occhio e sintonizzarti al volo.",
+                        "howto":  "1) Seleziona da 6 a 9 canali preferiti dalle tue liste per comporre la tua griglia Mosaico personale.\n2) Richiama il Mosaico dal menu Total Addon durante la pubblicità o lo zapping serale.\n3) Muoviti con le frecce del telecomando D-Pad sulle card e premi OK per aprire il canale a schermo intero.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Seleziona da 6 a 9 canali preferiti dalle tue liste per comporre la tua griglia Mosaico personale.\n2) Richiama il Mosaico dal menu Total Addon durante la pubblicità o lo zapping serale.\n3) Muoviti con le frecce del telecomando D-Pad sulle card e premi OK per aprire il canale a schermo intero.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Crea una griglia visiva compatta dei tuoi 6 o 9 canali TV preferiti con logo HD, titolo del programma attualmente in onda e barra di avanzamento oraria, permettendoti di controllare tutti i tuoi canali chiave in un colpo d\u0027occhio e sintonizzarti al volo.",
+                        "readme":  "1) Seleziona da 6 a 9 canali preferiti dalle tue liste per comporre la tua griglia Mosaico personale.\n2) Richiama il Mosaico dal menu Total Addon durante la pubblicità o lo zapping serale.\n3) Muoviti con le frecce del telecomando D-Pad sulle card e premi OK per aprire il canale a schermo intero.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#1E3A8A,#0F172A)",
+                                        "ac":  "#60A5FA",
+                                        "osd":  "Anteprima Palinsesto",
+                                        "epg":  "Griglia 6-9 Preferiti"
+                                    }
+                    },
+                    {
+                        "id":  "10_promemoria_partite_epg",
+                        "name":  "* 🗓️ Promemoria Partite \u0026 Programmi EPG",
+                        "category":  "⚽ Sport \u0026 Motori",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  5,
+                        "file":  "plugins/10_Promemoria_Partite_EPG.ttp",
+                        "desc":  "Non perdere mai più l\u0027inizio di una partita, di un Gran Premio o di un film: imposta un promemoria su qualsiasi evento futuro dalla Guida EPG o dal calendario Sport e ricevi un avviso discreto a schermo 2 minuti prima dell\u0027inizio con il pulsante \u0027Guarda Ora\u0027.",
+                        "guide":  "1) Seleziona una trasmissione futura nella Guida TV EPG oppure nel modulo Eventi Sportivi Live.\n2) Premi \u0027Imposta Promemoria\u0027 per registrare l\u0027orario di inizio e il canale associato.\n3) Due minuti prima dell\u0027evento comparirà un banner elegante in sovrimpressione sulla TV: premi OK per cambiare canale automaticamente.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Non perdere mai più l\u0027inizio di una partita, di un Gran Premio o di un film: imposta un promemoria su qualsiasi evento futuro dalla Guida EPG o dal calendario Sport e ricevi un avviso discreto a schermo 2 minuti prima dell\u0027inizio con il pulsante \u0027Guarda Ora\u0027.",
+                        "howto":  "1) Seleziona una trasmissione futura nella Guida TV EPG oppure nel modulo Eventi Sportivi Live.\n2) Premi \u0027Imposta Promemoria\u0027 per registrare l\u0027orario di inizio e il canale associato.\n3) Due minuti prima dell\u0027evento comparirà un banner elegante in sovrimpressione sulla TV: premi OK per cambiare canale automaticamente.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Seleziona una trasmissione futura nella Guida TV EPG oppure nel modulo Eventi Sportivi Live.\n2) Premi \u0027Imposta Promemoria\u0027 per registrare l\u0027orario di inizio e il canale associato.\n3) Due minuti prima dell\u0027evento comparirà un banner elegante in sovrimpressione sulla TV: premi OK per cambiare canale automaticamente.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Non perdere mai più l\u0027inizio di una partita, di un Gran Premio o di un film: imposta un promemoria su qualsiasi evento futuro dalla Guida EPG o dal calendario Sport e ricevi un avviso discreto a schermo 2 minuti prima dell\u0027inizio con il pulsante \u0027Guarda Ora\u0027.",
+                        "readme":  "1) Seleziona una trasmissione futura nella Guida TV EPG oppure nel modulo Eventi Sportivi Live.\n2) Premi \u0027Imposta Promemoria\u0027 per registrare l\u0027orario di inizio e il canale associato.\n3) Due minuti prima dell\u0027evento comparirà un banner elegante in sovrimpressione sulla TV: premi OK per cambiare canale automaticamente.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#78350F,#0F172A)",
+                                        "ac":  "#FBBF24",
+                                        "osd":  "Banner Guarda Ora",
+                                        "epg":  "Alert 2 Min Prima"
+                                    }
+                    },
+                    {
+                        "id":  "11_sottotitoli_audio_smart",
+                        "name":  "* 🌐 Sottotitoli Smart \u0026 Audio Preferito",
+                        "category":  "🎬 Cinema \u0026 VOD",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  5,
+                        "file":  "plugins/11_Sottotitoli_Audio_Smart.ttp",
+                        "desc":  "Pensato per gli appassionati di cinema e serie TV multi-lingua: memorizza le tue preferenze di traccia audio (es. Italiano oppure Lingua Originale) e sottotitoli, applicandole automaticamente all\u0027avvio di ogni film o episodio senza doverle reimpostare ogni volta.",
+                        "guide":  "1) Imposta la prima e seconda lingua audio preferita (es. ITA -\u003e ENG) e la modalità sottotitoli.\n2) All\u0027avvio di qualsiasi flusso VOD o canale multi-traccia, il player seleziona automaticamente la traccia corrispondente.\n3) Puoi comunque cambiare traccia al volo dal menu audio/sottotitoli del player in qualsiasi momento.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Pensato per gli appassionati di cinema e serie TV multi-lingua: memorizza le tue preferenze di traccia audio (es. Italiano oppure Lingua Originale) e sottotitoli, applicandole automaticamente all\u0027avvio di ogni film o episodio senza doverle reimpostare ogni volta.",
+                        "howto":  "1) Imposta la prima e seconda lingua audio preferita (es. ITA -\u003e ENG) e la modalità sottotitoli.\n2) All\u0027avvio di qualsiasi flusso VOD o canale multi-traccia, il player seleziona automaticamente la traccia corrispondente.\n3) Puoi comunque cambiare traccia al volo dal menu audio/sottotitoli del player in qualsiasi momento.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Imposta la prima e seconda lingua audio preferita (es. ITA -\u003e ENG) e la modalità sottotitoli.\n2) All\u0027avvio di qualsiasi flusso VOD o canale multi-traccia, il player seleziona automaticamente la traccia corrispondente.\n3) Puoi comunque cambiare traccia al volo dal menu audio/sottotitoli del player in qualsiasi momento.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Pensato per gli appassionati di cinema e serie TV multi-lingua: memorizza le tue preferenze di traccia audio (es. Italiano oppure Lingua Originale) e sottotitoli, applicandole automaticamente all\u0027avvio di ogni film o episodio senza doverle reimpostare ogni volta.",
+                        "readme":  "1) Imposta la prima e seconda lingua audio preferita (es. ITA -\u003e ENG) e la modalità sottotitoli.\n2) All\u0027avvio di qualsiasi flusso VOD o canale multi-traccia, il player seleziona automaticamente la traccia corrispondente.\n3) Puoi comunque cambiare traccia al volo dal menu audio/sottotitoli del player in qualsiasi momento.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#134E4A,#0F172A)",
+                                        "ac":  "#2DD4BF",
+                                        "osd":  "Sub Auto Salvati",
+                                        "epg":  "Audio ITA / Orig."
+                                    }
+                    },
+                    {
+                        "id":  "12_pulizia_categorie_auto",
+                        "name":  "* 🧹 Pulizia Categorie Automatica (.M3U)",
+                        "category":  "⭐ Essenziali IPTV",
+                        "version":  "1.0.0-beta",
+                        "ramMb":  6,
+                        "file":  "plugins/12_Pulizia_Categorie_Auto.ttp",
+                        "desc":  "Mantiene le tue liste IPTV sempre ordinate e veloci anche dopo gli aggiornamenti automatici del provider: applica regole personalizzate per nascondere intere nazioni o gruppi superflui (es. lasciando visibili solo Italia, Sport, Cinema e Documentari).",
+                        "guide":  "1) Inserisci i prefissi nazione o le parole chiave delle categorie che desideri mantenere visibili (es. IT, SPORT, CINEMA).\n2) Ad ogni ricaricamento o sincronizzazione della lista M3U/Xtream, il filtro nasconde automaticamente tutti gli altri gruppi internazionali.\n3) Riduce drasticamente i tempi di caricamento EPG e rende la navigazione dal telecomando immediata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "summary":  "Mantiene le tue liste IPTV sempre ordinate e veloci anche dopo gli aggiornamenti automatici del provider: applica regole personalizzate per nascondere intere nazioni o gruppi superflui (es. lasciando visibili solo Italia, Sport, Cinema e Documentari).",
+                        "howto":  "1) Inserisci i prefissi nazione o le parole chiave delle categorie che desideri mantenere visibili (es. IT, SPORT, CINEMA).\n2) Ad ogni ricaricamento o sincronizzazione della lista M3U/Xtream, il filtro nasconde automaticamente tutti gli altri gruppi internazionali.\n3) Riduce drasticamente i tempi di caricamento EPG e rende la navigazione dal telecomando immediata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "details":  "1) Inserisci i prefissi nazione o le parole chiave delle categorie che desideri mantenere visibili (es. IT, SPORT, CINEMA).\n2) Ad ogni ricaricamento o sincronizzazione della lista M3U/Xtream, il filtro nasconde automaticamente tutti gli altri gruppi internazionali.\n3) Riduce drasticamente i tempi di caricamento EPG e rende la navigazione dal telecomando immediata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "description":  "Mantiene le tue liste IPTV sempre ordinate e veloci anche dopo gli aggiornamenti automatici del provider: applica regole personalizzate per nascondere intere nazioni o gruppi superflui (es. lasciando visibili solo Italia, Sport, Cinema e Documentari).",
+                        "readme":  "1) Inserisci i prefissi nazione o le parole chiave delle categorie che desideri mantenere visibili (es. IT, SPORT, CINEMA).\n2) Ad ogni ricaricamento o sincronizzazione della lista M3U/Xtream, il filtro nasconde automaticamente tutti gli altri gruppi internazionali.\n3) Riduce drasticamente i tempi di caricamento EPG e rende la navigazione dal telecomando immediata.\n[*] Modulo da verificare sulla Shield TV.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#312E81,#0F172A)",
+                                        "ac":  "#818CF8",
+                                        "osd":  "Solo Categorie Scelte",
+                                        "epg":  "Filtro Gruppi Auto"
+                                    }
+                    },
+                    {
                         "id":  "05_tastiera_remota_wifi",
                         "name":  "⌨️ Tastiera Remota Wi-Fi",
                         "category":  "⭐ Essenziali IPTV",
                         "version":  "1.0.0",
                         "ramMb":  4,
                         "file":  "plugins/05_Tastiera_Remota_WiFi.ttp",
-                        "desc":  "Scrivi link, credenziali o ricerche direttamente dalla tastiera del tuo PC, tablet o smartphone dentro il campo attivo del player sulla TV.",
-                        "guide":  "1) Attiva il modulo nella Total Web App o installalo dallo Store.\n2) Seleziona un campo di testo sulla TV (es. URL lista, ricerca canale o codice).\n3) Scrivi dal browser del telefono/PC e premi Invio per inserirlo istantaneamente."
+                        "desc":  "Trasforma la tastiera del tuo PC, smartphone o tablet in una tastiera wireless diretta per il TV Box: scrivi URL M3U/EPG, indirizzi MAC, username, password o titoli da cercare e inviali istantaneamente nel campo attivo sulla TV senza usare il telecomando.",
+                        "guide":  "1) Attiva il modulo \u0027Tastiera Remota Wi-Fi\u0027 nella Total Web App oppure installa il pacchetto .ttp dal Total Free Store.\n2) Sul TV Box seleziona un qualsiasi campo di testo (aggiunta lista, portale MAC, codice downloader o barra di ricerca).\n3) Digita o incolla il testo dal browser del tuo smartphone/PC (in LAN o Remoto) e premi Invio: il testo viene scritto direttamente nel campo a fuoco sulla TV e copiato anche negli appunti di sistema.\n4) Usa i tasti rapidi Cancella Carattere, Svuota Campo TV e Conferma/Invio per correggere al volo senza toccare il telecomando.",
+                        "summary":  "Trasforma la tastiera del tuo PC, smartphone o tablet in una tastiera wireless diretta per il TV Box: scrivi URL M3U/EPG, indirizzi MAC, username, password o titoli da cercare e inviali istantaneamente nel campo attivo sulla TV senza usare il telecomando.",
+                        "howto":  "1) Attiva il modulo \u0027Tastiera Remota Wi-Fi\u0027 nella Total Web App oppure installa il pacchetto .ttp dal Total Free Store.\n2) Sul TV Box seleziona un qualsiasi campo di testo (aggiunta lista, portale MAC, codice downloader o barra di ricerca).\n3) Digita o incolla il testo dal browser del tuo smartphone/PC (in LAN o Remoto) e premi Invio: il testo viene scritto direttamente nel campo a fuoco sulla TV e copiato anche negli appunti di sistema.\n4) Usa i tasti rapidi Cancella Carattere, Svuota Campo TV e Conferma/Invio per correggere al volo senza toccare il telecomando.",
+                        "details":  "1) Attiva il modulo \u0027Tastiera Remota Wi-Fi\u0027 nella Total Web App oppure installa il pacchetto .ttp dal Total Free Store.\n2) Sul TV Box seleziona un qualsiasi campo di testo (aggiunta lista, portale MAC, codice downloader o barra di ricerca).\n3) Digita o incolla il testo dal browser del tuo smartphone/PC (in LAN o Remoto) e premi Invio: il testo viene scritto direttamente nel campo a fuoco sulla TV e copiato anche negli appunti di sistema.\n4) Usa i tasti rapidi Cancella Carattere, Svuota Campo TV e Conferma/Invio per correggere al volo senza toccare il telecomando.",
+                        "description":  "Trasforma la tastiera del tuo PC, smartphone o tablet in una tastiera wireless diretta per il TV Box: scrivi URL M3U/EPG, indirizzi MAC, username, password o titoli da cercare e inviali istantaneamente nel campo attivo sulla TV senza usare il telecomando.",
+                        "readme":  "1) Attiva il modulo \u0027Tastiera Remota Wi-Fi\u0027 nella Total Web App oppure installa il pacchetto .ttp dal Total Free Store.\n2) Sul TV Box seleziona un qualsiasi campo di testo (aggiunta lista, portale MAC, codice downloader o barra di ricerca).\n3) Digita o incolla il testo dal browser del tuo smartphone/PC (in LAN o Remoto) e premi Invio: il testo viene scritto direttamente nel campo a fuoco sulla TV e copiato anche negli appunti di sistema.\n4) Usa i tasti rapidi Cancella Carattere, Svuota Campo TV e Conferma/Invio per correggere al volo senza toccare il telecomando.",
+                        "preview":  {
+                                        "bg":  "linear-gradient(135deg,#082F49,#0F172A)",
+                                        "ac":  "#38BDF8",
+                                        "osd":  "Tastiera PC / Telefono",
+                                        "epg":  "Input Diretto Wi-Fi"
+                                    }
                     },
                     {
                         "id":  "00_wiseplay_acestream_hub",
@@ -146,14 +451,14 @@ const INLINE_CAT={
                     },
                     {
                         "id":  "02_editor_liste_estrattore_m3u",
-                        "icon":  "ðŸŽ›ï¸",
+                        "icon":  "🎛?",
                         "name":  "Editor Liste \u0026 Estrattore .M3U",
                         "file":  "plugins/02_Editor_Liste_Estrattore_M3U.ttp",
                         "version":  "1.0.0",
-                        "category":  "⭐  Essenziali IPTV",
+                        "category":  "⭐ Essenziali IPTV",
                         "webModule":  "editor",
                         "description":  "Crea Liste Miste unendo piÃ¹ portali (Stalker MAC + Xtream + M3U), modifica categorie ed estrai flussi .M3U.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn vero studio di montaggio per le tue liste IPTV, dotato di Terminale Estrattore in tempo reale.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai piÃ¹ liste (es. 2 portali MAC + 1 lista M3U) e vuoi unire i tuoi canali preferiti in un\u0027unica Lista Mista.\nâ€¢ Vuoi rinominare o eliminare intere categorie scomode ed esportare flussi reali in formato .M3U.\n\nâ›” NON SERVE SE:\nâ€¢ Usi una sola lista giÃ  ordinata e non vuoi mai modificarla.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri \u0027ðŸŽ›ï¸ Editor Liste \u0026 Canali\u0027, seleziona una lista e spunta i canali.\n3. Clicca \u0027Salva in Lista Mista\u0027 oppure \u0027Esporta .M3U\u0027."
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn vero studio di montaggio per le tue liste IPTV, dotato di Terminale Estrattore in tempo reale.\n\n✅ INSTALLALO SE:\n• Hai piÃ¹ liste (es. 2 portali MAC + 1 lista M3U) e vuoi unire i tuoi canali preferiti in un\u0027unica Lista Mista.\n• Vuoi rinominare o eliminare intere categorie scomode ed esportare flussi reali in formato .M3U.\n\n⛔ NON SERVE SE:\n• Usi una sola lista giÃ  ordinata e non vuoi mai modificarla.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri \u0027🎛? Editor Liste \u0026 Canali\u0027, seleziona una lista e spunta i canali.\n3. Clicca \u0027Salva in Lista Mista\u0027 oppure \u0027Esporta .M3U\u0027."
                     },
                     {
                         "version":  "1.0.0",
@@ -161,9 +466,9 @@ const INLINE_CAT={
                         "id":  "01_canali_italia_dtt",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "Canali Italia DTT",
+                        "icon":  "🧩Ÿ‡¹",
                         "description":  "Canali nazionali italiani del Digitale Terrestre (Rai, Mediaset, La7, TV8, Nove) da flussi web ufficiali senza antenna.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccoglie i principali canali generalisti italiani trasmessi in streaming ufficiale dai rispettivi portali web, pronti da guardare sul TV Box senza cavo antenna.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai un TV Box in una stanza senza presa dell\u0027antenna TV.\nâ€¢ Vuoi avere i canali nazionali italiani sempre pronti anche senza alcuna lista IPTV esterna.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  una tua lista IPTV M3U/Stalker che include giÃ  tutti i canali Rai/Mediaset/DTT.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Sul TV Box apri Total Addon -\u003e Canali Italia DTT e premi OK sul canale.",
-                        "icon":  "ðŸ‡®ðŸ‡¹"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nRaccoglie i principali canali generalisti italiani trasmessi in streaming ufficiale dai rispettivi portali web, pronti da guardare sul TV Box senza cavo antenna.\n\n✅ INSTALLALO SE:\n• Hai un TV Box in una stanza senza presa dell\u0027antenna TV.\n• Vuoi avere i canali nazionali italiani sempre pronti anche senza alcuna lista IPTV esterna.\n\n⛔ NON SERVE SE:\n• Hai giÃ  una tua lista IPTV M3U/Stalker che include giÃ  tutti i canali Rai/Mediaset/DTT.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Sul TV Box apri Total Addon -\u003e Canali Italia DTT e premi OK sul canale."
                     },
                     {
                         "version":  "1.0.0",
@@ -171,9 +476,9 @@ const INLINE_CAT={
                         "id":  "02_cineteca_classici_pubblico_dominio",
                         "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca Classici Pubblico Dominio",
+                        "icon":  "🎞?",
                         "description":  "Collezione di film storici e cult internazionali (Charlie Chaplin, His Girl Friday, The Fast and the Furious 1954) in pubblico dominio.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna rassegna di 12 lungometraggi classici del cinema mondiale (anni \u002730-\u002760) provenienti dagli archivi pubblici legali (Internet Archive), riproducibili on-demand.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami il cinema classico, i film di Charlie Chaplin o le pellicole storiche d\u0027archivio.\nâ€¢ Vuoi contenuti on-demand 100% legali e sempre online senza scadenze.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi esclusivamente film recenti o doppiati in italiano moderno.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cineteca Classici Pubblico Dominio. Puoi mettere in pausa e scorrere avanti/indietro.",
-                        "icon":  "ðŸŽžï¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUna rassegna di 12 lungometraggi classici del cinema mondiale (anni \u002730-\u002760) provenienti dagli archivi pubblici legali (Internet Archive), riproducibili on-demand.\n\n✅ INSTALLALO SE:\n• Ami il cinema classico, i film di Charlie Chaplin o le pellicole storiche d\u0027archivio.\n• Vuoi contenuti on-demand 100% legali e sempre online senza scadenze.\n\n⛔ NON SERVE SE:\n• Cerchi esclusivamente film recenti o doppiati in italiano moderno.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cineteca Classici Pubblico Dominio. Puoi mettere in pausa e scorrere avanti/indietro."
                     },
                     {
                         "version":  "1.0.0",
@@ -181,19 +486,19 @@ const INLINE_CAT={
                         "id":  "02_radio_jukebox_italia",
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Radio Jukebox Italia",
+                        "icon":  "📻 ",
                         "description":  "Le principali radio nazionali italiane (RTL 102.5, RDS, Radio Deejay, Radio 105, Virgin Radio, Rai Radio) in streaming continuo.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nTrasforma il tuo televisore o impianto home-theater in una radio digitale con le emittenti musicali e d\u0027informazione italiane piÃ¹ ascoltate.\n\nâœ… INSTALLALO SE:\nâ€¢ Ti piace tenere musica o radio accesa in salotto tramite la TV o la soundbar.\nâ€¢ Vuoi fare zapping rapido tra le radio italiane col telecomando.\n\nâ›” NON SERVE SE:\nâ€¢ Non ascolti mai la radio dal televisore.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Radio Jukebox Italia e seleziona l\u0027emittente.",
-                        "icon":  "📻 "
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nTrasforma il tuo televisore o impianto home-theater in una radio digitale con le emittenti musicali e d\u0027informazione italiane piÃ¹ ascoltate.\n\n✅ INSTALLALO SE:\n• Ti piace tenere musica o radio accesa in salotto tramite la TV o la soundbar.\n• Vuoi fare zapping rapido tra le radio italiane col telecomando.\n\n⛔ NON SERVE SE:\n• Non ascolti mai la radio dal televisore.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Radio Jukebox Italia e seleziona l\u0027emittente."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/03_Documentari_Spazio_Natura_Archivio.ttp",
                         "id":  "03_documentari_spazio_natura_archivio",
-                        "category":  "🌍  Documentari \u0026 Kids",
+                        "category":  "🌍 Documentari \u0026 Kids",
                         "name":  "Documentari Spazio Natura Archivio",
+                        "icon":  "🚀",
                         "description":  "12 filmati e documentari originali NASA (Apollo 11 16mm, esperimenti sulla Stazione Spaziale ISS, scienza e natura).",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nArchivio video tematico con 12 documentari scientifici e filmati storici originali della NASA (missione Apollo 11, vita a bordo della ISS, biologia e fisica).\n\nâœ… INSTALLALO SE:\nâ€¢ Sei appassionato di spazio, astronautica, scienza e divulgazione.\nâ€¢ Cerchi contenuti educativi affascinanti da guardare con i ragazzi.\n\nâ›” NON SERVE SE:\nâ€¢ Preferisci solo canali TV tradizionali in diretta.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Documentari Spazio \u0026 Natura.",
-                        "icon":  "ðŸš€"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nArchivio video tematico con 12 documentari scientifici e filmati storici originali della NASA (missione Apollo 11, vita a bordo della ISS, biologia e fisica).\n\n✅ INSTALLALO SE:\n• Sei appassionato di spazio, astronautica, scienza e divulgazione.\n• Cerchi contenuti educativi affascinanti da guardare con i ragazzi.\n\n⛔ NON SERVE SE:\n• Preferisci solo canali TV tradizionali in diretta.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Documentari Spazio \u0026 Natura."
                     },
                     {
                         "version":  "1.0.0",
@@ -201,9 +506,9 @@ const INLINE_CAT={
                         "id":  "03_news_meteo_24h",
                         "category":  "📺 TV Live \u0026 News",
                         "name":  "News Meteo 24H",
+                        "icon":  "📰",
                         "description":  "Accesso immediato ai 3 canali all-news italiani 24/7: Rai News 24, TGCOM24 e Sky TG24 in diretta.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn pannello rapido con i tre principali telegiornali italiani in diretta continua 24 ore su 24 (Rai News 24, TGCOM24, Sky TG24).\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi aggiornarti sulle ultime notizie al mattino o durante il giorno con 1 click senza cercare tra centinaia di canali.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  i canali news nei tuoi Preferiti della lista IPTV principale.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e News \u0026 Meteo 24H.",
-                        "icon":  "ðŸ“°"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn pannello rapido con i tre principali telegiornali italiani in diretta continua 24 ore su 24 (Rai News 24, TGCOM24, Sky TG24).\n\n✅ INSTALLALO SE:\n• Vuoi aggiornarti sulle ultime notizie al mattino o durante il giorno con 1 click senza cercare tra centinaia di canali.\n\n⛔ NON SERVE SE:\n• Hai giÃ  i canali news nei tuoi Preferiti della lista IPTV principale.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e News \u0026 Meteo 24H."
                     },
                     {
                         "version":  "1.0.0",
@@ -211,19 +516,19 @@ const INLINE_CAT={
                         "id":  "04_cineteca_tmdb_cinema",
                         "category":  "🎬 Cinema \u0026 VOD",
                         "name":  "Cineteca TMDB Cinema",
+                        "icon":  "🎬 ",
                         "description":  "Sblocca il catalogo interattivo Cineteca integrato con schede film, trame, locandine HD e ricerca titoli.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nAttiva nel player la vista Cineteca organizzata per locandine, generi, trame e valutazioni (stile Netflix/Prime), collegata ai contenuti VOD delle tue liste.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai liste Xtream/Stalker con tanti Film e Serie TV e vuoi sfogliarli per copertina e trama invece che in un semplice elenco testuale.\n\nâ›” NON SERVE SE:\nâ€¢ Guardi esclusivamente canali TV in diretta (Live TV) e non usi mai Film/Serie VOD.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Cineteca TMDB per sfogliare i film per locandina.",
-                        "icon":  "🎬 "
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nAttiva nel player la vista Cineteca organizzata per locandine, generi, trame e valutazioni (stile Netflix/Prime), collegata ai contenuti VOD delle tue liste.\n\n✅ INSTALLALO SE:\n• Hai liste Xtream/Stalker con tanti Film e Serie TV e vuoi sfogliarli per copertina e trama invece che in un semplice elenco testuale.\n\n⛔ NON SERVE SE:\n• Guardi esclusivamente canali TV in diretta (Live TV) e non usi mai Film/Serie VOD.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Cineteca TMDB per sfogliare i film per locandina."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/05_Total_Downloader.ttp",
                         "id":  "05_total_downloader",
-                        "category":  "⭐  Essenziali IPTV",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "Total Downloader",
+                        "icon":  "📥",
                         "description":  "Scarica liste M3U, Wiseplay W3U, guide EPG e plugin sul TV Box digitando un codice numerico breve al posto di lunghi URL.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn gestore di download pensato per chi usa solo il telecomando del TV Box: inserisci un codice numerico breve (es. 1001) oppure un link corto (bit.ly, pastebin) e invii subito il contenuto al player.\n\nâœ… INSTALLALO SE:\nâ€¢ Non vuoi impazzire a scrivere indirizzi internet lunghissimi con la tastiera a schermo del telecomando.\nâ€¢ Vuoi installare rapidamente liste o plugin condivisi tramite codice breve.\n\nâ›” NON SERVE SE:\nâ€¢ Gestisci giÃ  tutto comodamente dal telefono/PC tramite la Web App.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Total Downloader, digita il codice numerico e premi Scarica.",
-                        "icon":  "ðŸ“¥"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn gestore di download pensato per chi usa solo il telecomando del TV Box: inserisci un codice numerico breve (es. 1001) oppure un link corto (bit.ly, pastebin) e invii subito il contenuto al player.\n\n✅ INSTALLALO SE:\n• Non vuoi impazzire a scrivere indirizzi internet lunghissimi con la tastiera a schermo del telecomando.\n• Vuoi installare rapidamente liste o plugin condivisi tramite codice breve.\n\n⛔ NON SERVE SE:\n• Gestisci giÃ  tutto comodamente dal telefono/PC tramite la Web App.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Total Downloader, digita il codice numerico e premi Scarica."
                     },
                     {
                         "version":  "1.0.0",
@@ -231,9 +536,9 @@ const INLINE_CAT={
                         "id":  "10_podcast_audiolibri_radiotalk",
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Podcast Audiolibri RadioTalk",
+                        "icon":  "🎙?",
                         "description":  "7 emittenti italiane d\u0027informazione, economia, cultura e approfondimento (Radio 24, Rai Radio 1, Rai Radio 3, Radio Radicale).",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna selezione curata di 7 radio talk e canali culturali italiani dedicati a notizie, economia, dibattiti, scienza e letteratura.\n\nâœ… INSTALLALO SE:\nâ€¢ Ti piace ascoltare approfondimenti giornalistici (Radio 24, Radio 1), musica classica e programmi culturali (Radio 3) dalla TV.\n\nâ›” NON SERVE SE:\nâ€¢ Ascolti solo radio puramente musicali.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Podcast, Audiolibri \u0026 Radio Talk.",
-                        "icon":  "ðŸŽ™ï¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUna selezione curata di 7 radio talk e canali culturali italiani dedicati a notizie, economia, dibattiti, scienza e letteratura.\n\n✅ INSTALLALO SE:\n• Ti piace ascoltare approfondimenti giornalistici (Radio 24, Radio 1), musica classica e programmi culturali (Radio 3) dalla TV.\n\n⛔ NON SERVE SE:\n• Ascolti solo radio puramente musicali.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Podcast, Audiolibri \u0026 Radio Talk."
                     },
                     {
                         "version":  "1.0.0",
@@ -241,9 +546,9 @@ const INLINE_CAT={
                         "id":  "11_webcam_live_italia_mondo",
                         "category":  "📹 Webcam \u0026 Viaggi",
                         "name":  "Webcam Live Italia Mondo",
+                        "icon":  "📹 ",
                         "description":  "8 telecamere live HD 24/7: diretta dalla Stazione Spaziale ISS, Piazza di Spagna a Roma, Canal Grande a Venezia e Golfo di Napoli.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nCollega il tuo TV Box a 8 telecamere panoramiche dal vivo ad alta definizione, inclusa la vista della Terra in diretta dalla Stazione Spaziale Internazionale (NASA ISS) e le piazze piÃ¹ belle d\u0027Italia.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi controllare il meteo dal vivo a Roma, Venezia o Napoli o rilassarti guardando la Terra dallo spazio in HD.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi solo canali televisivi tradizionali.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Webcam Live Italia \u0026 Mondo.",
-                        "icon":  "📹 "
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nCollega il tuo TV Box a 8 telecamere panoramiche dal vivo ad alta definizione, inclusa la vista della Terra in diretta dalla Stazione Spaziale Internazionale (NASA ISS) e le piazze piÃ¹ belle d\u0027Italia.\n\n✅ INSTALLALO SE:\n• Vuoi controllare il meteo dal vivo a Roma, Venezia o Napoli o rilassarti guardando la Terra dallo spazio in HD.\n\n⛔ NON SERVE SE:\n• Cerchi solo canali televisivi tradizionali.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Webcam Live Italia \u0026 Mondo."
                     },
                     {
                         "version":  "1.0.0",
@@ -251,9 +556,9 @@ const INLINE_CAT={
                         "id":  "12_giochi_arcade_e_utility_tv",
                         "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Giochi Arcade e Utility TV",
+                        "icon":  "🕹?",
                         "description":  "6 giochi classici giocabili direttamente sulla TV col telecomando (2048, Hextris, Scacchi vs Computer, Solitario Classico).",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna sala giochi leggera integrata nel player con 6 passatempi classici ottimizzati per essere controllati con le frecce D-Pad e il tasto OK del telecomando.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi fare una partita veloce a Scacchi, Solitario o 2048 sul grande schermo del salotto senza installare giochi pesanti sul TV Box.\n\nâ›” NON SERVE SE:\nâ€¢ Usi il TV Box esclusivamente per guardare video e TV.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Giochi Arcade \u0026 Utility TV e usa le frecce del telecomando.",
-                        "icon":  "ðŸ•¹ï¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUna sala giochi leggera integrata nel player con 6 passatempi classici ottimizzati per essere controllati con le frecce D-Pad e il tasto OK del telecomando.\n\n✅ INSTALLALO SE:\n• Vuoi fare una partita veloce a Scacchi, Solitario o 2048 sul grande schermo del salotto senza installare giochi pesanti sul TV Box.\n\n⛔ NON SERVE SE:\n• Usi il TV Box esclusivamente per guardare video e TV.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Giochi Arcade \u0026 Utility TV e usa le frecce del telecomando."
                     },
                     {
                         "version":  "1.0.0",
@@ -261,9 +566,9 @@ const INLINE_CAT={
                         "id":  "13_relax_ambient_camino_4k",
                         "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Relax Ambient Camino 4K",
+                        "icon":  "🔥",
                         "description":  "6 scenari ambientali 4K e audio rilassante 24/7: Camino scoppiettante 4K, Pioggia nella foresta, Acquario corallino e Lofi Girl.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nTrasforma il televisore in un elemento d\u0027arredo rilassante con video lunghi in 4K (camino acceso, acquario marino, pioggia nel bosco) e musica Lofi 24/7 per studiare o riposare.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi creare atmosfera in salotto durante una cena, leggere o addormentarti con suoni naturali della pioggia.\n\nâ›” NON SERVE SE:\nâ€¢ Non usi mai video ambientali di sottofondo.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Relax Ambient \u0026 Camino 4K.",
-                        "icon":  "ðŸ”¥"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nTrasforma il televisore in un elemento d\u0027arredo rilassante con video lunghi in 4K (camino acceso, acquario marino, pioggia nel bosco) e musica Lofi 24/7 per studiare o riposare.\n\n✅ INSTALLALO SE:\n• Vuoi creare atmosfera in salotto durante una cena, leggere o addormentarti con suoni naturali della pioggia.\n\n⛔ NON SERVE SE:\n• Non usi mai video ambientali di sottofondo.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Relax Ambient \u0026 Camino 4K."
                     },
                     {
                         "version":  "1.0.0",
@@ -271,9 +576,9 @@ const INLINE_CAT={
                         "id":  "14_fitness_yoga_casa_tv",
                         "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Fitness Yoga Casa TV",
+                        "icon":  "🧘",
                         "description":  "4 sessioni video guidate per allenarsi in salotto: Total Body 20 min senza attrezzi, Stretching schiena/collo, Yoga mattutino e Camminata.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna piccola palestra domestica su TV con 4 allenamenti video completi (Total Body, Stretching posturale, Yoga dolce per principianti e Cardio indoor).\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi fare 15-30 minuti di movimento o stretching davanti alla TV senza dover cercare ogni volta video su YouTube.\n\nâ›” NON SERVE SE:\nâ€¢ Non fai allenamento in casa davanti al televisore.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Fitness \u0026 Yoga Casa TV e avvia la sessione.",
-                        "icon":  "ðŸ§˜"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUna piccola palestra domestica su TV con 4 allenamenti video completi (Total Body, Stretching posturale, Yoga dolce per principianti e Cardio indoor).\n\n✅ INSTALLALO SE:\n• Vuoi fare 15-30 minuti di movimento o stretching davanti alla TV senza dover cercare ogni volta video su YouTube.\n\n⛔ NON SERVE SE:\n• Non fai allenamento in casa davanti al televisore.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Fitness \u0026 Yoga Casa TV e avvia la sessione."
                     },
                     {
                         "version":  "1.0.0",
@@ -281,29 +586,29 @@ const INLINE_CAT={
                         "id":  "15_cucina_ricette_chef_tv",
                         "category":  "🎮 Giochi \u0026 Lifestyle",
                         "name":  "Cucina Ricette Chef TV",
+                        "icon":  "🇮🇹",
                         "description":  "4 canali e raccolte di videoricette italiane (GialloZafferano, Pizza Napoletana fatta in casa, Pasticceria classica, Cucina veloce).",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn ricettario video sul televisore dedicato alla cucina italiana: primi piatti, guida passo-passo alla pizza napoletana, dolci classici e ricette veloci in 15 minuti.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai una TV in cucina o in soggiorno e vuoi seguire videoricette spiegate passo-passo.\n\nâ›” NON SERVE SE:\nâ€¢ Non segui programmi o tutorial di cucina.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cucina \u0026 Ricette Chef TV.",
-                        "icon":  "ðŸ‘¨â€ðŸ³"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn ricettario video sul televisore dedicato alla cucina italiana: primi piatti, guida passo-passo alla pizza napoletana, dolci classici e ricette veloci in 15 minuti.\n\n✅ INSTALLALO SE:\n• Hai una TV in cucina o in soggiorno e vuoi seguire videoricette spiegate passo-passo.\n\n⛔ NON SERVE SE:\n• Non segui programmi o tutorial di cucina.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cucina \u0026 Ricette Chef TV."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/16_Bambini_Cartoni_Educativi.ttp",
                         "id":  "16_bambini_cartoni_educativi",
-                        "category":  "🌍  Documentari \u0026 Kids",
+                        "category":  "🌍 Documentari \u0026 Kids",
                         "name":  "Bambini Cartoni Educativi",
+                        "icon":  "🧩",
                         "description":  "4 canali sicuri per bambini e ragazzi: Rai Yoyo, Rai Gulp, Canzoncine \u0026 Filastrocche animate e Fiabe della buonanotte in italiano.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn\u0027area protetta e isolata dedicata ai piÃ¹ piccoli con Rai Yoyo, Rai Gulp, filastrocche musicali e fiabe illustrate della buonanotte.\n\nâœ… INSTALLALO SE:\nâ€¢ Hai bambini in casa e vuoi un accesso rapido e sicuro ai loro programmi senza farli navigare tra liste complesse.\n\nâ›” NON SERVE SE:\nâ€¢ Non ci sono bambini che usano il TV Box.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Bambini \u0026 Cartoni Educativi.",
-                        "icon":  "ðŸ§¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn\u0027area protetta e isolata dedicata ai piÃ¹ piccoli con Rai Yoyo, Rai Gulp, filastrocche musicali e fiabe illustrate della buonanotte.\n\n✅ INSTALLALO SE:\n• Hai bambini in casa e vuoi un accesso rapido e sicuro ai loro programmi senza farli navigare tra liste complesse.\n\n⛔ NON SERVE SE:\n• Non ci sono bambini che usano il TV Box.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Bambini \u0026 Cartoni Educativi."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/17_Cartoni_Animati_Classici_TV.ttp",
                         "id":  "17_cartoni_animati_classici_tv",
-                        "category":  "🌍  Documentari \u0026 Kids",
+                        "category":  "🌍 Documentari \u0026 Kids",
                         "name":  "Cartoni Animati Classici TV",
+                        "icon":  "🧩",
                         "description":  "Rassegna di cartoni animati classici vintage e serie animate storiche per tutta la famiglia.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccolta dedicata ai cartoni animati classici di una volta, sempre disponibili in streaming dentro Total Addon.\n\nâœ… INSTALLALO SE:\nâ€¢ Sei appassionato di animazione classica o vuoi far scoprire ai tuoi figli i cartoni storici.\n\nâ›” NON SERVE SE:\nâ€¢ Preferisci solo serie animate moderne.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cartoni Animati Classici TV.",
-                        "icon":  "ðŸ°"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nRaccolta dedicata ai cartoni animati classici di una volta, sempre disponibili in streaming dentro Total Addon.\n\n✅ INSTALLALO SE:\n• Sei appassionato di animazione classica o vuoi far scoprire ai tuoi figli i cartoni storici.\n\n⛔ NON SERVE SE:\n• Preferisci solo serie animate moderne.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Cartoni Animati Classici TV."
                     },
                     {
                         "version":  "1.0.0",
@@ -311,19 +616,19 @@ const INLINE_CAT={
                         "id":  "18_concerti_live_e_musica_archivio",
                         "category":  "📻 Radio \u0026 Musica",
                         "name":  "Concerti Live e Musica Archivio",
+                        "icon":  "🎸",
                         "description":  "Esibizioni dal vivo, concerti storici e canali tematici dedicati alla musica live su grande schermo.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUna raccolta di concerti live e canali musicali selezionati per chi ama guardare esibizioni dal vivo sulla TV.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami la musica dal vivo e vuoi trasformare il salotto in un palco da concerto.\n\nâ›” NON SERVE SE:\nâ€¢ Non guardi canali musicali in TV.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Concerti Live \u0026 Musica Archivio.",
-                        "icon":  "ðŸŽ¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUna raccolta di concerti live e canali musicali selezionati per chi ama guardare esibizioni dal vivo sulla TV.\n\n✅ INSTALLALO SE:\n• Ami la musica dal vivo e vuoi trasformare il salotto in un palco da concerto.\n\n⛔ NON SERVE SE:\n• Non guardi canali musicali in TV.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Concerti Live \u0026 Musica Archivio."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/19_Scienza_Natura_e_Storia_Doc.ttp",
                         "id":  "19_scienza_natura_e_storia_doc",
-                        "category":  "🌍  Documentari \u0026 Kids",
+                        "category":  "🌍 Documentari \u0026 Kids",
                         "name":  "Scienza Natura e Storia Doc",
+                        "icon":  "🔬",
                         "description":  "Canali e approfondimenti dedicati a scoperte scientifiche, natura selvaggia, tecnologia e documentari storici.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn pacchetto tematico dedicato alla divulgazione scientifica, documentari naturalistici e racconti storici.\n\nâœ… INSTALLALO SE:\nâ€¢ Ami i canali stile Focus / National Geographic / History.\n\nâ›” NON SERVE SE:\nâ€¢ Hai giÃ  tutti i canali documentari nella tua lista IPTV principale.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Scienza, Natura \u0026 Storia Doc.",
-                        "icon":  "ðŸ”¬"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn pacchetto tematico dedicato alla divulgazione scientifica, documentari naturalistici e racconti storici.\n\n✅ INSTALLALO SE:\n• Ami i canali stile Focus / National Geographic / History.\n\n⛔ NON SERVE SE:\n• Hai giÃ  tutti i canali documentari nella tua lista IPTV principale.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Scienza, Natura \u0026 Storia Doc."
                     },
                     {
                         "version":  "1.0.0",
@@ -331,29 +636,29 @@ const INLINE_CAT={
                         "id":  "20_sport_storici_e_motori_epoca",
                         "category":  "⚽ Sport \u0026 Motori",
                         "name":  "Sport Storici e Motori Epoca",
+                        "icon":  "🏎?",
                         "description":  "Archivio dedicato alle grandi imprese sportive del passato, gare automobilistiche d\u0027epoca e motori storici.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nRaccolta di filmati sportivi storici, motori d\u0027epoca e gare leggendarie per veri appassionati.\n\nâœ… INSTALLALO SE:\nâ€¢ Sei un appassionato di storia dello sport, auto d\u0027epoca e motori.\n\nâ›” NON SERVE SE:\nâ€¢ Cerchi esclusivamente eventi sportivi in diretta di oggi.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Sport Storici \u0026 Motori Epoca.",
-                        "icon":  "ðŸŽï¸"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nRaccolta di filmati sportivi storici, motori d\u0027epoca e gare leggendarie per veri appassionati.\n\n✅ INSTALLALO SE:\n• Sei un appassionato di storia dello sport, auto d\u0027epoca e motori.\n\n⛔ NON SERVE SE:\n• Cerchi esclusivamente eventi sportivi in diretta di oggi.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Sport Storici \u0026 Motori Epoca."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/21_Web_Channel_Video_Extractor.ttp",
                         "id":  "21_web_channel_video_extractor",
-                        "category":  "⭐  Essenziali IPTV",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "Web Channel Video Extractor",
+                        "icon":  "🧩",
                         "description":  "Estrae il flusso video diretto (.m3u8 / .mp4) da pagine web pubbliche per riprodurlo a schermo intero sul TV Box senza browser.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nUn estrattore di flussi video web: gli dai l\u0027indirizzo di una pagina web pubblica che contiene un player video e lui cattura il flusso diretto per farlo girare fluido sul motore video del TV Box.\n\nâœ… INSTALLALO SE:\nâ€¢ Guardi spesso dirette streaming da siti web pubblici e vuoi aprirle comodamente sul TV Box senza usare un browser lento o pieno di banner.\n\nâ›” NON SERVE SE:\nâ€¢ Usi solo liste M3U, Xtream o Stalker giÃ  pronte.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Estrattore Canali Web, incolla l\u0027URL della pagina e avvia la scansione.",
-                        "icon":  "ðŸ§²"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nUn estrattore di flussi video web: gli dai l\u0027indirizzo di una pagina web pubblica che contiene un player video e lui cattura il flusso diretto per farlo girare fluido sul motore video del TV Box.\n\n✅ INSTALLALO SE:\n• Guardi spesso dirette streaming da siti web pubblici e vuoi aprirle comodamente sul TV Box senza usare un browser lento o pieno di banner.\n\n⛔ NON SERVE SE:\n• Usi solo liste M3U, Xtream o Stalker giÃ  pronte.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027.\n2. Apri Total Addon -\u003e Apri Estrattore Canali Web, incolla l\u0027URL della pagina e avvia la scansione."
                     },
                     {
                         "version":  "1.0.0",
                         "file":  "plugins/25_Verifica_MAC_Xtream_M3U_Scanner.ttp",
                         "id":  "25_verifica_mac_xtream_m3u_scanner",
-                        "category":  "⭐  Essenziali IPTV",
+                        "category":  "⭐ Essenziali IPTV",
                         "name":  "Verifica MAC Xtream M3U Scanner",
+                        "icon":  "🔎",
                         "description":  "Rileva e applica automaticamente SN, Device ID1, Device ID2 e User-Agent del server alla tua lista, oltre a controllare scadenza e connessioni.",
-                        "readme":  "ðŸ“Œ COS\u0027Ãˆ DAVVERO:\nLo scanner diagnostico ufficiale per verificare subito se una lista M3U, un account Xtream (User/Pass) o un portale Stalker (Host + MAC) funziona, quando scade e quante connessioni supporta.\n\nâœ… INSTALLALO SE:\nâ€¢ Vuoi sapere la data di scadenza esatta e le connessioni massime prima di caricare una lista.\nâ€¢ Vuoi scoprire se un portale richiede VPN o se ha canali offline.\n\nâ›” NON SERVE SE:\nâ€¢ Non usi liste IPTV esterne.\n\nðŸ“– COME SI USA:\n1. Premi \u0027ðŸš€ Installa su TV\u0027 (oppure attivalo nella Web App).\n2. Inserisci URL M3U oppure Host + MAC e premi \u0027Avvia Analisi\u0027.",
-                        "icon":  "ðŸ”Ž"
+                        "readme":  "📌 COS\u0027Ãˆ DAVVERO:\nLo scanner diagnostico ufficiale per verificare subito se una lista M3U, un account Xtream (User/Pass) o un portale Stalker (Host + MAC) funziona, quando scade e quante connessioni supporta.\n\n✅ INSTALLALO SE:\n• Vuoi sapere la data di scadenza esatta e le connessioni massime prima di caricare una lista.\n• Vuoi scoprire se un portale richiede VPN o se ha canali offline.\n\n⛔ NON SERVE SE:\n• Non usi liste IPTV esterne.\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure attivalo nella Web App).\n2. Inserisci URL M3U oppure Host + MAC e premi \u0027Avvia Analisi\u0027."
                     },
                     {
                         "id":  "06_skin_skyq_cardwall",
@@ -364,14 +669,14 @@ const INLINE_CAT={
                         "category":  "🎨 Skin \u0026 Temi",
                         "target":  "📺 + 💻 Player TV \u0026 Total Web App",
                         "webModule":  "skinstudio",
-                        "description":  "Trasforma l\u0027EPG in una griglia HD a 4 colonne stile Sky Q e la barra zapping in una pillola fluttuante neon.",
-                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (logoWall) e lo stile della Barra Info Zapping (floatingPill).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD.",
                         "preview":  {
                                         "bg":  "#060B19",
                                         "ac":  "#22D3EE",
                                         "osd":  "Pillola Neon",
                                         "epg":  "Griglia Sky Q 4 Colonne"
-                                    }
+                                    },
+                        "description":  "Trasforma l\u0027EPG in una griglia HD a 4 colonne stile Sky Q e la barra zapping in una pillola fluttuante neon.",
+                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (logoWall) e lo stile della Barra Info Zapping (floatingPill).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD."
                     },
                     {
                         "id":  "07_skin_netflix_cinema",
@@ -382,14 +687,14 @@ const INLINE_CAT={
                         "category":  "🎨 Skin \u0026 Temi",
                         "target":  "📺 + 💻 Player TV \u0026 Total Web App",
                         "webModule":  "skinstudio",
-                        "description":  "Layout cinematografico scuro con card EPG grandi a 3 colonne e barra info zapping stile cinema.",
-                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (netflix) e lo stile della Barra Info Zapping (netflixCard).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD.",
                         "preview":  {
                                         "bg":  "#09090B",
                                         "ac":  "#F43F5E",
                                         "osd":  "Cinema Card",
                                         "epg":  "Netflix Poster 3 Colonne"
-                                    }
+                                    },
+                        "description":  "Layout cinematografico scuro con card EPG grandi a 3 colonne e barra info zapping stile cinema.",
+                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (netflix) e lo stile della Barra Info Zapping (netflixCard).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD."
                     },
                     {
                         "id":  "08_skin_cyber_matrix_hud",
@@ -400,14 +705,14 @@ const INLINE_CAT={
                         "category":  "🎨 Skin \u0026 Temi",
                         "target":  "📺 + 💻 Player TV \u0026 Total Web App",
                         "webModule":  "skinstudio",
-                        "description":  "Griglia EPG diagnostica ad alto contrasto con numeri canale luminosi e barra info stile HUD.",
-                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (cyberGrid) e lo stile della Barra Info Zapping (cyberHud).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD.",
                         "preview":  {
                                         "bg":  "#030712",
                                         "ac":  "#34D399",
                                         "osd":  "Cyber Neon HUD",
                                         "epg":  "Cyber Matrix 2 Colonne"
-                                    }
+                                    },
+                        "description":  "Griglia EPG diagnostica ad alto contrasto con numeri canale luminosi e barra info stile HUD.",
+                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (cyberGrid) e lo stile della Barra Info Zapping (cyberHud).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD."
                     },
                     {
                         "id":  "09_skin_magazine_trama",
@@ -418,14 +723,14 @@ const INLINE_CAT={
                         "category":  "🎨 Skin \u0026 Temi",
                         "target":  "📺 + 💻 Player TV \u0026 Total Web App",
                         "webModule":  "skinstudio",
-                        "description":  "Divide l\u0027EPG in elenco canali a sinistra e scheda editoriale con trama completa del programma a destra.",
-                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (magazine) e lo stile della Barra Info Zapping (skyQBanner).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD.",
                         "preview":  {
                                         "bg":  "#0B1120",
                                         "ac":  "#FBBF24",
                                         "osd":  "Sky Q Laterale",
                                         "epg":  "Magazine + Trama Estesa"
-                                    }
+                                    },
+                        "description":  "Divide l\u0027EPG in elenco canali a sinistra e scheda editoriale con trama completa del programma a destra.",
+                        "readme":  "📌 COS\u0027È DAVVERO:\nUn pacchetto Skin completo (.ttp) che cambia con un solo clic i colori del player, la veste grafica della Guida EPG (magazine) e lo stile della Barra Info Zapping (skyQBanner).\n\n📖 COME SI USA:\n1. Premi \u0027🚀 Installa su TV\u0027 (oppure scarica il .ttp).\n2. Il TV Box applica subito la nuova veste grafica a EPG e OSD."
                     }
                 ],
     "store":  "TvBox Total Free Store",
