@@ -25,7 +25,7 @@ footer{max-width:1160px;margin:40px auto 20px;padding:20px;border-top:1px solid 
 <div class="nav">
   <div style="display:flex;align-items:center;gap:10px;font-size:19px;font-weight:900;letter-spacing:.4px"><img src="img/logo_player.png" alt="TvBox" style="width:36px;height:36px;border-radius:9px;box-shadow:0 0 12px rgba(34,211,238,.35);object-fit:cover"><span><span style="color:#22D3EE">TvBox</span> Total Player</span></div>
   <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
-    <select id="langSel" aria-label="Lingua" onchange="setSiteLang(this.value)" style="background:#0F172A;color:#F8FAFC;border:1.5px solid #22D3EE;border-radius:10px;padding:7px 10px;font-size:12.5px;font-weight:800;cursor:pointer"><option value="it">🇮🇹 IT</option><option value="en">🇬🇧 EN</option><option value="es">🇪🇸 ES</option><option value="fr">🇫🇷 FR</option><option value="de">🇩🇪 DE</option><option value="pt">🇵🇹 PT</option></select><div id="google_translate_element" style="display:none"></div>
+    <select id="langSel" aria-label="Lingua" onchange="setSiteLang(this.value)" style="background:#0F172A;color:#F8FAFC;border:1.5px solid #22D3EE;border-radius:10px;padding:7px 10px;font-size:12.5px;font-weight:800;cursor:pointer"><option value="it">🇮🇹 IT</option><option value="en">🇬🇧 EN</option><option value="es">🇪🇸 ES</option><option value="fr">🇫🇷 FR</option><option value="de">🇩🇪 DE</option><option value="pt">🇵🇹 PT</option></select><div id="google_translate_element" style="position:fixed;left:-9999px;top:0"></div>
     <a href="store.html" class="btn bp" style="padding:8px 15px;font-size:13px;box-shadow:0 0 18px rgba(34,211,238,.4)">🛒 Total Free Store (.ttp)</a>
     <a href="index.html" class="btn bs" style="padding:8px 14px;font-size:12.5px;border-color:#22D3EE;color:#67E8F9">🎛️ Total Web App</a>
   </div>
@@ -281,11 +281,18 @@ const _origOpen=openEx;openEx=function(k){_origOpen(k);if(k==='skin')setLay(1);}
   <div>© 2026 TvBox Total Player — Ecosistema IPTV Modulare per Android TV, Shield TV &amp; Fire TV.</div>
 </footer>
 <script>function setSiteLang(l){
+  if(l==='it'){
+    document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;path=/';
+    document.cookie='googtrans=;expires=Thu, 01 Jan 1970 00:00:00 UTC;domain=.github.io;path=/';
+    location.reload();return;
+  }
   document.cookie='googtrans=/it/'+l+';path=/';
-  document.cookie='googtrans=/it/'+l+';domain='+location.hostname+';path=/';
+  document.cookie='googtrans=/it/'+l+';domain=.github.io;path=/';
   const combo=document.querySelector('.goog-te-combo');
   if(combo){combo.value=l;combo.dispatchEvent(new Event('change'));}
-  else if(location.protocol.startsWith('http')){location.reload();}
+  else if(location.protocol.startsWith('http')){
+    location.href='https://'+location.hostname.replace(/\./g,'-')+'.translate.goog'+location.pathname+'?_x_tr_sl=it&_x_tr_tl='+l+'&_x_tr_hl='+l;
+  }
 }
 (function(){const m=document.cookie.match(/googtrans=\/it\/([a-z]{2})/);if(m&&document.getElementById('langSel'))document.getElementById('langSel').value=m[1];})();
 function googleTranslateElementInit(){new google.translate.TranslateElement({pageLanguage:'it',autoDisplay:false},'google_translate_element');}</script><script src="https://https://google.com"></script>
